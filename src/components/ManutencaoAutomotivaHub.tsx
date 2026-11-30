@@ -25,8 +25,8 @@ const services = [
 
 export default function ManutencaoAutomotivaHub() {
   useSEO({
-    title: 'Manutenção automotiva e mecânico no Portão | Carplus Curitiba',
-    description: 'Procura um mecânico confiável em Curitiba? Conheça a Carplus no Portão, veja orientações por sintomas e consulte manutenção para carros atuais e antigos.',
+    title: 'Auto Center e Oficina Mecânica em Curitiba | Carplus',
+    description: 'Auto center e oficina mecânica em Curitiba, no Portão. Consulte pneus, revisão, freios e suspensão e veja o que comparar antes de aprovar um orçamento.',
     canonical: `${BASE_URL}/manutencao-automotiva-curitiba`,
     ogImage: '/images/loja/carplus-oficina-portao-fachada-curitiba.jpg',
     schemaJSON: [
@@ -105,10 +105,15 @@ export default function ManutencaoAutomotivaHub() {
               <figcaption className="text-xs text-gray-500 mt-3">Estrutura da Carplus no Portão, em Curitiba.</figcaption>
             </figure>
             <div>
-              <h2 id="confianca-title" className={heading}>Confiança começa com informação clara</h2>
-              <p className="text-gray-600 leading-relaxed mt-6">Antes de autorizar um serviço, vale entender o que foi encontrado, quais itens serão trabalhados e como o orçamento está composto. Pergunte o que exige atenção agora e o que pode ser acompanhado depois da avaliação.</p>
-              <p className="text-gray-600 leading-relaxed mt-4">Na Carplus, o atendimento acontece na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. Conheça a oficina, consulte os serviços e converse sobre a necessidade do seu veículo.</p>
-              <div className="flex flex-wrap gap-x-5 mt-5"><Link to="/quem-somos" className={textLink}>Conhecer a Carplus</Link><Link to="/como-chegar" className={textLink}>Como chegar</Link><Link to="/servicos" className={textLink}>Todos os serviços</Link></div>
+              <h2 id="confianca-title" className={heading}>Como comparar um orçamento de oficina</h2>
+              <p className="text-gray-600 leading-relaxed mt-6">Ao comparar um auto center em Curitiba, confira se as propostas cobrem o mesmo serviço. Um valor menor pode excluir peças, mão de obra ou uma etapa de avaliação que está inclusa na outra proposta.</p>
+              <ul className="mt-4 list-disc space-y-2 pl-5 text-sm text-gray-700 leading-relaxed">
+                <li><strong>O que foi avaliado:</strong> peça para a oficina explicar o que encontrou e como isso se relaciona com o sintoma.</li>
+                <li><strong>O que está incluso:</strong> confira peças, especificações, quantidades e mão de obra. Se houver custo de avaliação, pergunte se ele entra no orçamento do reparo.</li>
+                <li><strong>O que fazer primeiro:</strong> peça para separar o que exige atenção imediata do que pode ser acompanhado depois. Combine como a oficina vai pedir sua aprovação se encontrar algo novo.</li>
+              </ul>
+              <p className="text-gray-600 leading-relaxed mt-4">Na Carplus, o atendimento acontece na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba. Se estiver comparando oficinas no Portão, confira o número 1323 antes de traçar a rota.</p>
+              <div className="flex flex-wrap gap-x-5 mt-5"><Link to="/centro-automotivo-portao" className={textLink}>Conhecer a unidade do Portão</Link><Link to="/como-chegar" className={textLink}>Como chegar</Link><Link to="/servicos" className={textLink}>Todos os serviços</Link></div>
               <div className="border-t border-gray-200 mt-6 pt-5 text-sm text-gray-600 space-y-2"><p>Segunda a sexta: 08h às 18h · Sábado: 08h às 12h</p><p>Consulte a equipe antes de planejar o atendimento.</p><a href="tel:+554130827282" className={textLink}><Phone size={16} aria-hidden="true" />{PHONE_DISPLAY}</a></div>
             </div>
           </div>
