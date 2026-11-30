@@ -32,7 +32,7 @@ export const SUSPENSION_PREMIUM: Readonly<Record<string, PremiumSuspensionData>>
       },
       {
         "label": "Componentes listados pelo fornecedor",
-        "value": "2 amortecedores dianteiros; 2 amortecedores traseiros; 1 par de feixes de molas; 1 par de suportes da barra estabilizadora; 1 par de grampos do feixe de molas; 1 kit de buchas do feixe de molas; 1 par de jumelos; 1 par de pinos; 1 kit de bandejas de suspensão; 1 kit de espaçador de cardã."
+        "value": "2 amortecedores dianteiros; 2 amortecedores traseiros; 1 par de suportes da barra estabilizadora; 1 par de grampos do feixe; 1 kit de buchas do feixe; 1 par de pinos; 1 kit de bandejas; 1 kit de espaçador de cardã. Feixes de molas e jumelos: confirmar separadamente na cotação."
       }
     ],
     "gallery": [

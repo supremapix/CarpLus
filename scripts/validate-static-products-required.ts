@@ -2,6 +2,9 @@
 // no new indexing decisions, and no successful deploy on a partial product set.
 import fs from 'node:fs';
 import { TIRES } from '../src/data';
+import { SUSPENSAO_4X4 } from '../src/data/suspensao4x4';
+import { suspensionPath } from '../src/data/suspensao4x4Details';
+import { IRONMAN_COPY } from '../src/data/ironmanCopy';
 import { getStaticRoutes } from './static-routes';
 import { resolveShellHtml, getShellTitle, outputFileFor } from './generate-static-pages';
 import { validateStaticHtml } from './static-html-validation';
@@ -38,3 +41,38 @@ for (const route of routes) {
   if (errors.length) throw new Error(`${route.path}: ${errors.join('; ')}`);
 }
 console.log(`[required-products] All ${routes.length} existing indexed products have validated route-specific HTML.`);
+
+
+const suspensionRoutes = new Map(getStaticRoutes().map(route => [route.path, route]));
+const ironman = SUSPENSAO_4X4.filter(item => item.brand === 'Ironman');
+const control = SUSPENSAO_4X4.find(item => item.ref === 'CP4X4-062');
+if (!control || control.brand === 'Ironman' || ironman.length === 0) throw new Error('Missing Ironman or other-brand control');
+const sitemap = fs.readFileSync('dist/sitemap-servicos.xml', 'utf8');
+for (const item of [...ironman, control]) {
+  const route = suspensionRoutes.get(suspensionPath(item));
+  if (!route) throw new Error(`Missing static route for ${item.ref}`);
+  if (sitemap.split(`<loc>${route.expectedCanonical}</loc>`).length !== 2) throw new Error(`Canonical must appear exactly once in sitemap: ${item.ref}`);
+  const html = fs.readFileSync(outputFileFor(route), 'utf8');
+  const schemas = [...html.matchAll(/<script\b[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)].flatMap(match => {
+    const schema = JSON.parse(match[1]);
+    return schema['@graph'] ?? [schema];
+  });
+  if (item.brand !== 'Ironman') {
+    if (!html.includes('id="faq-ficha-4x4"')) throw new Error('Existing FAQ was removed from other-brand control');
+    continue;
+  }
+  if (html.includes('id="faq-ficha-4x4"') || schemas.some(schema => schema['@type'] === 'FAQPage')) throw new Error(`Unexpected Ironman FAQ: ${item.ref}`);
+  const editorial = IRONMAN_COPY[item.ref];
+  if (!editorial) continue;
+  const products = schemas.filter(schema => schema['@type'] === 'Product');
+  const heading = textContent(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1] ?? '');
+  const title = textContent(html.match(/<title>([\s\S]*?)<\/title>/i)?.[1] ?? '');
+  if (heading !== editorial.heading || title !== editorial.title || products.length !== 1 || products[0].url !== route.expectedCanonical ||
+      products[0].sku !== item.ref || products[0].name !== editorial.heading || products[0].description !== editorial.meta) {
+    throw new Error(`Ironman editorial and metadata mismatch: ${item.ref}`);
+  }
+  if (products[0].offers || products[0].aggregateRating || products[0].review || products[0].image?.length < 2 ||
+      !textContent(html).includes(editorial.lead) || !textContent(html).includes(editorial.check) ||
+      !html.includes('id="video-catalogo-ficha"') || !html.includes('wa.me/')) throw new Error(`Incomplete Ironman HTML: ${item.ref}`);
+}
+console.log(`[ironman] ${ironman.length} fichas Ironman sem FAQ; ${Object.keys(IRONMAN_COPY).length} fichas editoriais e controle de outra marca validados.`);
