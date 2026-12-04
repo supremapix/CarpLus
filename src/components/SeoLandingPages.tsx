@@ -42,6 +42,9 @@ export function AroLandingPage({ slug: slugProp }: { slug?: string }) {
   const tires = getTiresByAro(page.aro);
   const allMeasures = getMeasuresForTires(tires);
   const measures = allMeasures.slice(0, 8);
+  const startingPrice = page.slug === 'pneu-aro-14-curitiba'
+    ? 'R$ 269'
+    : page.slug === 'pneu-aro-15-curitiba' ? 'R$ 289' : undefined;
 
   // Marcas com produto REAL neste aro; linka para a página da marca quando ela existe.
   const brandsInAro = getBrandsForTires(tires).map((name) => {
@@ -92,6 +95,7 @@ export function AroLandingPage({ slug: slugProp }: { slug?: string }) {
       metaDescription={page.metaDescription}
       canonicalPath={`/${page.slug}`}
       intro={page.intro}
+      startingPrice={startingPrice}
       tags={page.perfilTipico}
       sections={[
         { title: 'Aplicações do Aro ' + page.aro, content: page.aplicacoes },
