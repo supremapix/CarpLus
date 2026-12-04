@@ -1,3 +1,24 @@
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/Poppins-Medium.ttf") format("truetype");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/Poppins-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/Poppins-Black.ttf") format("truetype");
+}
 .cp-instagram {
   --cp-ig-gradient: linear-gradient(90deg,#833ab4,#c13584,#e1306c,#fd1d1d,#f77737,#fcaf45);
   position: relative;
@@ -62,6 +83,7 @@
   box-shadow: 0 6px 22px rgba(225,48,108,.45);
 }
 .cp-instagram h3 {
+  font-family: Poppins, system-ui, sans-serif;
   margin: 20px 0 14px;
   font-size: clamp(28px,4.2vw,44px);
   font-weight: 900;
