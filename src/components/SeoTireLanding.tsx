@@ -1,5 +1,5 @@
 import { GOOGLE_REVIEW_SUMMARY } from '../data/reviewSummary';
-import { useState } from 'react';
+import { useState, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import {
@@ -106,6 +106,7 @@ export interface SeoTireLandingProps {
   intro: string;
   tags?: string[];
   sections: SeoLandingSection[];
+  afterEditorialSections?: ReactNode;
   tires: Tire[];
   faq: FaqItem[];
   breadcrumb: { name: string; path: string }[];
@@ -194,6 +195,7 @@ export default function SeoTireLanding({
   intro,
   tags = [],
   sections,
+  afterEditorialSections,
   tires,
   faq,
   breadcrumb,
@@ -436,6 +438,8 @@ export default function SeoTireLanding({
         )}
 
         {/* Conteúdo / Seções */}
+        {afterEditorialSections && <div className="mb-14">{afterEditorialSections}</div>}
+
         <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
           {sections.map((s) => (
             <div key={s.title} className="bg-white rounded-[2rem] p-6 sm:p-8 shadow-sm border border-gray-100">

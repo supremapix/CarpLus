@@ -1,3 +1,4 @@
+import PrinxComparisonVideo, { isPrinx } from './PrinxComparisonVideo';
 import TireReplacementAdvice from './TireReplacementAdvice';
 import { useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
@@ -429,6 +430,8 @@ export default function PneuPromocaoDetalhe() {
             </div>
           </div>
         </section>
+
+        {isPrinx(tire.marca) && <div className="mb-14"><PrinxComparisonVideo /></div>}
 
         {/* Benefícios */}
         <section className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16">
