@@ -11,6 +11,7 @@ import HomeFAQ, { getHomeFaqSchema } from './HomeFAQ';
 import FinalCTA from './FinalCTA';
 import BrandsCarousel from './BrandsCarousel';
 import Footer from './Footer';
+import CarplusInstagramFeed from './CarplusInstagramFeed';
 import CarplusSearchHubs from './CarplusSearchHubs';
 import DeferredSection from './DeferredSection';
 import { ArrowRight } from 'lucide-react';
@@ -145,6 +146,7 @@ export default function Home() {
         <DeferredSection minHeight={200} unmountOnExit>
           <BrandsCarousel />
         </DeferredSection>
+        <CarplusInstagramFeed />
       </main>
 
       <Footer />
