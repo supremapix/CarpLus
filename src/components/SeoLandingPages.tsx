@@ -1,3 +1,4 @@
+import PrinxComparisonVideo, { isPrinx } from './PrinxComparisonVideo';
 import { useParams } from 'react-router-dom';
 import SeoTireLanding from './SeoTireLanding';
 import NotFound from './NotFound';
@@ -160,6 +161,7 @@ export function BrandLandingPage({ slug: slugProp }: { slug?: string }) {
       tires={tires}
       faq={page.faq}
       breadcrumb={[HOME_CRUMB, HUB_CRUMB, { name: page.marca, path: `/${page.slug}` }]}
+      afterEditorialSections={isPrinx(page.marca) ? <PrinxComparisonVideo /> : undefined}
       relatedLinksTitle="Outras marcas e aros"
       relatedLinks={relatedLinks}
       whatsappMsg={`Olá! Vi a página de pneu ${page.marca} em Curitiba e gostaria de um orçamento.`}

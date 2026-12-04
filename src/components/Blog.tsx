@@ -1,3 +1,4 @@
+import PrinxComparisonVideo, { PRINX_BLOG_URL } from './PrinxComparisonVideo';
 import { Link, useParams } from 'react-router-dom';
 import { ArrowRight, Clock, ChevronRight } from 'lucide-react';
 import Navbar from './Navbar';
@@ -33,6 +34,7 @@ export function BlogIndex() {
     <div className="max-w-6xl mx-auto px-4">
       <nav aria-label="Navegação estrutural" className="flex items-center gap-2 text-sm text-gray-600 mb-8"><Link to="/" className="underline">Início</Link><ChevronRight size={14} /><span aria-current="page">Blog</span></nav>
       <header className="max-w-3xl mb-12"><p className="font-bold uppercase tracking-widest text-gray-600 mb-3">Informação para cuidar do seu carro</p><h1 className="text-4xl md:text-6xl font-black mb-6">Blog <span className="text-primary">Carplus</span></h1><p className="text-lg text-gray-600 leading-relaxed">Orientações práticas sobre pneus, manutenção e segurança. Consulte as fontes de cada matéria e siga sempre o manual do seu veículo.</p></header>
+      <p className="mb-8"><Link className="font-bold underline underline-offset-4" to={PRINX_BLOG_URL}>Veja em vídeo: Prinx x marca tradicional</Link></p>
       <div className="grid md:grid-cols-2 gap-8">{BLOG_POSTS.map(post => <PostCard key={post.slug} post={post} />)}</div>
     </div>
   </main><Footer /></div>;
@@ -55,6 +57,7 @@ function Article({ post }: { post: BlogPost }) {
       </header>
       <nav aria-label="Nesta matéria" className="rounded-xl bg-gray-50 border border-gray-200 p-6 mb-10"><p className="font-bold mb-3">Nesta matéria</p><ol className="list-decimal pl-5 space-y-2">{post.sections.map((s, i) => <li key={s.heading}><a href={`#secao-${i + 1}`} className="underline underline-offset-4 hover:text-primary">{s.heading}</a></li>)}</ol></nav>
       {post.sections.map((section, i) => <section id={`secao-${i + 1}`} key={section.heading} className="scroll-mt-32 mb-10"><h2 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{section.heading}</h2>{section.paragraphs.map(p => <p key={p} className="text-gray-700 leading-8 mb-4">{p}</p>)}{section.bullets && <ul className="list-disc pl-6 space-y-3 text-gray-700 leading-7">{section.bullets.map(b => <li key={b}>{b}</li>)}</ul>}</section>)}
+      {post.slug === 'etiqueta-inmetro-pneus-como-ler' && <div className="mb-10"><PrinxComparisonVideo /></div>}
       <aside className="rounded-xl border border-gray-200 p-6 mb-10"><h2 className="text-xl font-bold mb-3">Fontes e orientações</h2><p className="text-sm text-gray-600 leading-relaxed mb-4">Conteúdo informativo. Não substitui o manual do veículo nem uma inspeção presencial. Consulte as orientações específicas dos fabricantes.</p><ul className="space-y-3">{post.sources.map(s => <li key={s.url}><a href={s.url} className="underline underline-offset-4 break-words text-gray-700">{s.label}</a></li>)}</ul></aside>
       <aside className="rounded-xl bg-dark text-white p-6 mb-10"><h2 className="text-2xl font-bold mb-3">Precisa de orientação em Curitiba?</h2><p className="text-white/80 mb-4">A Carplus atende no Portão. Conheça nossos serviços e entre em contato para avaliar a necessidade do seu veículo.</p><ul className="space-y-3">{post.relatedLinks.map(l => <li key={l.href}><Link to={l.href} className="underline underline-offset-4 font-bold">{l.label}</Link></li>)}</ul></aside>
       <section><h2 className="text-2xl font-bold mb-4">Continue lendo</h2><ul className="space-y-4">{BLOG_POSTS.filter(p => p.slug !== post.slug).map(p => <li key={p.slug}><Link to={`/blog/${p.slug}`} className="underline underline-offset-4 font-medium">{p.title}</Link></li>)}</ul><Link to="/blog" className="inline-block mt-8 font-bold underline">Voltar ao blog</Link></section>
