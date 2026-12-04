@@ -104,6 +104,7 @@ export interface SeoTireLandingProps {
   metaDescription: string;
   canonicalPath: string;
   intro: string;
+  startingPrice?: string;
   tags?: string[];
   sections: SeoLandingSection[];
   tires: Tire[];
@@ -192,6 +193,7 @@ export default function SeoTireLanding({
   metaDescription,
   canonicalPath,
   intro,
+  startingPrice,
   tags = [],
   sections,
   tires,
@@ -309,6 +311,15 @@ export default function SeoTireLanding({
             </h1>
             <p className="text-base sm:text-lg md:text-xl text-white/80 font-medium leading-relaxed max-w-3xl text-pretty [text-shadow:_0_1px_8px_rgb(0_0_0_/_50%)]">{intro}</p>
 
+            {startingPrice && (
+              <div className="mt-5 max-w-fit rounded-xl border border-white/25 bg-black/65 px-4 py-3 sm:px-5">
+                <p className="text-base font-semibold text-white sm:text-lg">
+                  Pneus a partir de <strong className="text-2xl font-extrabold sm:text-3xl">{startingPrice}</strong>
+                </p>
+                <p className="mt-1 text-sm text-white/90">Consulte modelos, medidas e disponibilidade.</p>
+              </div>
+            )}
+
             {tags.length > 0 && (
               <div className="flex flex-wrap gap-2 mt-6">
                 {tags.map((tag) => (
@@ -336,7 +347,7 @@ export default function SeoTireLanding({
                 href={`tel:+${WHATSAPP_NUMBER}`}
                 className="flex min-h-12 items-center justify-center gap-3 bg-white text-black px-6 sm:px-8 rounded-full font-bold text-sm sm:text-base hover:bg-gray-100 transition-all"
               >
-                <Phone size={20} /> {PHONE_DISPLAY}
+                <Phone size={20} /> {startingPrice ? `Ligar: ${PHONE_DISPLAY}` : PHONE_DISPLAY}
               </a>
             </div>
           </div>
