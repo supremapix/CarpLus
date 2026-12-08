@@ -187,7 +187,7 @@ export default function PneusCuritibaHub() {
               </a>
               <Link
                 to="/como-chegar"
-                className="flex min-h-12 items-center justify-center gap-2.5 bg-primary hover:bg-yellow-400 text-dark font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm whitespace-nowrap sm:min-w-[140px]"
+                className="flex min-h-12 items-center justify-center gap-2.5 bg-primary hover:bg-primary-light text-dark font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm whitespace-nowrap sm:min-w-[140px]"
               >
                 <Navigation size={17} className="shrink-0" />
                 <span>Como Chegar</span>
@@ -457,7 +457,7 @@ export default function PneusCuritibaHub() {
               </div>
               <Link
                 to="/como-chegar"
-                className="w-full min-h-11 flex items-center justify-center gap-2 bg-primary hover:bg-yellow-400 text-dark font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm"
+                className="w-full min-h-11 flex items-center justify-center gap-2 bg-primary hover:bg-primary-light text-dark font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm"
               >
                 <Navigation size={17} className="shrink-0" />
                 <span>Como Chegar (Mapa Completo)</span>

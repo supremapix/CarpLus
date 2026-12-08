@@ -1682,7 +1682,7 @@ export default function ServiceDetail() {
                   href="https://wa.me/554130827282?text=Olá! Tenho interesse no serviço de Conserto de Rodas. Pode me dar mais informações e orçamento?"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-primary text-black px-8 py-4 rounded-full font-bold text-sm uppercase tracking-tight hover:bg-yellow-400 transition-colors shadow-lg shadow-primary/30"
+                  className="inline-flex items-center gap-2 bg-primary text-black px-8 py-4 rounded-full font-bold text-sm uppercase tracking-tight hover:bg-primary-light transition-colors shadow-lg shadow-primary/30"
                 >
                   <MessageSquare size={18} /> Solicitar Orcamento via WhatsApp
                 </a>
@@ -1757,7 +1757,7 @@ export default function ServiceDetail() {
             <div className="text-center mt-10">
               <Link 
                 to="/pneus"
-                className="inline-flex items-center gap-2 bg-primary text-black px-8 py-4 rounded-full font-bold uppercase tracking-tight hover:bg-yellow-400 transition-all shadow-lg"
+                className="inline-flex items-center gap-2 bg-primary text-black px-8 py-4 rounded-full font-bold uppercase tracking-tight hover:bg-primary-light transition-all shadow-lg"
               >
                 Ver Todos os Pneus <ChevronRight size={20} />
               </Link>

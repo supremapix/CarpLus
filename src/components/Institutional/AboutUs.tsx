@@ -19,9 +19,9 @@ export default function AboutUs() {
   return (
     <div className="bg-white min-h-screen">
       <Navbar />
-      <main className="pt-[120px] pb-16">
+      <main className="pb-16">
         {/* Hero Section */}
-        <section className="max-w-5xl mx-auto px-4 text-center mb-12 md:mb-16">
+        <section className="cp-page-hero cp-hero-about mb-12 px-4 text-center md:mb-16">
           <motion.h1 
             initial={{ opacity: 0, y: -20 }}
             animate={{ opacity: 1, y: 0 }}

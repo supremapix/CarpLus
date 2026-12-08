@@ -85,9 +85,9 @@ export default function QuickTips() {
       aria-expanded={open}
       aria-controls={open ? 'quick-tips-dialog' : undefined}
       aria-label="Abrir dicas e dúvidas rápidas"
-      className="fixed bottom-4 left-1/2 z-40 flex min-h-11 -translate-x-1/2 items-center gap-1.5 rounded-full border border-white/30 bg-dark px-3 text-sm font-bold text-white shadow-lg focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+      data-testid="quick-tips-button" style={{ marginBottom: 'env(safe-area-inset-bottom)' }} className="fixed bottom-3 left-1/2 z-40 flex min-h-11 -translate-x-1/2 items-center gap-1.5 rounded-full border border-primary/40 bg-ink/90 px-4 text-sm font-bold text-white shadow-xl shadow-black/30 backdrop-blur-md transition-colors hover:border-primary hover:text-primary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary md:bottom-5"
     >
-      <Lightbulb size={18} aria-hidden="true" /> Dicas
+      <Lightbulb size={18} aria-hidden="true" className="text-primary" /> Dicas
     </button>
     {open && <div className="fixed inset-0 z-[120] flex items-center justify-center bg-black/75 p-4" onClick={() => setOpen(false)}>
       <div
@@ -96,7 +96,7 @@ export default function QuickTips() {
         role="dialog"
         aria-modal="true"
         aria-labelledby="quick-tips-heading"
-        className="max-h-[85dvh] w-full max-w-md overflow-y-auto rounded-2xl bg-white p-5 text-dark shadow-xl"
+        className="max-h-[85dvh] w-full max-w-md overflow-y-auto rounded-3xl bg-white p-6 text-dark shadow-2xl cp-rise"
         onClick={(event) => event.stopPropagation()}
       >
         <div className="mb-4 flex items-start justify-between gap-3">
@@ -110,7 +110,7 @@ export default function QuickTips() {
           href={`https://wa.me/554130827282?text=${encodeURIComponent('Olá! Gostaria de tirar uma dúvida sobre esta página da Carplus: https://www.carpluspneuseoficina.com.br' + pathname)}`}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-6 flex min-h-12 items-center justify-center gap-2 rounded-lg bg-dark px-4 py-3 text-base font-bold text-white"
+          className="cp-btn cp-btn-dark mt-6 w-full"
         ><MessageSquare size={20} aria-hidden="true" /> Consultar a equipe no WhatsApp</a>
         <p className="mt-3 text-sm text-gray-600">Abre o WhatsApp; nenhuma mensagem é enviada automaticamente.</p>
       </div>

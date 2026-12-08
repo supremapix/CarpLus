@@ -18,7 +18,7 @@ const DESCRIPTION = 'Consulte kits de suspensão 4x4, lift, amortecedores, molas
 const HERO = '/images/suspensao-4x4/hero-oficina-4x4.jpg';
 const INSTAGRAM = 'https://www.instagram.com/reel/Dfrqw4itmjx/';
 const CX = 'mx-auto max-w-7xl px-4 md:px-6';
-const BTN = 'inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-center text-sm font-bold text-dark hover:bg-yellow-400 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-500';
+const BTN = 'inline-flex min-h-12 items-center justify-center gap-2 rounded-md bg-primary px-5 py-3 text-center text-sm font-bold text-dark hover:bg-primary-light focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-500';
 const CTA = (ref?: string) => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
   `Olá! Quero um orçamento de suspensão 4x4 na Carplus.${ref ? ` Referência: ${ref}.` : ''} Meu veículo é [marca/modelo], ano [ano], versão [versão]. Uso principal: [cidade, carga, estrada de terra ou trilha].`
 )}`;
@@ -170,7 +170,7 @@ export default function Suspensao4x4() {
               <nav aria-label="Paginação do catálogo 4x4" className="mt-6 flex flex-wrap items-center justify-center gap-2 rounded-lg border border-gray-200 bg-white px-3 py-3 sm:gap-3">
                 <button type="button" disabled={currentPage === 1} onClick={() => goToPage(currentPage - 1)} className="inline-flex min-h-11 items-center rounded-md border border-gray-300 px-3 text-sm font-bold hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-amber-700 disabled:cursor-default disabled:opacity-45">Anterior</button>
                 <span className="min-w-24 text-center text-sm font-bold text-gray-700">Página {currentPage} de {pageCount}</span>
-                <button type="button" disabled={currentPage === pageCount} onClick={() => goToPage(currentPage + 1)} className="inline-flex min-h-11 items-center rounded-md bg-primary px-3 text-sm font-bold text-dark hover:bg-yellow-400 focus-visible:outline-2 focus-visible:outline-amber-700 disabled:cursor-default disabled:opacity-45">Próxima</button>
+                <button type="button" disabled={currentPage === pageCount} onClick={() => goToPage(currentPage + 1)} className="inline-flex min-h-11 items-center rounded-md bg-primary px-3 text-sm font-bold text-dark hover:bg-primary-light focus-visible:outline-2 focus-visible:outline-amber-700 disabled:cursor-default disabled:opacity-45">Próxima</button>
               </nav>
             )}
           </div>

@@ -43,10 +43,10 @@ export default function Sitemap() {
   return (
     <div className="bg-white min-h-screen">
       <Navbar />
-      <main className="pt-32 md:pt-36 pb-24">
+      <main className="pb-24">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="mb-16 text-center">
-            <h1 className="text-6xl mb-4 italic uppercase tracking-tighter">Sitemap <span className="text-primary italic">Carplus</span></h1>
+          <div className="cp-page-hero cp-bleed cp-hero-sitemap mb-16 text-center">
+            <h1 className="text-5xl md:text-6xl mb-4 uppercase tracking-tight">Sitemap <span className="text-primary italic">Carplus</span></h1>
             <p className="text-xl text-gray-500">Mapa completo de navegação do site e regiões atendidas.</p>
           </div>
 

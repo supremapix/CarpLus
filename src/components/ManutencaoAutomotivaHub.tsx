@@ -12,7 +12,7 @@ const contactUrl = (classic = false) => `https://wa.me/${WHATSAPP_NUMBER}?text=$
 )}`;
 const container = 'max-w-7xl mx-auto px-4 md:px-6';
 const heading = 'text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tight italic leading-tight';
-const primaryButton = 'inline-flex min-h-12 items-center justify-center gap-2 bg-primary hover:bg-yellow-400 text-dark font-bold text-sm px-5 py-3 rounded-md transition-colors text-center';
+const primaryButton = 'inline-flex min-h-12 items-center justify-center gap-2 bg-primary hover:bg-primary-light text-dark font-bold text-sm px-5 py-3 rounded-md transition-colors text-center';
 const textLink = 'inline-flex min-h-11 items-center gap-1 font-bold text-sm underline underline-offset-4 hover:text-amber-700';
 const services = [
   ['Revisão geral', '/servico/revisao-geral', 'Para organizar a manutenção do veículo.'],

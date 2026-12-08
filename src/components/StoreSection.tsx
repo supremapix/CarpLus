@@ -92,7 +92,7 @@ export default function StoreSection() {
             <div className="mt-8 flex flex-col justify-center gap-3 sm:flex-row lg:justify-start">
               <Link
                 to="/pneus"
-                className="flex min-h-11 items-center justify-center gap-2 rounded-md bg-primary px-6 text-xs sm:text-sm font-bold uppercase tracking-wider text-black shadow-sm transition-colors hover:bg-yellow-400"
+                className="flex min-h-11 items-center justify-center gap-2 rounded-md bg-primary px-6 text-xs sm:text-sm font-bold uppercase tracking-wider text-black shadow-sm transition-colors hover:bg-primary-light"
               >
                 Ver pneus
               </Link>

@@ -19,69 +19,51 @@ export default function FinalCTA({
   const whatsappUrl = `https://wa.me/554130827282?text=${encodeURIComponent(whatsappMessage)}`;
 
   return (
-    <section className="py-14 md:py-20 bg-dark text-white relative border-t border-white/10" aria-label="Contato e localização">
-      <div className="max-w-5xl mx-auto px-4 sm:px-6 relative z-10 text-center">
-        {/* Badge */}
-        <div className="inline-flex items-center gap-2 bg-primary/10 border border-primary/30 text-primary text-[11px] sm:text-xs font-bold uppercase tracking-widest px-3.5 py-1.5 rounded-sm mb-6">
+    <section className="cp-grain relative overflow-hidden bg-ink py-20 text-white md:py-28" aria-label="Contato e localização" data-testid="final-cta">
+      <img src="/images/galeria/fachada-carro.webp" alt="" aria-hidden="true" loading="lazy" className="absolute inset-0 h-full w-full object-cover opacity-20" />
+      <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/80 to-ink" />
+      <div className="absolute left-1/2 top-0 h-72 w-[48rem] -translate-x-1/2 rounded-full bg-primary/20 blur-[110px]" aria-hidden="true" />
+      <div className="relative z-[2] mx-auto max-w-5xl px-4 text-center sm:px-6">
+        <div className="mb-7 inline-flex items-center gap-2 rounded-full border border-primary/30 bg-primary/10 px-4 py-1.5 text-[11px] font-bold uppercase tracking-widest text-primary backdrop-blur sm:text-xs">
           <ShieldCheck size={15} className="shrink-0" />
           <span>{badge}</span>
         </div>
 
-        {/* Title */}
-        <h2 className="text-2xl sm:text-3xl md:text-5xl font-black uppercase tracking-tight text-white mb-4 max-w-3xl mx-auto leading-tight italic">
+        <h2 className="mx-auto mb-5 max-w-3xl text-3xl font-bold leading-[1.05] tracking-tight text-white sm:text-4xl md:text-6xl">
           {title}
         </h2>
 
-        {/* Subtitle */}
-        <p className="text-sm sm:text-base md:text-lg text-white/80 max-w-2xl mx-auto mb-8 md:mb-10 leading-relaxed font-normal">
+        <p className="mx-auto mb-10 max-w-2xl text-sm leading-relaxed text-white/70 sm:text-base md:text-lg">
           {subtitle}
         </p>
 
-        {/* Actions Grid */}
-        <div className="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3 max-w-2xl mx-auto mb-10">
-          {/* Primary CTA: WhatsApp */}
-          <a
-            href={whatsappUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="flex min-h-12 w-full sm:w-auto items-center justify-center gap-2.5 bg-[#25D366] hover:bg-[#20bd5a] text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-6 py-3 rounded-md border border-emerald-500/20 shadow-sm transition-colors whitespace-nowrap sm:min-w-[200px]"
-          >
+        <div className="mx-auto mb-12 flex max-w-2xl flex-col items-stretch justify-center gap-3 sm:flex-row sm:items-center">
+          <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="cp-btn cp-btn-whats min-h-14 px-7" data-testid="final-cta-whatsapp">
             <MessageSquare size={18} className="shrink-0" />
             <span>{primaryActionText}</span>
           </a>
-
-          {/* Secondary CTA: Phone */}
-          <a
-            href="tel:+554130827282"
-            className="flex min-h-12 w-full sm:w-auto items-center justify-center gap-2 bg-white/10 hover:bg-white/20 border border-white/20 text-white font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors whitespace-nowrap sm:min-w-[170px]"
-          >
+          <a href="tel:+554130827282" className="cp-btn cp-btn-ghost min-h-14" data-testid="final-cta-phone">
             <Phone size={17} className="shrink-0" />
             <span>(41) 3082-7282</span>
           </a>
-
-          {/* Tertiary CTA: Como Chegar */}
-          <Link
-            to="/como-chegar"
-            className="flex min-h-12 w-full sm:w-auto items-center justify-center gap-2 bg-primary hover:bg-yellow-400 text-dark font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm whitespace-nowrap sm:min-w-[160px]"
-          >
+          <Link to="/como-chegar" className="cp-btn cp-btn-primary min-h-14" data-testid="final-cta-directions">
             <Navigation size={17} className="shrink-0" />
             <span>Como Chegar</span>
           </Link>
         </div>
 
-        {/* Quick Location & Schedule Strip */}
-        <div className="pt-6 border-t border-white/10 flex flex-wrap items-center justify-center gap-y-2 gap-x-6 text-xs text-white/60">
-          <span className="flex items-center gap-1.5">
-            <MapPin size={14} className="text-primary shrink-0" />
+        <div className="mx-auto grid max-w-3xl gap-3 text-xs text-white/70 sm:grid-cols-3">
+          <span className="flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 backdrop-blur">
+            <MapPin size={15} className="shrink-0 text-primary" />
             Av. Pres. Arthur da Silva Bernardes, 1323 – Portão, Curitiba
           </span>
-          <span className="hidden sm:inline opacity-30">•</span>
-          <span className="flex items-center gap-1.5">
-            <Clock size={14} className="text-primary shrink-0" />
+          <span className="flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 backdrop-blur">
+            <Clock size={15} className="shrink-0 text-primary" />
             Seg–Sex 8h–18h · Sáb 8h–12h
           </span>
-          <span className="hidden sm:inline opacity-30">•</span>
-          <span>Acesso fácil com vagas para clientes</span>
+          <span className="flex items-center justify-center gap-2 rounded-2xl border border-white/10 bg-white/[0.04] px-4 py-3 backdrop-blur">
+            Acesso fácil com vagas para clientes
+          </span>
         </div>
       </div>
     </section>

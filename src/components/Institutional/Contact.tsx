@@ -15,10 +15,10 @@ export default function Contact() {
   return (
     <div className="bg-white min-h-screen">
       <Navbar />
-      <main className="pt-[130px] pb-24">
+      <main className="pb-24">
         <div className="max-w-7xl mx-auto px-4">
-          <div className="text-center mb-16">
-            <h1 className="text-6xl mb-4">Entre em <span className="text-primary italic">Contato</span></h1>
+          <div className="cp-page-hero cp-bleed cp-hero-contato text-center mb-16">
+            <h1 className="text-5xl md:text-6xl mb-4">Entre em <span className="text-primary italic">Contato</span></h1>
             <p className="text-xl text-gray-500">Agende sua revisão ou peça um orçamento de pneus agora mesmo.</p>
           </div>
 

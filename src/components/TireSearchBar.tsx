@@ -173,7 +173,7 @@ export default function TireSearchBar() {
                   <button
                     onClick={handleSearch}
                     disabled={!aro}
-                    className="flex-1 min-h-12 bg-primary hover:bg-yellow-400 disabled:bg-gray-400 disabled:cursor-not-allowed text-black px-5 py-3.5 rounded-md font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-sm"
+                    className="flex-1 min-h-12 bg-primary hover:bg-primary-light disabled:bg-gray-400 disabled:cursor-not-allowed text-black px-5 py-3.5 rounded-md font-bold text-xs sm:text-sm uppercase tracking-wider flex items-center justify-center gap-2 transition-colors shadow-sm"
                   >
                     <Search size={18} />
                     <span>Pesquisar Pneus</span>

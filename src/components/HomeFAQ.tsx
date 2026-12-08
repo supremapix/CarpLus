@@ -195,7 +195,7 @@ export default function HomeFAQ() {
         <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link
             to="/faq"
-            className="flex min-h-12 w-full items-center justify-center rounded-md bg-primary px-6 text-sm font-bold uppercase tracking-tight text-black transition-colors hover:bg-yellow-400 sm:w-auto"
+            className="flex min-h-12 w-full items-center justify-center rounded-md bg-primary px-6 text-sm font-bold uppercase tracking-tight text-black transition-colors hover:bg-primary-light sm:w-auto"
           >
             Ver todas as perguntas
           </Link>

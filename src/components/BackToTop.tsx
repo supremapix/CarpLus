@@ -29,7 +29,8 @@ export default function BackToTop() {
   return (
     <button
       onClick={scrollToTop}
-      className={`fixed bottom-20 left-4 z-40 bg-primary hover:bg-primary/90 text-black p-3 rounded-full shadow-lg hover:shadow-xl group transition-all duration-200 ${
+      data-testid="back-to-top-button"
+      className={`fixed bottom-24 right-3 z-40 rounded-full border border-white/15 bg-ink/90 p-3 text-primary shadow-xl backdrop-blur-md group transition-all duration-300 hover:bg-primary hover:text-black md:bottom-40 md:right-5 ${
         isVisible ? 'opacity-100 translate-y-0 scale-100 pointer-events-auto' : 'opacity-0 translate-y-5 scale-90 pointer-events-none'
       }`}
       aria-label="Voltar ao topo"
@@ -37,7 +38,7 @@ export default function BackToTop() {
       aria-hidden={!isVisible}
       tabIndex={isVisible ? 0 : -1}
     >
-      <ArrowUp size={24} className="group-hover:-translate-y-1 transition-transform" />
+      <ArrowUp size={22} className="group-hover:-translate-y-1 transition-transform" />
     </button>
   );
 }

@@ -545,7 +545,7 @@ export default function NeighborhoodDetail() {
             <div className="text-center mt-10">
               <Link
                 to="/pneus"
-                className="inline-flex items-center gap-2 bg-primary text-black px-8 py-4 rounded-full font-bold uppercase tracking-tight hover:bg-yellow-400 transition-all shadow-lg"
+                className="inline-flex items-center gap-2 bg-primary text-black px-8 py-4 rounded-full font-bold uppercase tracking-tight hover:bg-primary-light transition-all shadow-lg"
               >
                 Ver Todos os Pneus <ChevronRight size={20} />
               </Link>

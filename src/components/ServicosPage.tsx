@@ -93,7 +93,7 @@ function ServiceCard({ service, categoryId }: { service: Service; categoryId: st
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Agendar ${service.name} via WhatsApp`}
-            className="bg-primary text-black px-3 py-2 rounded-full font-bold text-xs uppercase tracking-tight flex items-center gap-1.5 hover:bg-yellow-400 transition-colors group-hover:shadow-md group-hover:shadow-primary/20"
+            className="bg-primary text-black px-3 py-2 rounded-full font-bold text-xs uppercase tracking-tight flex items-center gap-1.5 hover:bg-primary-light transition-colors group-hover:shadow-md group-hover:shadow-primary/20"
           >
             <MessageSquare size={12} />
           </a>
@@ -237,8 +237,7 @@ export default function ServicosPage() {
       })}} />
 
       {/* Hero */}
-      <section className="pt-28 pb-12 px-4 bg-white text-center relative overflow-hidden">
-        <div className="absolute top-0 left-0 right-0 h-1 bg-primary" />
+      <section className="cp-page-hero cp-hero-servicos px-4 text-center">
         <div className="max-w-3xl mx-auto">
           {/* Breadcrumb */}
           <nav className="text-xs text-gray-500 mb-6 flex items-center justify-center gap-2" aria-label="Breadcrumb">
@@ -257,7 +256,7 @@ export default function ServicosPage() {
           <div className="mt-6 flex flex-wrap items-center justify-center gap-3">
             <Link
               to="/manutencao-automotiva-curitiba"
-              className="inline-flex items-center gap-2 bg-primary hover:bg-yellow-400 text-gray-900 px-5 py-2.5 rounded-md text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors shadow-xs"
+              className="inline-flex items-center gap-2 bg-primary hover:bg-primary-light text-gray-900 px-5 py-2.5 rounded-md text-xs sm:text-sm font-bold uppercase tracking-wider transition-colors shadow-xs"
             >
               <Wrench size={16} />
               Hub de Manutenção Automotiva no Portão
@@ -289,7 +288,7 @@ export default function ServicosPage() {
       {/* Sticky Category Navigation */}
       <div 
         ref={navRef}
-        className="sticky top-0 z-50 bg-[#111] border-b border-primary/30 shadow-lg shadow-black/20"
+        className="sticky top-16 z-30 bg-[#111] border-b border-primary/30 shadow-lg shadow-black/20"
       >
         <div className="max-w-7xl mx-auto px-4">
           {/* Scrollable nav with touch support */}

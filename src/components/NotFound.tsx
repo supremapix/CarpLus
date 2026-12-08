@@ -177,7 +177,7 @@ export default function NotFound() {
                 </div>
                 <button
                   type="submit"
-                  className="bg-primary hover:bg-yellow-400 text-gray-900 font-bold px-5 sm:px-6 py-3.5 rounded-r-md text-xs sm:text-sm uppercase tracking-wider transition-colors shrink-0 shadow-sm cursor-pointer"
+                  className="bg-primary hover:bg-primary-light text-gray-900 font-bold px-5 sm:px-6 py-3.5 rounded-r-md text-xs sm:text-sm uppercase tracking-wider transition-colors shrink-0 shadow-sm cursor-pointer"
                 >
                   Buscar
                 </button>
@@ -188,7 +188,7 @@ export default function NotFound() {
             <div className="flex flex-wrap items-center justify-center gap-3">
               <Link
                 to="/"
-                className="inline-flex min-h-11 items-center justify-center gap-2 bg-primary hover:bg-yellow-400 text-gray-900 font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm"
+                className="inline-flex min-h-11 items-center justify-center gap-2 bg-primary hover:bg-primary-light text-gray-900 font-bold text-xs sm:text-sm uppercase tracking-wider px-5 py-3 rounded-md transition-colors shadow-sm"
               >
                 <Home size={16} />
                 <span>Voltar para início</span>

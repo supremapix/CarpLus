@@ -213,7 +213,7 @@ export default function HomeServicesCompact() {
           <div className="flex flex-col sm:flex-row gap-3 w-full lg:w-auto shrink-0">
             <Link
               to="/como-chegar"
-              className="flex min-h-11 items-center justify-center gap-2 bg-primary hover:bg-yellow-400 text-black px-6 rounded-md font-bold text-xs sm:text-sm uppercase tracking-wider transition-colors"
+              className="flex min-h-11 items-center justify-center gap-2 bg-primary hover:bg-primary-light text-black px-6 rounded-md font-bold text-xs sm:text-sm uppercase tracking-wider transition-colors"
             >
               Como Chegar
             </Link>

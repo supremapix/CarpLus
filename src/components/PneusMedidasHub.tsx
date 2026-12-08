@@ -162,7 +162,7 @@ export default function PneusMedidasHub() {
               href={waHref}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-primary text-black px-6 py-3 rounded-full font-bold hover:bg-yellow-400 transition-all uppercase italic tracking-tighter text-sm"
+              className="inline-flex items-center gap-2 bg-primary text-black px-6 py-3 rounded-full font-bold hover:bg-primary-light transition-all uppercase italic tracking-tighter text-sm"
             >
               <Search size={16} /> Não sei minha medida
             </a>
@@ -243,7 +243,7 @@ export default function PneusMedidasHub() {
               ))}
               <Link
                 to="/pneus-curitiba"
-                className="bg-primary text-black px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-tight hover:bg-yellow-400 transition-all inline-flex items-center gap-1"
+                className="bg-primary text-black px-5 py-2.5 rounded-full font-bold text-xs uppercase tracking-tight hover:bg-primary-light transition-all inline-flex items-center gap-1"
               >
                 Central de Pneus <ChevronRight size={14} />
               </Link>

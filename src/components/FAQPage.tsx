@@ -210,7 +210,7 @@ export default function FAQPage() {
       />
 
       {/* Hero Section */}
-      <section className="relative pt-32 pb-16 bg-white overflow-hidden">
+      <section className="cp-page-hero cp-hero-faq">
         <div className="absolute inset-0 opacity-20">
           <div className="absolute top-20 left-10 w-72 h-72 bg-primary rounded-full blur-3xl" />
           <div className="absolute bottom-10 right-10 w-96 h-96 bg-primary rounded-full blur-3xl" />

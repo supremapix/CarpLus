@@ -29,10 +29,9 @@ function PostCard({ post }: { post: BlogPost }) {
 
 export function BlogIndex() {
   useSEO({ title: 'Blog Carplus: cuidados com pneus e segurança no carro', description: 'Guias sobre calibragem, danos nos pneus, etiqueta do Inmetro e preparação para viagens. Informação prática com fontes para cuidar do seu carro.', canonical: `${BASE}/blog`, schemaJSON: [breadcrumb(), { '@context': 'https://schema.org', '@type': 'Blog', name: 'Blog Carplus', url: `${BASE}/blog`, blogPost: BLOG_POSTS.map(p => ({ '@type': 'BlogPosting', headline: p.title, url: `${BASE}/blog/${p.slug}`, datePublished: p.publishedAt })) }] });
-  return <div className="bg-gray-50 min-h-screen text-dark"><Navbar /><main className="pt-32 md:pt-40 pb-20">
+  return <div className="bg-gray-50 min-h-screen text-dark"><Navbar /><main className="pb-20">
     <div className="max-w-6xl mx-auto px-4">
-      <nav aria-label="Navegação estrutural" className="flex items-center gap-2 text-sm text-gray-600 mb-8"><Link to="/" className="underline">Início</Link><ChevronRight size={14} /><span aria-current="page">Blog</span></nav>
-      <header className="max-w-3xl mb-12"><p className="font-bold uppercase tracking-widest text-gray-600 mb-3">Informação para cuidar do seu carro</p><h1 className="text-4xl md:text-6xl font-black mb-6">Blog <span className="text-primary">Carplus</span></h1><p className="text-lg text-gray-600 leading-relaxed">Orientações práticas sobre pneus, manutenção e segurança. Consulte as fontes de cada matéria e siga sempre o manual do seu veículo.</p></header>
+      <header className="cp-page-hero cp-bleed cp-hero-blog mb-12"><div className="max-w-3xl"><nav aria-label="Navegação estrutural" className="flex items-center gap-2 text-sm text-gray-600 mb-8"><Link to="/" className="underline">Início</Link><ChevronRight size={14} /><span aria-current="page">Blog</span></nav><p className="font-bold uppercase tracking-widest text-gray-600 mb-3">Informação para cuidar do seu carro</p><h1 className="text-4xl md:text-6xl font-black mb-6">Blog <span className="text-primary">Carplus</span></h1><p className="text-lg text-gray-600 leading-relaxed">Orientações práticas sobre pneus, manutenção e segurança. Consulte as fontes de cada matéria e siga sempre o manual do seu veículo.</p></div></header>
       <div className="grid md:grid-cols-2 gap-8">{BLOG_POSTS.map(post => <PostCard key={post.slug} post={post} />)}</div>
     </div>
   </main><Footer /></div>;

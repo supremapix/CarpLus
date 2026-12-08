@@ -46,28 +46,29 @@ export default function FloatingActions() {
     } catch { setStatus('Não foi possível copiar automaticamente. Selecione e copie o link abaixo.'); }
   };
   return <>
-    <div className="fixed bottom-4 left-4 z-40" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
-      <button ref={trigger} type="button" aria-label="Compartilhar esta página" aria-expanded={open} aria-controls="global-share-panel"
-        className="flex min-h-12 min-w-12 items-center justify-center gap-2 rounded-full bg-dark px-4 text-white shadow-lg border border-white/30"
+    <div aria-hidden="true" className="cp-glass fixed inset-x-0 bottom-0 z-30 border-t border-white/10 md:hidden" style={{ height: 'calc(4.25rem + env(safe-area-inset-bottom))' }} />
+    <div className="fixed bottom-2.5 left-3 z-40 md:bottom-5 md:left-5" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+      <button ref={trigger} type="button" aria-label="Compartilhar esta página" aria-expanded={open} aria-controls="global-share-panel" data-testid="floating-share-button"
+        className="flex min-h-12 min-w-12 items-center justify-center gap-2 rounded-full border border-white/15 bg-ink/90 px-4 text-sm font-semibold text-white shadow-xl shadow-black/30 backdrop-blur-md transition-all hover:-translate-y-0.5 hover:border-primary hover:text-primary"
         onClick={() => {
           if (open) { close(); return; }
           setContext({ title: document.title, url: window.location.href, image: document.querySelector<HTMLMetaElement>('meta[property="og:image"]')?.content ?? '' });
           setStatus(''); setOpen(true);
-        }}><Share2 size={20} aria-hidden="true" /><span className="hidden sm:inline">Compartilhar</span></button>
+        }}><Share2 size={19} aria-hidden="true" /><span className="hidden sm:inline">Compartilhar</span></button>
     </div>
     {open && <div className="fixed inset-0 z-[1100] flex items-end justify-start bg-black/40 p-4 sm:items-center" onClick={(e) => { if (e.target === e.currentTarget) close(); }}>
-      <div ref={panel} id="global-share-panel" role="dialog" aria-modal="true" aria-labelledby="global-share-title" className="w-full max-w-sm max-h-[85dvh] overflow-y-auto rounded-2xl bg-white p-5 text-dark shadow-2xl">
+      <div ref={panel} id="global-share-panel" role="dialog" aria-modal="true" aria-labelledby="global-share-title" className="w-full max-w-sm max-h-[85dvh] overflow-y-auto rounded-3xl bg-white p-6 text-dark shadow-2xl">
         <div className="flex items-center justify-between gap-3"><h2 id="global-share-title" className="text-xl">Recomendar esta página</h2><button type="button" onClick={close} aria-label="Fechar compartilhamento" className="min-h-11 min-w-11 flex items-center justify-center"><X aria-hidden="true" /></button></div>
         <p className="my-3 text-sm">Compartilhe o título e o link. A publicação só acontece se você confirmar na rede escolhida.</p>
-        <div className="grid grid-cols-2 gap-2">{links.map(([name, href]) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" className="flex min-h-12 items-center justify-center rounded-lg border border-gray-300 px-3 text-base font-semibold hover:bg-gray-100" aria-label={`Compartilhar no ${name} (abre nova aba)`}>{name}</a>)}</div>
-        <button type="button" onClick={copy} className="mt-3 flex min-h-12 w-full items-center justify-center gap-2 rounded-lg bg-primary px-3 font-bold"><Copy size={18} aria-hidden="true" />Copiar texto e link</button>
+        <div className="grid grid-cols-2 gap-2">{links.map(([name, href]) => <a key={name} href={href} target="_blank" rel="noopener noreferrer" className="flex min-h-12 items-center justify-center rounded-xl border border-gray-200 px-3 text-base font-semibold transition-colors hover:border-primary hover:bg-primary/10" aria-label={`Compartilhar no ${name} (abre nova aba)`}>{name}</a>)}</div>
+        <button type="button" onClick={copy} className="cp-btn cp-btn-primary mt-3 w-full"><Copy size={18} aria-hidden="true" />Copiar texto e link</button>
         <p role="status" aria-live="polite" className="my-2 text-sm">{status}</p>
         <label className="block text-sm font-semibold" htmlFor="share-page-url">Link desta página</label><input id="share-page-url" readOnly value={context.url} onFocus={(e) => e.currentTarget.select()} className="mt-1 w-full min-h-11 rounded border border-gray-400 p-2 text-sm" />
       </div>
     </div>}
-    <div className="fixed bottom-4 right-4 z-40 flex flex-col gap-2" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
-      <a href="tel:+554130827282" aria-label="Ligar para Carplus: (41) 3082-7282" className="flex h-12 w-12 items-center justify-center rounded-full bg-dark text-white shadow-lg border border-white/30"><Phone size={22} aria-hidden="true" /></a>
-      <a href="https://wa.me/554130827282" target="_blank" rel="noopener noreferrer" aria-label="Consultar Carplus no WhatsApp (abre nova aba)" className="flex h-12 w-12 items-center justify-center rounded-full bg-green-700 text-white shadow-lg border border-white/30"><MessageCircle size={24} aria-hidden="true" /></a>
+    <div className="fixed bottom-2.5 right-3 z-40 flex flex-row gap-2 md:bottom-5 md:right-5 md:flex-col md:gap-3" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+      <a href="tel:+554130827282" aria-label="Ligar para Carplus: (41) 3082-7282" data-testid="floating-phone-button" className="flex size-12 items-center justify-center rounded-full border border-white/15 bg-primary text-black shadow-xl shadow-primary/30 transition-transform hover:-translate-y-0.5 md:size-14"><Phone size={21} aria-hidden="true" /></a>
+      <a href="https://wa.me/554130827282" target="_blank" rel="noopener noreferrer" aria-label="Consultar Carplus no WhatsApp (abre nova aba)" data-testid="floating-whatsapp-button" className="cp-ping relative flex size-12 items-center justify-center rounded-full bg-green-700 text-white shadow-xl shadow-emerald-900/40 transition-transform hover:-translate-y-0.5 md:size-14"><MessageCircle size={23} aria-hidden="true" className="relative z-[1]" /></a>
     </div>
   </>;
 }
