@@ -4,9 +4,205 @@ export interface BlogPost {
   sections: { heading: string; paragraphs: string[]; bullets?: string[] }[];
   sources: { label: string; url: string }[];
   relatedLinks: { label: string; href: string }[];
+  video?: { id: string; title: string; caption: string };
+  faqs?: { question: string; answer: string }[];
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+{
+    "slug": "quando-trocar-os-pneus-twi-idade-desgaste",
+    "title": "Quando trocar os pneus do carro: TWI, idade e sinais de desgaste",
+    "description": "Resposta direta: troque o pneu quando o sulco atingir o indicador TWI (1,6 mm), quando houver dano na estrutura ou quando a idade e o ressecamento comprometerem a borracha. Entenda como conferir em casa e quando procurar avaliação no Portão, em Curitiba.",
+    "category": "Cuidados com pneus",
+    "publishedAt": "2026-12-09",
+    "image": "/images/blog/quando-trocar-os-pneus-carplus.svg",
+    "imageAlt": "Pneu desgastado mostrando os sulcos baixos da banda de rodagem",
+    "readMinutes": 6,
+    "sections": [
+      {
+        "heading": "Resposta direta: os três critérios para trocar o pneu",
+        "paragraphs": [
+          "Um pneu deve ser substituído quando qualquer um destes três critérios aparece: o sulco da banda de rodagem atinge o indicador de desgaste (TWI), que marca o limite de 1,6 mm; existe dano na estrutura, como bolha, corte profundo, deformação ou exposição da lona; ou a borracha está envelhecida e ressecada, com rachaduras visíveis, mesmo que o sulco ainda pareça alto. Rodar abaixo do limite de sulco reduz a aderência, aumenta a distância de frenagem — principalmente na pista molhada — e pode gerar autuação, porque pneu em mau estado é item de segurança fiscalizado.",
+          "Não existe uma quilometragem única que sirva para todo mundo: o desgaste depende do peso do veículo, da calibragem, do alinhamento, do tipo de trajeto e do estilo de direção. Por isso a conferência visual periódica vale mais do que qualquer número decorado."
+        ]
+      },
+      {
+        "heading": "Como conferir o TWI em casa, sem ferramenta especial",
+        "paragraphs": [
+          "O TWI (Tread Wear Indicator) é uma pequena saliência de borracha dentro dos sulcos principais do pneu. Na lateral do pneu há uma setinha ou as letras TWI indicando onde ele fica. Quando a superfície da banda de rodagem fica nivelada com essa saliência, o sulco chegou ao limite de 1,6 mm e o pneu deve ser trocado.",
+          "Confira os quatro pneus e também o estepe, olhando a banda de rodagem inteira, não só a parte de fora. Desgaste concentrado nas bordas costuma indicar calibragem baixa ou problema de alinhamento; desgaste só no centro costuma indicar pressão alta demais; desgaste em um lado só pede avaliação de geometria e suspensão antes de montar pneus novos, para o jogo novo não gastar do mesmo jeito."
+        ],
+        "bullets": [
+          "Sulco nivelado com o TWI: trocar, sem adiar.",
+          "Bolha, corte ou deformação na lateral: não rodar; procurar avaliação.",
+          "Rachaduras e ressecamento na borracha: idade avançada, mesmo com sulco.",
+          "Desgaste irregular: corrigir a causa (pressão, alinhamento, suspensão) junto com a troca."
+        ]
+      },
+      {
+        "heading": "Idade do pneu: o que o DOT mostra e o que ele não decide sozinho",
+        "paragraphs": [
+          "Na lateral do pneu existe o código DOT, e os quatro últimos números indicam a semana e o ano de fabricação (por exemplo, 2319 significa semana 23 de 2019). Esse código ajuda a saber a idade real do pneu, inclusive de um estepe que nunca rodou. Fabricantes recomendam inspeções regulares a partir de alguns anos de uso e a substituição preventiva quando a borracha mostra sinais de envelhecimento, porque o composto endurece e perde aderência com o tempo, o calor e a exposição ao sol.",
+          "Idade sozinha não condena nem absolve um pneu: um pneu guardado corretamente envelhece diferente de um que roda todo dia no asfalto quente. O critério seguro é combinar idade, aspecto da borracha e profundidade do sulco — e, na dúvida, pedir uma avaliação presencial antes de uma viagem longa."
+        ]
+      },
+      {
+        "heading": "Sinais de que não dá para esperar a próxima revisão",
+        "paragraphs": [
+          "Alguns sinais pedem atenção imediata: vibração nova no volante ou no assoalho, carro puxando para um lado, perda de pressão repetida sem furo visível, ruído diferente vindo de uma roda e qualquer bolha na lateral. Bolha significa que a estrutura interna foi danificada, geralmente por impacto em buraco ou meio-fio, e esse pneu não deve continuar rodando.",
+          "Em Curitiba, onde buraco e remendo de asfalto fazem parte da rotina, vale criar o hábito de olhar os pneus a cada calibragem. É uma conferência de dois minutos que evita o susto de descobrir o problema na estrada."
+        ]
+      },
+      {
+        "heading": "Avaliação no Portão, em Curitiba",
+        "paragraphs": [
+          "Se você mora ou passa pelo Portão e bairros próximos, a Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar o orçamento, envie pelo WhatsApp (41) 3082-7282 a medida do pneu (está na lateral, por exemplo 185/65 R15), o modelo e o ano do carro. Conteúdo informativo: não substitui o manual do veículo nem uma inspeção presencial."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Michelin: causas de desgaste irregular",
+        "url": "https://www.michelin.com.br/auto/conselhos/troca-de-pneus/desgaste-de-pneu"
+      },
+      {
+        "label": "Michelin: quando um pneu pode ser reparado",
+        "url": "https://www.michelin.com.br/auto/conselhos/troca-de-pneus/conserto-de-pneus"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Medidas de pneus em Curitiba",
+        "href": "/medidas-de-pneus-curitiba"
+      },
+      {
+        "label": "Bolha no pneu após buraco: o que fazer",
+        "href": "/blog/bolha-no-pneu-apos-buraco"
+      },
+      {
+        "label": "Falar com a Carplus",
+        "href": "/contato"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Posso trocar só dois pneus?",
+        "answer": "Sim, é comum trocar o par do mesmo eixo, mantendo medida, índice de carga e de velocidade compatíveis com o manual do veículo. Os pneus novos costumam ser montados no eixo traseiro para preservar a estabilidade, mas a decisão final deve considerar o estado dos outros dois e a recomendação do fabricante do carro."
+      },
+      {
+        "question": "Pneu com sulco bom, mas muito velho, pode rodar?",
+        "answer": "Não é o ideal. Borracha ressecada perde aderência e pode trincar. Se há rachaduras, o correto é substituir, mesmo com sulco aparente."
+      },
+      {
+        "question": "O estepe também vence?",
+        "answer": "Sim. Estepe temporário tem limite de velocidade e distância indicados na própria lateral, e qualquer estepe envelhece parado. Confira pressão e idade dele nas revisões."
+      },
+      {
+        "question": "Preciso alinhar e balancear ao trocar os pneus?",
+        "answer": "O balanceamento faz parte da montagem. O alinhamento é recomendado quando há desgaste irregular, puxada de direção ou troca de componentes da suspensão — e ajuda o jogo novo a durar o que deve."
+      }
+    ],
+    "video": {
+      "id": "FRSVvo-NW84",
+      "title": "Carplus Pneus e Oficina Mecânica em Curitiba",
+      "caption": "Conheça a Carplus Pneus e Oficina, no Portão, em Curitiba — vídeo do canal oficial Carplus Automotiva no YouTube."
+    }
+  },
+  {
+    "slug": "alinhamento-3d-e-balanceamento-quando-fazer-curitiba",
+    "title": "Alinhamento 3D e balanceamento: diferença, sinais e quando fazer",
+    "description": "Alinhamento corrige os ângulos das rodas; balanceamento corrige a distribuição de peso do conjunto roda-pneu. Entenda os sinais de cada problema, quando fazer cada serviço e por que os dois protegem a vida útil dos pneus em Curitiba.",
+    "category": "Manutenção e segurança",
+    "publishedAt": "2026-12-09",
+    "image": "/images/blog/alinhamento-3d-balanceamento-carplus.svg",
+    "imageAlt": "Mecânico balanceando roda e pneu em equipamento de balanceamento na oficina",
+    "readMinutes": 6,
+    "sections": [
+      {
+        "heading": "Resposta direta: alinhamento e balanceamento não são a mesma coisa",
+        "paragraphs": [
+          "Alinhamento (geometria) é o ajuste dos ângulos das rodas — convergência, câmber e cáster — para que o carro rode reto e os pneus gastem por igual. Balanceamento é a correção da distribuição de peso do conjunto roda e pneu, feita com pequenos pesos na roda, para eliminar vibrações. Um serviço não substitui o outro: carro alinhado pode vibrar por falta de balanceamento, e carro balanceado pode gastar pneu torto por falta de alinhamento.",
+          "O alinhamento 3D usa sensores e câmeras para medir os ângulos com precisão e comparar com as especificações do fabricante de cada modelo. É o padrão atual das oficinas porque enxerga desvios pequenos que o método antigo não mostrava."
+        ]
+      },
+      {
+        "heading": "Sinais de que o carro precisa de alinhamento",
+        "paragraphs": [
+          "O sinal mais conhecido é o carro puxar para um lado em pista reta e plana, obrigando o motorista a segurar o volante torto para manter a trajetória. Outro sinal clássico é o volante desalinhado: rodas retas, volante virado. E o sinal que aparece no bolso é o desgaste irregular dos pneus — um lado da banda de rodagem acabando muito antes do outro.",
+          "Impactos fortes, como buraco fundo ou batida em meio-fio, podem tirar a geometria do lugar de uma vez. Troca de componentes da suspensão e da direção também pede conferência do alinhamento depois do serviço."
+        ],
+        "bullets": [
+          "Carro puxando para um lado em linha reta.",
+          "Volante torto com as rodas retas.",
+          "Pneu gastando mais de um lado do que do outro.",
+          "Depois de impacto forte ou troca de peças da suspensão/direção."
+        ]
+      },
+      {
+        "heading": "Sinais de que o carro precisa de balanceamento",
+        "paragraphs": [
+          "O sintoma típico do desbalanceamento é vibração que aparece em determinada faixa de velocidade — muitas vezes entre 80 e 110 km/h — e some ou muda fora dela. Vibração no volante costuma apontar para as rodas dianteiras; vibração no assoalho e nos bancos, para as traseiras. Rodar desbalanceado acelera o desgaste dos pneus em ondulações e força rolamentos e componentes da suspensão.",
+          "O balanceamento deve ser refeito toda vez que o pneu é desmontado da roda: troca de pneu, reparo de furo com desmontagem e rodízio com desmontagem entram nessa conta."
+        ]
+      },
+      {
+        "heading": "Quando fazer cada um: uma rotina simples",
+        "paragraphs": [
+          "Não existe um intervalo único gravado em pedra, porque depende do uso e das ruas por onde o carro anda. Uma rotina prática e segura é: balancear a cada montagem de pneu; conferir o alinhamento na troca do jogo de pneus, após impactos fortes, após serviços de suspensão/direção e sempre que aparecer puxada, volante torto ou desgaste irregular. Quem roda muito em Curitiba, com remendo e buraco no caminho, ganha em conferir a geometria nas revisões periódicas em vez de esperar o pneu denunciar.",
+          "O custo de adiar aparece no pneu: um jogo que poderia durar anos pode acabar em poucos meses com a geometria fora do lugar. Alinhar e balancear é, antes de tudo, proteção do investimento nos pneus."
+        ]
+      },
+      {
+        "heading": "Alinhamento 3D no Portão, em Curitiba",
+        "paragraphs": [
+          "A Carplus Pneus e Oficina realiza alinhamento 3D e balanceamento na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para pedir orçamento, chame no WhatsApp (41) 3082-7282 informando modelo e ano do carro e o sintoma que você percebeu (puxada, vibração, desgaste). Conteúdo informativo: não substitui o manual do veículo nem uma inspeção presencial."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Michelin: causas de desgaste irregular",
+        "url": "https://www.michelin.com.br/auto/conselhos/troca-de-pneus/desgaste-de-pneu"
+      }
+    ],
+    "relatedLinks": [
+      {
+        "label": "Serviços da Carplus",
+        "href": "/servicos"
+      },
+      {
+        "label": "Quando trocar os pneus: TWI, idade e desgaste",
+        "href": "/blog/quando-trocar-os-pneus-twi-idade-desgaste"
+      },
+      {
+        "label": "Falar com a Carplus",
+        "href": "/contato"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Preciso fazer os dois juntos?",
+        "answer": "Nem sempre, mas é comum aproveitar a mesma visita: ao trocar pneus, o balanceamento é obrigatório e a conferência do alinhamento é recomendada. O diagnóstico indica o que o seu carro realmente precisa."
+      },
+      {
+        "question": "Alinhamento 3D é melhor que o comum?",
+        "answer": "A medição 3D é mais precisa e rápida, e compara os ângulos com a especificação do modelo. Para carros atuais, com geometria mais sensível, faz diferença."
+      },
+      {
+        "question": "Vibração sempre é balanceamento?",
+        "answer": "Não. Roda empenada, pneu deformado, rolamento e até disco de freio podem vibrar. Por isso o correto é diagnosticar antes de sair trocando peça."
+      },
+      {
+        "question": "Depois do rodízio de pneus, precisa balancear de novo?",
+        "answer": "Se o rodízio foi feito sem desmontar o pneu da roda, o balanceamento se mantém. Se houve desmontagem, balanceia de novo."
+      }
+    ],
+    "video": {
+      "id": "a0C8kpc_eKs",
+      "title": "Buchas da suspensão: quando verificar e por que elas são importantes | Carplus",
+      "caption": "Buchas da suspensão gastas também afetam a geometria e o desgaste dos pneus — vídeo do canal oficial Carplus Automotiva no YouTube."
+    }
+  },
 {
   "slug": "pneus-carros-eletricos-duvidas-curitiba",
   "title": "Pneus para elétricos e híbridos em Curitiba: desgaste, autonomia e escolha",
@@ -180,7 +376,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "label": "Serviços da Carplus",
       "href": "/servicos"
     }
-  ]
+  ],
+  "video": { "id": "3DCLHYZjBnw", "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba", "caption": "Diagnóstico honesto e transparência na avaliação do carro — vídeo do canal oficial Carplus Automotiva no YouTube." }
 },
   {
     slug: 'calibragem-pneus-frios-carga',
@@ -212,7 +409,8 @@ export const BLOG_POSTS: BlogPost[] = [
     ], sources: [
       { label: 'Michelin: danos no flanco do pneu', url: 'https://www.michelin.com.br/auto/conselhos/troca-de-pneus/danos-no-flanco-do-pneu' },
       { label: 'Michelin: quando um pneu pode ser reparado', url: 'https://www.michelin.com.br/auto/conselhos/troca-de-pneus/conserto-de-pneus' }
-    ], relatedLinks: [{ label: 'Avaliação para conserto de pneu', href: '/servico/conserto-de-pneu' }, { label: 'Catálogo de pneus', href: '/pneus' }]
+    ], relatedLinks: [{ label: 'Avaliação para conserto de pneu', href: '/servico/conserto-de-pneu' }, { label: 'Catálogo de pneus', href: '/pneus' }],
+    video: { id: 'FRSVvo-NW84', title: 'Carplus Pneus e Oficina Mecânica em Curitiba', caption: 'Conheça a Carplus Pneus e Oficina, no Portão, em Curitiba — vídeo do canal oficial Carplus Automotiva no YouTube.' }
   },
   {
     slug: 'etiqueta-inmetro-pneus-como-ler', title: 'Etiqueta do pneu: como comparar aderência, eficiência e ruído',

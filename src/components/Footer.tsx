@@ -197,7 +197,7 @@ export default function Footer() {
             <span className="text-xs font-medium text-white/50">por</span>
             <span className="flex items-center gap-2 text-xs font-bold text-white transition-colors group-hover:text-primary">
               Suprema Sites Express
-              <img loading="lazy" src="/images/logos/suprema.webp" alt="Suprema Mídia" width={649} height={185} className="h-4 w-auto flex-shrink-0 object-contain opacity-80 transition-opacity group-hover:opacity-100" />
+              <img loading="lazy" src="https://img.supremamidia.com/suprema-img.png" alt="Suprema Mídia" width={649} height={185} className="h-4 w-auto flex-shrink-0 object-contain opacity-80 transition-opacity group-hover:opacity-100" />
             </span>
          </a>
       </div>

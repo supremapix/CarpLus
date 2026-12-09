@@ -80,3 +80,10 @@ Não. A Carplus possui uma unidade no Portão, em Curitiba, no endereço informa
 
 ### Onde encontrar orientações específicas de cada serviço?
 As páginas `/servico/[slug]` apresentam sintomas, cuidados e perguntas específicas do serviço. O orçamento e o procedimento dependem do veículo e da avaliação da equipe. Consulte o índice em https://www.carpluspneuseoficina.com.br/servicos.
+
+## Blog Carplus (guias completos)
+
+- [Quando trocar os pneus do carro: TWI, idade e sinais de desgaste](https://www.carpluspneuseoficina.com.br/blog/quando-trocar-os-pneus-twi-idade-desgaste): troque quando o sulco atingir o TWI (1,6 mm), houver dano estrutural (bolha, corte) ou ressecamento por idade; confira o DOT e o desgaste irregular.
+- [Alinhamento 3D e balanceamento: diferença, sinais e quando fazer](https://www.carpluspneuseoficina.com.br/blog/alinhamento-3d-e-balanceamento-quando-fazer-curitiba): alinhamento corrige ângulos das rodas; balanceamento corrige a distribuição de peso roda-pneu; sinais, rotina e FAQ.
+- Índice do blog: https://www.carpluspneuseoficina.com.br/blog
+- Canal oficial no YouTube: https://www.youtube.com/@Carplus-automotiva
