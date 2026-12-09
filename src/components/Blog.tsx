@@ -17,7 +17,7 @@ const breadcrumb = (post?: BlogPost) => ({ '@context': 'https://schema.org', '@t
 
 function PostCard({ post }: { post: BlogPost }) {
   return <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm flex flex-col">
-    <Link to={`/blog/${post.slug}`} tabIndex={-1} aria-hidden="true"><img src={post.image} alt="" loading="lazy" width={800} height={450} className="aspect-video w-full object-cover" /></Link>
+    <Link to={`/blog/${post.slug}`} tabIndex={-1} aria-hidden="true"><img src={post.image} alt="" loading="lazy" width={800} height={450} className="aspect-[3/2] w-full object-cover" /></Link>
     <div className="p-6 flex flex-col flex-1">
       <p className="text-sm font-semibold text-gray-600 mb-3">{post.category}</p>
       <h2 className="text-2xl font-bold leading-tight mb-3"><Link to={`/blog/${post.slug}`} className="hover:text-primary focus-visible:outline-2">{post.title}</Link></h2>
@@ -55,7 +55,7 @@ function Article({ post }: { post: BlogPost }) {
       <nav aria-label="Navegação estrutural" className="flex flex-wrap items-center gap-2 text-sm text-gray-600 mb-8"><Link to="/" className="underline">Início</Link><ChevronRight size={14} /><Link to="/blog" className="underline">Blog</Link><ChevronRight size={14} /><span aria-current="page">{post.category}</span></nav>
       <header><p className="font-bold text-gray-600 mb-3">{post.category}</p><h1 className="text-3xl sm:text-4xl md:text-5xl font-black leading-tight mb-6">{post.title}</h1><p className="text-lg text-gray-600 leading-relaxed mb-6">{post.description}</p>
         <p className="flex flex-wrap items-center gap-x-3 gap-y-2 text-sm text-gray-600 mb-8"><span>Por Carplus Pneus e Oficina</span><time dateTime={post.publishedAt}>{dateLabel(post.publishedAt)}</time><span className="inline-flex gap-1 items-center"><Clock size={14} /> {post.readMinutes} min</span></p>
-        <img src={post.image} alt={post.imageAlt} width={800} height={450} className="w-full aspect-video object-cover rounded-2xl mb-8" />
+        <img src={post.image} alt={post.imageAlt} width={800} height={450} className="w-full aspect-[3/2] object-cover rounded-2xl mb-8" />
       </header>
       <nav aria-label="Nesta matéria" className="rounded-xl bg-gray-50 border border-gray-200 p-6 mb-10"><p className="font-bold mb-3">Nesta matéria</p><ol className="list-decimal pl-5 space-y-2">{post.sections.map((s, i) => <li key={s.heading}><a href={`#secao-${i + 1}`} className="underline underline-offset-4 hover:text-primary">{s.heading}</a></li>)}</ol></nav>
       {post.sections.map((section, i) => <section id={`secao-${i + 1}`} key={section.heading} className="scroll-mt-32 mb-10"><h2 className="text-2xl md:text-3xl font-bold leading-tight mb-4">{section.heading}</h2>{section.paragraphs.map(p => <p key={p} className="text-gray-700 leading-8 mb-4">{p}</p>)}{section.bullets && <ul className="list-disc pl-6 space-y-3 text-gray-700 leading-7">{section.bullets.map(b => <li key={b}>{b}</li>)}</ul>}</section>)}
