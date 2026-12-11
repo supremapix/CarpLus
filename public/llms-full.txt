@@ -85,5 +85,7 @@ As páginas `/servico/[slug]` apresentam sintomas, cuidados e perguntas específ
 
 - [Quando trocar os pneus do carro: TWI, idade e sinais de desgaste](https://www.carpluspneuseoficina.com.br/blog/quando-trocar-os-pneus-twi-idade-desgaste): troque quando o sulco atingir o TWI (1,6 mm), houver dano estrutural (bolha, corte) ou ressecamento por idade; confira o DOT e o desgaste irregular.
 - [Alinhamento 3D e balanceamento: diferença, sinais e quando fazer](https://www.carpluspneuseoficina.com.br/blog/alinhamento-3d-e-balanceamento-quando-fazer-curitiba): alinhamento corrige ângulos das rodas; balanceamento corrige a distribuição de peso roda-pneu; sinais, rotina e FAQ.
+- [Buchas da suspensão: sinais de desgaste, riscos e quando trocar](https://www.carpluspneuseoficina.com.br/blog/buchas-da-suspensao-sinais-quando-trocar-curitiba): bucha rachada, deformada ou com folga deve ser trocada após inspeção; batida seca, rangido, direção imprecisa e desgaste irregular dos pneus são os sinais.
+- [Pastilha de freio: quando trocar, sinais de desgaste e o que conferir junto](https://www.carpluspneuseoficina.com.br/blog/pastilha-de-freio-quando-trocar-sinais-curitiba): troque perto do limite de 2 a 3 mm de material ou diante de aviso de desgaste, raspado metálico, pedal fundo ou luz acesa; confira discos, pinças e fluido junto.
 - Índice do blog: https://www.carpluspneuseoficina.com.br/blog
 - Canal oficial no YouTube: https://www.youtube.com/@Carplus-automotiva

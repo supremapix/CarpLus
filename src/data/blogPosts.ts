@@ -10,6 +10,223 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "buchas-da-suspensao-sinais-quando-trocar-curitiba",
+  "title": "Buchas da suspensão: sinais de desgaste, riscos e quando trocar",
+  "description": "Resposta direta: bucha rachada, deformada ou com folga deve ser trocada após inspeção no elevador. Entenda os sinais — batida seca, rangido, direção imprecisa e desgaste irregular dos pneus — e por que adiar sai mais caro em Curitiba.",
+  "category": "Suspensão e direção",
+  "publishedAt": "2026-12-11",
+  "image": "/images/blog/buchas-suspensao-carplus.svg",
+  "imageAlt": "Suspensão traseira de carro no elevador da Carplus, com amortecedor e conjunto da roda expostos para inspeção das buchas",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: quando a bucha precisa ser trocada",
+      "paragraphs": [
+        "A bucha da suspensão deve ser substituída quando a inspeção confirma rachadura relevante, deformação, separação entre a borracha e a parte metálica ou folga além do previsto para aquela aplicação. Não existe uma quilometragem universal de troca: a durabilidade depende do veículo, do material, da carga, das condições das vias e do estado dos demais componentes da suspensão.",
+        "Na prática, quem avisa é o carro: batida seca ou estalo ao passar por buraco, valeta e lombada; rangido em piso irregular; ruído ao acelerar, frear ou esterçar; sensação de folga ou imprecisão no volante; carro puxando para um lado ou pedindo correções constantes; e desgaste irregular dos pneus. Um sintoma isolado não fecha diagnóstico — bieletas, pivôs, amortecedores e coxins produzem sinais parecidos —, mas o conjunto pede inspeção sem demora."
+      ]
+    },
+    {
+      "heading": "O que a bucha faz (e por que uma peça pequena muda o carro todo)",
+      "paragraphs": [
+        "A bucha é um elemento de borracha (elastômero), combinado ou não com partes metálicas, que une componentes da suspensão — como bandejas, braços e barra estabilizadora — à carroceria ou ao subchassi. Ela permite o movimento controlado da suspensão, absorve vibrações e ruídos e ajuda a manter a geometria das rodas dentro do projetado.",
+        "Quando a borracha resseca, racha ou perde a aderência ao metal, o componente passa a se mover mais do que deveria. O resultado é folga: a roda muda de posição sob carga, a direção fica imprecisa, o alinhamento não se sustenta e o pneu gasta de forma irregular. É por isso que trocar pneu ou alinhar sem corrigir a bucha gasta costuma só adiar o problema — o desgaste volta."
+      ]
+    },
+    {
+      "heading": "Sinais para observar no dia a dia em Curitiba",
+      "paragraphs": [
+        "Buraco, remendo de asfalto e lombada fazem parte da rotina de quem roda em Curitiba, e a suspensão sente esse uso. Fique atento a mudanças no comportamento do carro, principalmente quando surgem depois de um impacto forte."
+      ],
+      "bullets": [
+        "Batida seca ou estalo em buracos, valetas e lombadas.",
+        "Rangido ao passar por piso irregular ou ao manobrar devagar.",
+        "Direção com folga, imprecisa ou pedindo correções constantes em linha reta.",
+        "Carro puxando para um lado, inclusive na frenagem.",
+        "Desgaste irregular ou acelerado dos pneus, mesmo com calibragem correta.",
+        "Vibração ou instabilidade acima do normal em curvas e frenagens."
+      ]
+    },
+    {
+      "heading": "Como o diagnóstico é feito na oficina",
+      "paragraphs": [
+        "A confirmação exige inspeção visual e verificação de folgas com o veículo apoiado com segurança, de preferência no elevador. O profissional procura rachaduras, deformação, separação entre borracha e metal, deslocamento do conjunto e marcas de contato entre peças. Como a suspensão trabalha sob carga, algumas folgas não aparecem com o carro parado no chão — é preciso movimentar os componentes de forma controlada.",
+        "Antes do serviço, vale confirmar se a bucha é vendida separadamente ou se faz parte de um conjunto, como uma bandeja completa, porque isso muda a peça e o orçamento. Também é recomendável inspecionar o lado oposto: se um lado gastou, o outro, com a mesma idade e o mesmo uso, merece conferência — a troca em par, porém, segue o diagnóstico e a orientação técnica da aplicação, não uma regra automática.",
+        "Depois de mexer em bandejas, pivôs ou buchas que afetam a geometria, o alinhamento deve ser conferido e, quando necessário, refeito. Sem isso, o carro pode sair da oficina com a peça nova e continuar gastando pneu de forma irregular."
+      ]
+    },
+    {
+      "heading": "O que acontece se adiar a troca",
+      "paragraphs": [
+        "Rodar com bucha estourada acelera o desgaste de outras peças da suspensão e da direção, compromete a estabilidade em frenagens e curvas e encurta a vida útil dos pneus. O barulho que hoje é só um incômodo pode virar um conjunto de trocas maiores depois. Em sinais acompanhados de instabilidade, mudança repentina na direção ou desgaste forte do pneu, a inspeção não deve esperar a próxima revisão programada."
+      ]
+    },
+    {
+      "heading": "Avaliação no Portão, em Curitiba",
+      "paragraphs": [
+        "Se o seu carro apresenta batidas, rangidos ou direção imprecisa, a Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar o atendimento, envie pelo WhatsApp (41) 3082-7282 o modelo e o ano do carro e descreva o sintoma: quando aparece, em que situação e desde quando. Conteúdo informativo: não substitui o manual do veículo nem uma inspeção presencial."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "KarHub: bucha de suspensão estourada — sintomas e quando trocar",
+      "url": "https://blog.karhub.com.br/bucha-de-suspensao-estourada/"
+    },
+    {
+      "label": "Guia do Auto: manutenção da suspensão e revisão preventiva",
+      "url": "https://guiadoauto.com.br/buchas-graxa-manutencao-suspensao/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Alinhamento 3D e balanceamento: quando fazer",
+      "href": "/blog/alinhamento-3d-e-balanceamento-quando-fazer-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Bucha da suspensão tem prazo ou quilometragem certa para trocar?",
+      "answer": "Não há uma quilometragem universal. A troca é indicada quando a inspeção confirma rachadura, deformação, separação do material ou folga fora do especificado. Revisões periódicas da suspensão ajudam a identificar o desgaste antes que ele afete outras peças e os pneus."
+    },
+    {
+      "question": "Barulho na suspensão é sempre bucha?",
+      "answer": "Não. Bieletas, pivôs, amortecedores, coxins e até itens soltos produzem ruídos parecidos. Por isso o diagnóstico no elevador, com verificação de folgas, vem antes da troca de qualquer peça."
+    },
+    {
+      "question": "Precisa trocar as buchas dos dois lados?",
+      "answer": "É recomendável inspecionar o lado oposto, porque idade e uso são os mesmos. A troca em par deve seguir o diagnóstico e a orientação técnica para o modelo, e não ser automática."
+    },
+    {
+      "question": "Depois de trocar a bucha, precisa alinhar?",
+      "answer": "Quando o serviço mexe em bandejas, pivôs ou buchas que influenciam a geometria das rodas, a conferência do alinhamento é recomendada — e o ajuste, quando necessário, protege os pneus e a dirigibilidade."
+    }
+  ],
+  "video": {
+    "id": "a0C8kpc_eKs",
+    "title": "Buchas da suspensão: quando verificar e por que elas são importantes | Carplus",
+    "caption": "Quando verificar as buchas da suspensão e por que elas são importantes — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "pastilha-de-freio-quando-trocar-sinais-curitiba",
+  "title": "Pastilha de freio: quando trocar, sinais de desgaste e o que conferir junto",
+  "description": "Resposta direta: troque a pastilha quando o material de atrito chegar perto do limite (em geral 2 a 3 mm) ou quando houver aviso sonoro/eletrônico, raspado metálico ou perda de eficiência. Veja os sinais e o que revisar junto em Curitiba.",
+  "category": "Freios e segurança",
+  "publishedAt": "2026-12-11",
+  "image": "/images/blog/pastilha-freio-carplus.svg",
+  "imageAlt": "Disco e pinça de freio expostos com a roda removida em carro no elevador da Carplus, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: o limite da pastilha e os sinais de troca",
+      "paragraphs": [
+        "A pastilha de freio deve ser substituída quando a espessura do material de atrito se aproxima do limite mínimo — em geral, fabricantes de material de atrito indicam algo entre 2 e 3 mm — ou quando o veículo aciona o aviso de desgaste, seja o sensor eletrônico no painel, seja o batente metálico que passa a raspar no disco e produzir um ruído característico.",
+        "Não existe uma quilometragem única de troca: a vida útil depende do veículo, do uso (cidade com anda e para gasta mais que estrada), do estilo de direção e do estado do conjunto. Por isso, a verificação periódica do desgaste faz parte das revisões — e sinais como raspado metálico, pedal mais fundo ou luz de freio acesa pedem avaliação sem esperar o prazo."
+      ]
+    },
+    {
+      "heading": "Sinais de que a pastilha chegou ao fim",
+      "paragraphs": [
+        "O sistema de freio costuma avisar antes de falhar. Alguns sinais são apenas incômodo; outros pedem oficina hoje."
+      ],
+      "bullets": [
+        "Raspado agudo ao frear que, com o tempo, aparece mesmo sem pisar no pedal: é o aviso de desgaste encostando no disco.",
+        "Luz ou mensagem de desgaste de pastilha no painel, nos carros com sensor eletrônico.",
+        "Chiado persistente ao frear, acompanhado de perda de eficiência.",
+        "Pedal mais fundo, mole ou descendo mais que o normal: pode indicar pastilha muito gasta, fluido baixo ou problema hidráulico — não siga viagem sem avaliação.",
+        "Carro puxando para um lado na frenagem ou vibração no pedal e no volante ao frear.",
+        "Distância de frenagem maior que a habitual."
+      ]
+    },
+    {
+      "heading": "Por que não esperar a pastilha acabar de vez",
+      "paragraphs": [
+        "Quando o material de atrito termina, a parte metálica da pastilha passa a atritar diretamente com o disco. Além de comprometer a frenagem, isso risca e desgasta o disco a ponto de inviabilizar o aproveitamento dele — a troca que seria só de pastilhas vira pastilhas mais discos. Inspecionar antes do limite é o que separa manutenção preventiva de conserto maior.",
+        "Na troca, as superfícies do disco devem ser verificadas quanto a desgaste, riscos e espessura mínima (gravada no próprio disco). Disco abaixo do mínimo ou danificado precisa ser substituído; a retífica, quando aplicável, só faz sentido dentro das medidas permitidas pelo fabricante."
+      ]
+    },
+    {
+      "heading": "O que conferir junto na mesma visita",
+      "paragraphs": [
+        "Freio é um sistema, não uma peça isolada. Ao trocar as pastilhas, vale revisar o conjunto: discos (ou lonas e tambores, nos carros com freio a tambor traseiro), pinças e seus pinos deslizantes, flexíveis, nível e estado do fluido de freio e funcionamento do freio de estacionamento. Fluido velho absorve umidade com o tempo e perde desempenho; a troca segue o prazo do manual do veículo.",
+        "Pastilha nova também precisa de um período de assentamento: nos primeiros quilômetros, evite frenagens bruscas desnecessárias para o material se acomodar ao disco, seguindo a orientação da oficina e do fabricante da peça."
+      ]
+    },
+    {
+      "heading": "Como pedir orçamento sem surpresa",
+      "paragraphs": [
+        "Para organizar o orçamento, informe modelo, ano e versão do carro e descreva o sintoma: ruído, luz no painel, pedal diferente. Pergunte o que está incluído — pastilhas, mão de obra, eventual troca ou retífica de discos e fluido — para comparar propostas equivalentes. Sem inspeção, ninguém consegue confirmar por mensagem se é só pastilha ou se o disco também entrou na conta."
+      ]
+    },
+    {
+      "heading": "Freios no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar o atendimento, chame no WhatsApp (41) 3082-7282 com o modelo e o ano do carro. Se o pedal estiver mole, a luz vermelha do freio acesa ou houver vazamento, não rode com o carro: procure assistência. Conteúdo informativo: não substitui o manual do veículo nem uma inspeção presencial."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "AutoPapo/Bosch e Cesvi: quando trocar pastilhas, disco e fluido",
+      "url": "https://autopapo.com.br/noticia/freio-de-carro-manutencao-troca-disco-pastilha-fluido/"
+    },
+    {
+      "label": "Guia do Auto: freio de carro — como funciona e quando revisar",
+      "url": "https://guiadoauto.com.br/freios-do-carro-guia/"
+    },
+    {
+      "label": "Guia do Auto: barulho no freio e pedal baixo",
+      "url": "https://guiadoauto.com.br/barulho-freio-pedal-baixo/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Manutenção de freios na Carplus",
+      "href": "/servico/manutencao-de-freios"
+    },
+    {
+      "label": "Troca de pastilha de freio",
+      "href": "/servico/troca-de-pastilha-de-freio"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Qual é a espessura mínima da pastilha de freio?",
+      "answer": "Em geral, fabricantes de material de atrito indicam a troca quando restam cerca de 2 a 3 mm de material. O valor exato e o procedimento seguem o manual do veículo e a orientação do fabricante da peça."
+    },
+    {
+      "question": "Chiado ao frear significa que a pastilha acabou?",
+      "answer": "Nem sempre: chiado pode vir da vibração entre pastilha, disco e pinça. Já o raspado metálico contínuo, que aparece até sem frear, costuma ser o aviso de desgaste — esse pede avaliação imediata."
+    },
+    {
+      "question": "Troca-se pastilha de um lado só?",
+      "answer": "Não: as pastilhas são trocadas por eixo (os dois lados), para manter a frenagem equilibrada. Se um lado gastou muito mais que o outro, a causa — como pinça travando — precisa ser investigada."
+    },
+    {
+      "question": "Preciso trocar o disco junto com a pastilha?",
+      "answer": "Depende da inspeção: espessura, riscos e empenamento decidem. Disco dentro das medidas pode ser mantido ou retificado quando aplicável; abaixo da espessura mínima gravada nele, deve ser substituído."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico honesto e transparência na avaliação do carro — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
     "slug": "quando-trocar-os-pneus-twi-idade-desgaste",
     "title": "Quando trocar os pneus do carro: TWI, idade e sinais de desgaste",
     "description": "Resposta direta: troque o pneu quando o sulco atingir o indicador TWI (1,6 mm), quando houver dano na estrutura ou quando a idade e o ressecamento comprometerem a borracha. Entenda como conferir em casa e quando procurar avaliação no Portão, em Curitiba.",
