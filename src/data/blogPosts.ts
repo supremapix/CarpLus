@@ -10,6 +10,216 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "troca-de-oleo-e-filtros-quando-fazer-curitiba",
+  "title": "Troca de óleo e filtros: quando fazer, uso severo e o que conferir",
+  "description": "Resposta direta: troque o óleo e o filtro pelo prazo do manual do carro, por quilometragem ou por tempo, o que vier primeiro — em uso severo, muitos manuais reduzem o intervalo. Entenda viscosidade, especificação e sinais de alerta em Curitiba.",
+  "category": "Revisão e manutenção preventiva",
+  "publishedAt": "2026-12-13",
+  "image": "/images/blog/troca-oleo-filtros-carplus.svg",
+  "imageAlt": "Frascos de óleo de motor sintético na prateleira da Carplus Pneus e Oficina, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: o prazo é do manual, por km ou por tempo",
+      "paragraphs": [
+        "A troca de óleo do motor deve seguir o plano de manutenção do manual do seu carro, por quilometragem ou por tempo, o que ocorrer primeiro. Não é o rótulo da embalagem que define o prazo: quem estabelece o intervalo é o fabricante do veículo, para aquele motor e aquele uso.",
+        "Como referência geral, muitos manuais de carros de passeio no Brasil trabalham com até 10.000 km ou 12 meses no uso normal e reduzem para cerca de 5.000 km ou 6 meses no uso severo — mas há exceções para os dois lados, e o número que vale é o do manual do seu modelo, ano e motor. O filtro de óleo é trocado junto, na mesma visita: filtro velho com óleo novo contamina o lubrificante recém-colocado e anula parte do serviço."
+      ]
+    },
+    {
+      "heading": "Uso severo: o dia a dia de Curitiba costuma entrar nessa conta",
+      "paragraphs": [
+        "Muita gente acredita rodar em condição normal, mas o uso urbano típico se enquadra no que os manuais chamam de uso severo. Nessa condição o óleo se contamina mais rápido, o motor trabalha mais tempo frio e o intervalo encurta."
+      ],
+      "bullets": [
+        "Trânsito intenso de anda e para, com o motor ligado e o carro parado por longos períodos.",
+        "Trajetos curtos repetidos, em que o motor não atinge a temperatura ideal de funcionamento.",
+        "Uso em aplicativo de transporte, entregas ou trabalho com carga e reboque.",
+        "Estradas de terra, poeira constante ou regiões muito empoeiradas.",
+        "Carro que roda pouco e fica parado por semanas: o tempo também vence, mesmo sem quilometragem."
+      ]
+    },
+    {
+      "heading": "Viscosidade não é tudo: a especificação do manual manda",
+      "paragraphs": [
+        "Na hora de escolher o óleo, a viscosidade (como 5W-30 ou 0W-20) é só parte da história. O manual também indica a especificação e a homologação exigidas para aquele motor — normas de desempenho e, em alguns casos, aprovação específica da montadora. Usar um óleo com a viscosidade certa, mas fora da especificação, pode comprometer a proteção, o consumo e até sistemas como o comando variável de válvulas e a correia banhada a óleo, nos motores que a utilizam.",
+        "Óleo sintético, semissintético e mineral não são intercambiáveis por preferência: o tipo correto é o que atende à especificação do fabricante. Se o histórico do carro é desconhecido — compra de usado, por exemplo —, vale antecipar a primeira troca e registrar data, quilometragem e produto utilizado para criar uma referência confiável."
+      ]
+    },
+    {
+      "heading": "Sinais de que não dá para esperar o prazo",
+      "paragraphs": [
+        "O prazo do manual é o limite máximo, não uma garantia de que está tudo bem até lá. Alguns sinais pedem avaliação imediata, sem esperar a próxima revisão."
+      ],
+      "bullets": [
+        "Luz de pressão de óleo acesa no painel: pare o carro em local seguro e não continue rodando; falta de pressão pode danificar o motor em minutos.",
+        "Nível abaixo do mínimo na vareta, ou nível subindo entre conferências (possível contaminação).",
+        "Óleo com cheiro forte de combustível, aspecto leitoso ou partículas metálicas visíveis.",
+        "Vazamento novo sob o carro, no cárter, no filtro ou nas juntas.",
+        "Ruído metálico novo na partida a frio ou com o motor quente."
+      ]
+    },
+    {
+      "heading": "O que conferir junto na mesma visita",
+      "paragraphs": [
+        "A troca de óleo é uma boa oportunidade de revisão rápida: nível e estado dos demais fluidos (arrefecimento, freio e direção, quando aplicável), filtro de ar do motor, filtro de cabine, filtro de combustível conforme o plano do manual, correias visíveis, vazamentos e o estado geral sob o carro, com ele no elevador. Nem todo filtro vence junto com o óleo — cada um tem prazo próprio no plano de manutenção —, mas conferir evita voltar à oficina poucos meses depois por um item esquecido.",
+        "Guarde o registro da troca: data, quilometragem, óleo e filtro utilizados. Esse histórico é o que permite planejar a próxima troca sem chute e valoriza o carro na revenda."
+      ]
+    },
+    {
+      "heading": "Troca de óleo no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar o atendimento, envie pelo WhatsApp (41) 3082-7282 o modelo, o ano e o motor do carro e, se souber, a data e a quilometragem da última troca. Conteúdo informativo: não substitui o manual do veículo nem uma inspeção presencial."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: quando trocar o óleo do motor — km, tempo e uso severo",
+      "url": "https://guiadoauto.com.br/quando-trocar-oleo-motor/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de óleo e filtros na Carplus",
+      "href": "/servico/troca-de-oleo"
+    },
+    {
+      "label": "Correia dentada: quando trocar e o que entra no kit",
+      "href": "/blog/correia-dentada-quando-trocar-kit-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Troca de óleo é por quilometragem ou por tempo?",
+      "answer": "Pelos dois, valendo o que ocorrer primeiro, conforme o manual do carro. Quem roda pouco também precisa trocar pelo prazo em meses, porque o óleo envelhece e se contamina mesmo com o carro parado."
+    },
+    {
+      "question": "Precisa trocar o filtro de óleo junto?",
+      "answer": "Sim. O filtro retém as impurezas do lubrificante e deve ser substituído na mesma visita; manter o filtro velho contamina o óleo novo e reduz a proteção do motor."
+    },
+    {
+      "question": "Posso usar qualquer óleo com a mesma viscosidade?",
+      "answer": "Não basta a viscosidade: o óleo precisa atender à especificação e à homologação indicadas no manual para o seu motor. Em caso de dúvida, confirme modelo, ano e motor antes da troca."
+    },
+    {
+      "question": "O que é uso severo e por que ele encurta o prazo?",
+      "answer": "É o uso com trânsito de anda e para, trajetos curtos, carga, poeira ou motor ligado parado por muito tempo. Nessas condições o óleo degrada mais rápido, e muitos manuais reduzem o intervalo — em geral, para cerca de metade do prazo do uso normal."
+    }
+  ],
+  "video": {
+    "id": "_psm6rgS4yQ",
+    "title": "Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus",
+    "caption": "Revisão preventiva do carro na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "correia-dentada-quando-trocar-kit-curitiba",
+  "title": "Correia dentada: quando trocar, o que entra no kit e os riscos de adiar",
+  "description": "Resposta direta: a correia dentada é trocada pelo prazo do manual, por quilometragem ou por idade, o que vier primeiro — e sempre com tensor e polias do kit, avaliando a bomba d'água. Sem histórico confiável, trate como vencida e inspecione em Curitiba.",
+  "category": "Motor e revisão preventiva",
+  "publishedAt": "2026-12-13",
+  "image": "/images/blog/correia-dentada-carplus.svg",
+  "imageAlt": "Mecânico da Carplus trabalhando no compartimento do motor com o capô aberto, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: prazo do manual, por km ou por idade",
+      "paragraphs": [
+        "A correia dentada deve ser substituída no intervalo definido pelo fabricante do veículo, por quilometragem ou por tempo de uso, o que ocorrer primeiro. Não existe um número único para todos os carros: os prazos variam muito entre modelos e motores — há aplicações com troca programada relativamente cedo e motores modernos com intervalos bem mais longos, inclusive com correia banhada a óleo. Por isso, a referência é sempre o manual do seu carro, identificado por modelo, ano, versão e motor.",
+        "O tempo conta tanto quanto a quilometragem: a borracha envelhece mesmo com o carro rodando pouco. E quando não há registro confiável da última troca — carro comprado usado, histórico perdido —, a conduta segura é tratar a correia como vencida e programar a inspeção e a troca preventiva, em vez de apostar que ela ainda aguenta."
+      ]
+    },
+    {
+      "heading": "O que a correia dentada faz (e por que o rompimento é tão grave)",
+      "paragraphs": [
+        "A correia dentada sincroniza o virabrequim com o comando de válvulas: é ela que garante que pistões e válvulas se movam em coreografia, sem se encontrarem. Se a correia pula dentes, o motor sai do ponto e perde força, falha ou não pega. Se ela rompe com o motor girando, em muitos motores as válvulas colidem com os pistões, entortando válvulas e causando um reparo de cabeçote muito mais caro que a troca preventiva.",
+        "Nem todo carro usa correia: alguns motores usam corrente de comando, outros, correia banhada a óleo. A cilindrada sozinha não identifica o sistema — a confirmação vem do manual e da identificação do motor."
+      ]
+    },
+    {
+      "heading": "Sinais de alerta — e por que eles não substituem o prazo",
+      "paragraphs": [
+        "A correia dentada costuma trabalhar escondida sob capas de proteção, e o desgaste nem sempre é visível por fora: aparência externa boa não prova que ela está dentro do prazo. Ainda assim, alguns sinais pedem inspeção imediata."
+      ],
+      "bullets": [
+        "Ruído novo vindo da frente do motor: chiado, assobio ou batida ritmada que muda com a rotação.",
+        "Vazamento de óleo ou de líquido de arrefecimento na região da correia: contaminação encurta a vida dela.",
+        "Motor falhando, sem força ou com dificuldade de partida após um ruído estranho.",
+        "Histórico desconhecido em carro usado, ou prazo vencido por tempo, mesmo com baixa quilometragem.",
+        "Rachaduras, desfiamento nas bordas ou dentes danificados, quando a correia é inspecionada com as capas removidas."
+      ]
+    },
+    {
+      "heading": "Trocar só a correia é economia que sai caro: o kit completo",
+      "paragraphs": [
+        "A troca correta é do conjunto: correia nova com tensor e polias (roletes) novos. Tensor e polias têm rolamentos com vida útil semelhante à da correia; se um deles travar ou folgar depois, a correia nova pode pular dentes ou romper — e todo o serviço precisa ser refeito. Fabricantes de componentes de sincronismo recomendam a troca do kit completo justamente por isso.",
+        "A bomba d'água entra na avaliação: em muitos motores ela é acionada pela própria correia dentada ou fica atrás dela, exigindo a mesma desmontagem para acesso. Quando é esse o caso, trocá-la no mesmo serviço evita pagar a desmontagem de novo meses depois por um vazamento. A decisão segue a aplicação do seu motor e o estado encontrado na inspeção.",
+        "O serviço também exige o sincronismo exato do motor, com ferramentas e procedimentos específicos de cada aplicação. Depois da montagem, o ponto é conferido antes da entrega — um dente fora do lugar já muda o funcionamento do motor."
+      ]
+    },
+    {
+      "heading": "Como se preparar para o orçamento",
+      "paragraphs": [
+        "Para organizar o orçamento, informe modelo, ano, versão e motor do carro e, se tiver, a data e a quilometragem da última troca registrada. Pergunte o que está incluído — kit completo com tensor e polias, eventual bomba d'água, líquido de arrefecimento e mão de obra — para comparar propostas equivalentes. Sem identificar o motor e o histórico, nenhum prazo ou valor fechado por mensagem é confiável."
+      ]
+    },
+    {
+      "heading": "Correia dentada no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar a avaliação, chame no WhatsApp (41) 3082-7282 com o modelo, o ano e o motor do carro. Se o motor fez um ruído forte e parou, não tente dar partida repetidamente: procure assistência. Conteúdo informativo: não substitui o manual do veículo nem uma inspeção presencial."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: sincronismo do motor — correia, corrente, tensor e prazos",
+      "url": "https://guiadoauto.com.br/sincronismo-do-motor-ponto/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de correia dentada na Carplus",
+      "href": "/servico/troca-de-correia-dentada"
+    },
+    {
+      "label": "Troca de óleo e filtros: quando fazer",
+      "href": "/blog/troca-de-oleo-e-filtros-quando-fazer-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Com quantos quilômetros troca a correia dentada?",
+      "answer": "Depende do motor: o prazo é o do manual do seu carro, por quilometragem ou por idade, o que vier primeiro. Os intervalos variam muito entre aplicações, por isso não existe um número único seguro para todos os carros."
+    },
+    {
+      "question": "Carro que roda pouco também precisa trocar a correia?",
+      "answer": "Sim. A borracha envelhece com o tempo, mesmo com baixa quilometragem. Se o prazo em anos venceu, a troca preventiva é indicada ainda que o odômetro esteja baixo."
+    },
+    {
+      "question": "Precisa trocar tensor, polias e bomba d'água junto?",
+      "answer": "Tensor e polias fazem parte do kit e devem ser trocados com a correia, pois os rolamentos têm vida útil semelhante. A bomba d'água é avaliada: quando é acionada pela correia ou fica atrás dela, trocá-la no mesmo serviço evita repetir a desmontagem depois."
+    },
+    {
+      "question": "Comprei um carro usado sem histórico. E agora?",
+      "answer": "Sem registro confiável da última troca, trate a correia como vencida: programe a inspeção e a troca preventiva do kit. É a forma segura de evitar um rompimento, que pode danificar válvulas e cabeçote."
+    }
+  ],
+  "video": {
+    "id": "bk9FPJlmgik",
+    "title": "Não deixe para a última hora! Agende sua revisão de fim de ano | Carplus Pneus",
+    "caption": "Revisão preventiva de fim de ano na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "buchas-da-suspensao-sinais-quando-trocar-curitiba",
   "title": "Buchas da suspensão: sinais de desgaste, riscos e quando trocar",
   "description": "Resposta direta: bucha rachada, deformada ou com folga deve ser trocada após inspeção no elevador. Entenda os sinais — batida seca, rangido, direção imprecisa e desgaste irregular dos pneus — e por que adiar sai mais caro em Curitiba.",
