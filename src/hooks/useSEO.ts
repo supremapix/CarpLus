@@ -18,7 +18,7 @@ interface SEOProps {
 }
 
 const BASE_URL = 'https://www.carpluspneuseoficina.com.br';
-const DEFAULT_OG_IMAGE = `${BASE_URL}/og-carplus.webp`;
+const DEFAULT_OG_IMAGE = `${BASE_URL}/og-carplus.jpg`;
 
 export function useSEO({ 
   title, 

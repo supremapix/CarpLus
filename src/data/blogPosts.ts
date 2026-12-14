@@ -10,12 +10,233 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "amortecedores-quando-trocar-sinais-curitiba",
+  "title": "Amortecedores: quando trocar, sinais de desgaste e troca em pares",
+  "description": "Resposta direta: não existe quilometragem fixa para trocar amortecedores — a troca é indicada quando a inspeção confirma perda de eficiência, vazamento ou dano, sempre em pares no mesmo eixo e com o kit avaliado. Veja os sinais em Curitiba.",
+  "category": "Suspensão e segurança",
+  "publishedAt": "2026-12-14",
+  "image": "/images/blog/amortecedores-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus inspecionando a suspensão dianteira com a roda removida e o carro no elevador, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: sem km fixo, quem decide é a inspeção",
+      "paragraphs": [
+        "Não existe uma quilometragem universal para a troca dos amortecedores. Fabricantes como Cofap e Monroe orientam revisão periódica da suspensão — em geral ao menos uma vez por ano — e a substituição quando a avaliação confirma perda de eficiência, vazamento de óleo ou dano na peça. O desgaste depende do piso por onde o carro roda, da carga transportada, do estilo de condução e do estado dos demais componentes da suspensão.",
+        "Isso significa que dois carros com a mesma quilometragem podem estar em situações bem diferentes: um que roda em asfalto bom e sem carga pode manter os amortecedores eficientes por muito mais tempo que outro que enfrenta buracos, lombadas e estradas ruins todos os dias em Curitiba e na região. Por isso, desconfie de prazos fechados sem inspeção: o diagnóstico é visual e funcional, com o carro no elevador."
+      ]
+    },
+    {
+      "heading": "O que o amortecedor faz (e por que ele é item de segurança)",
+      "paragraphs": [
+        "Quem sustenta o peso do carro é a mola; o amortecedor controla a velocidade com que a suspensão sobe e desce, mantendo o pneu em contato firme com o solo. Quando ele perde eficiência, a roda passa a quicar sobre as irregularidades, o contato com o piso fica intermitente e o carro perde estabilidade em curvas, em frenagens e em piso molhado.",
+        "Testes de fabricantes mostram que amortecedores desgastados aumentam a distância de frenagem e antecipam a aquaplanagem. Ou seja: amortecedor gasto não é só desconforto — é segurança, e também é custo, porque acelera o desgaste irregular dos pneus."
+      ]
+    },
+    {
+      "heading": "Sinais de amortecedor gasto no dia a dia",
+      "paragraphs": [
+        "Os sinais costumam aparecer aos poucos, e o motorista se acostuma. Preste atenção a mudanças de comportamento do carro:"
+      ],
+      "bullets": [
+        "Carroceria que continua balançando depois de lombadas, valetas e ondulações, em vez de estabilizar de imediato.",
+        "Frente que mergulha demais nas frenagens ou carro que desvia ao frear.",
+        "Inclinação exagerada nas curvas e sensação de instabilidade, inclusive com vento lateral.",
+        "Batidas secas ou ruídos novos na suspensão ao passar por buracos.",
+        "Óleo escorrendo pelo corpo do amortecedor, com poeira grudada na película oleosa.",
+        "Pneus com desgaste irregular em manchas ou escamas, mesmo com alinhamento em dia.",
+        "Volante vibrando ou carro difícil de manter em linha reta em piso irregular."
+      ]
+    },
+    {
+      "heading": "Teste do balanço ajuda, mas não substitui a inspeção",
+      "paragraphs": [
+        "O teste clássico de empurrar cada canto do carro para baixo e soltar pode indicar amortecedor muito fraco quando a carroceria oscila várias vezes, mas ele tem limites: amortecedor parcialmente desgastado pode passar no teste da garagem e ainda assim comprometer frenagem e estabilidade. A avaliação completa verifica vazamentos, fixações, coxins, batentes, coifas, buchas e folgas do conjunto, porque sintomas parecidos podem vir de outros componentes da suspensão.",
+        "Se houver vazamento intenso, peça danificada ou solta, batidas fortes ou instabilidade que dificulte manter a trajetória, procure avaliação o quanto antes e evite rodar normalmente até lá."
+      ]
+    },
+    {
+      "heading": "Troca em pares e kit: o que conferir junto",
+      "paragraphs": [
+        "Quando a troca é indicada, ela deve ser feita em pares no mesmo eixo — os dois dianteiros ou os dois traseiros — para manter o comportamento equilibrado dos dois lados. Trocar um só deixa o carro com respostas diferentes em cada roda.",
+        "Junto com os amortecedores, avalie o kit de montagem: coxim (que pode incluir rolamento, na dianteira de muitos modelos), batente e coifa. Coifa rasgada deixa entrar sujeira e água e encurta a vida do amortecedor novo; batente deteriorado não protege no fim de curso. Depois do serviço, o alinhamento deve ser conferido, porque a desmontagem da suspensão altera a geometria — e é também a hora de olhar o desgaste dos pneus.",
+        "Para caminhonetes e uso fora de estrada, existem conjuntos específicos, como os kits de suspensão Ironman 4x4 trabalhados pela Carplus: a composição de cada kit varia por aplicação e deve ser confirmada para o seu veículo antes de qualquer decisão, sem presumir itens ou altura final."
+      ]
+    },
+    {
+      "heading": "Amortecedores no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar a avaliação, chame no WhatsApp (41) 3082-7282 informando modelo, ano e versão do carro e descrevendo o sintoma: balanço, ruído, vazamento ou desgaste de pneu. Conteúdo informativo: não substitui uma inspeção presencial."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: amortecedor gasto — sinais, revisão e troca em pares",
+      "url": "https://guiadoauto.com.br/amortecedores-suspensao-sintomas-troca/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de amortecedores na Carplus",
+      "href": "/servico/troca-de-amortecedores"
+    },
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Buchas da suspensão: sinais e quando trocar",
+      "href": "/blog/buchas-da-suspensao-sinais-quando-trocar-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Com quantos quilômetros troca o amortecedor?",
+      "answer": "Não há quilometragem fixa: fabricantes orientam revisão periódica, em geral ao menos uma vez por ano, e a troca quando a inspeção confirma perda de eficiência, vazamento ou dano. Piso, carga e estilo de condução mudam muito a vida útil."
+    },
+    {
+      "question": "Posso trocar um amortecedor só?",
+      "answer": "A recomendação é trocar em pares no mesmo eixo, para os dois lados responderem igual. Um amortecedor novo ao lado de um gasto deixa o comportamento do carro desequilibrado em curvas e frenagens."
+    },
+    {
+      "question": "Precisa trocar coxim, batente e coifa junto?",
+      "answer": "O kit deve ser avaliado na desmontagem: coifa rasgada deixa entrar sujeira e encurta a vida da peça nova, e batente ou coxim deteriorados comprometem o conjunto. A decisão segue o estado encontrado na inspeção do seu carro."
+    },
+    {
+      "question": "Amortecedor gasto gasta o pneu?",
+      "answer": "Sim. Sem controle do sobe e desce da roda, o pneu perde contato firme com o solo e desgasta de forma irregular, em manchas ou escamas. Depois da troca, confira o alinhamento e o estado dos pneus."
+    }
+  ],
+  "video": {
+    "id": "YWQAkM1LjQw",
+    "title": "Kit de Suspensão Ironman 4x4: Mais Altura, Conforto e Estabilidade para sua Caminhonete!",
+    "caption": "Kit de suspensão Ironman 4x4 para caminhonetes — vídeo do canal oficial Carplus Automotiva no YouTube. A composição de cada kit é confirmada por aplicação."
+  }
+},
+{
+  "slug": "bateria-automotiva-sinais-teste-quando-trocar-curitiba",
+  "title": "Bateria automotiva: sinais de fim de vida, teste e quando trocar",
+  "description": "Resposta direta: partida pesada de manhã, painel piscando e luzes fracas indicam bateria fraca — mas teste antes de trocar, porque luz da bateria acesa rodando costuma ser alternador. Veja como diferenciar em Curitiba.",
+  "category": "Elétrica e partida",
+  "publishedAt": "2026-12-14",
+  "image": "/images/blog/bateria-automotiva-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus verificando o compartimento do motor e a bateria com o capô aberto, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: teste antes de trocar",
+      "paragraphs": [
+        "A bateria raramente morre sem avisar: partida pesada, principalmente na primeira partida do dia, painel piscando, rádio reiniciando e luzes fracas são os sinais clássicos de fim de vida. Fabricantes citam vida útil média de 2 a 4 anos, com verificações periódicas a partir de 2 a 3 anos de uso — mas o número que decide é o teste, não a idade sozinha.",
+        "Testar antes de trocar evita gastar à toa: o mesmo sintoma de partida fraca pode vir de terminal com zinabre ou frouxo, de alternador que não carrega ou de consumo elétrico com o carro parado. A troca só se justifica quando o teste confirma que a bateria não segura carga ou não entrega a corrente de partida."
+      ]
+    },
+    {
+      "heading": "Sinais de bateria fraca",
+      "paragraphs": [
+        "Segundo fabricantes como Moura e Heliar, os sinais mais comuns evoluem aos poucos:"
+      ],
+      "bullets": [
+        "Partida lenta, com o motor girando arrastado, pior de manhã e em dias frios.",
+        "Só um estalo ao virar a chave, sem o motor girar.",
+        "Painel piscando, multimídia reiniciando ou vidros lentos durante a partida.",
+        "Faróis e luzes internas fracos ou oscilando em marcha lenta.",
+        "Precisar de chupeta repetidas vezes em pouco tempo: a bateria não segura a carga.",
+        "Zinabre (pó branco ou esverdeado) nos polos, que causa mau contato.",
+        "Carcaça inchada, rachada, vazando ou com cheiro forte de enxofre: nesses casos, não tente recarregar — a bateria está comprometida."
+      ]
+    },
+    {
+      "heading": "Bateria, alternador ou mau contato? A luz do painel separa",
+      "paragraphs": [
+        "A confusão mais comum é a luz da bateria acesa com o motor ligado: na maioria das vezes ela indica falha no sistema de carga — alternador ou correia — e não bateria ruim. Com essa luz acesa rodando, o carro passa a andar só com a carga que restou, que costuma durar poucos minutos: desligue acessórios desnecessários e procure a oficina mais próxima, sem desligar o motor antes de chegar.",
+        "O teste de tensão separa as causas: com o motor desligado há cerca de uma hora, uma bateria carregada marca em torno de 12,6 V ou mais; com o motor ligado, o sistema de carga deve manter algo na faixa de 13,5 V a 14,5 V. Abaixo disso, o alternador não está carregando direito; muito acima, há risco de sobrecarga. A leitura correta e a interpretação são feitas com o equipamento e o procedimento adequados — valores isolados, sem contexto, podem enganar."
+      ]
+    },
+    {
+      "heading": "O que encurta a vida da bateria",
+      "paragraphs": [
+        "Trajetos muito curtos e repetidos não dão tempo para o alternador repor a energia gasta na partida, e o carro que fica parado por semanas também perde carga aos poucos. Som e acessórios ligados com o motor desligado, alarmes e módulos com consumo anormal e calor excessivo no compartimento do motor completam a lista.",
+        "Se o carro fica parado por longos períodos, rodar regularmente por alguns minutos ajuda a manter a carga — e, se a bateria descarrega mesmo com uso normal, vale investigar consumo parasita e sistema de carga antes de condenar a peça."
+      ]
+    },
+    {
+      "heading": "Na troca: especificação certa e descarte correto",
+      "paragraphs": [
+        "A bateria nova deve seguir a especificação do fabricante do veículo: capacidade (Ah), corrente de partida (CCA), polaridade e dimensões. Amperagem muito maior que a especificada não é vantagem automática: ela pode viver em carga parcial e durar menos. Carros com start-stop usam tecnologias específicas (EFB ou AGM, conforme a aplicação) e podem exigir procedimento de registro no sistema do veículo.",
+        "A troca é feita com motor e acessórios desligados, soltando primeiro o polo negativo e reconectando primeiro o positivo — trocar com o motor ligado pode danificar módulos eletrônicos. E a bateria velha não vai para o lixo comum: quem vende recebe a usada para reciclagem, conforme a logística reversa prevista na Resolução CONAMA 401/2008."
+      ]
+    },
+    {
+      "heading": "Teste de bateria no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se a partida ficou pesada ou a luz da bateria acendeu, chame no WhatsApp (41) 3082-7282 informando modelo, ano e versão do carro e o sintoma percebido. Conteúdo informativo: não substitui o teste presencial do sistema elétrico."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: bateria fraca — sintomas e teste de tensão",
+      "url": "https://guiadoauto.com.br/sinais-bateria-fraca-teste/"
+    },
+    {
+      "label": "Guia do Auto: alternador do carro — falhou ou é a bateria?",
+      "url": "https://guiadoauto.com.br/alternador-sistema-carga-luz-bateria/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Bateria automotiva na Carplus",
+      "href": "/servico/bateria-automotiva"
+    },
+    {
+      "label": "Reparo elétrico na Carplus",
+      "href": "/servico/reparo-eletrico"
+    },
+    {
+      "label": "Troca de óleo e filtros: quando fazer",
+      "href": "/blog/troca-de-oleo-e-filtros-quando-fazer-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Quanto tempo dura uma bateria de carro?",
+      "answer": "Fabricantes citam média de 2 a 4 anos, dependendo do uso. A partir de 2 a 3 anos, vale fazer verificações periódicas e testar diante de qualquer sinal de partida pesada."
+    },
+    {
+      "question": "Luz da bateria acesa com o carro andando é bateria ruim?",
+      "answer": "Na maioria das vezes, não: indica falha no sistema de carga, como alternador ou correia. O carro roda só com a carga restante por poucos minutos, então desligue acessórios e procure a oficina mais próxima sem desligar o motor."
+    },
+    {
+      "question": "Posso colocar uma bateria de amperagem maior?",
+      "answer": "Nem sempre é vantagem: a especificação correta é a do fabricante do veículo, incluindo Ah, CCA, polaridade e tecnologia. Bateria muito acima do especificado pode viver em carga parcial e durar menos; carros com start-stop exigem EFB ou AGM conforme a aplicação."
+    },
+    {
+      "question": "O que faço com a bateria velha?",
+      "answer": "Ela deve voltar para a cadeia de reciclagem: quem vende a bateria nova recebe a usada, conforme a logística reversa da Resolução CONAMA 401/2008. Nunca descarte no lixo comum."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes da troca de peças na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "troca-de-oleo-e-filtros-quando-fazer-curitiba",
   "title": "Troca de óleo e filtros: quando fazer, uso severo e o que conferir",
   "description": "Resposta direta: troque o óleo e o filtro pelo prazo do manual do carro, por quilometragem ou por tempo, o que vier primeiro — em uso severo, muitos manuais reduzem o intervalo. Entenda viscosidade, especificação e sinais de alerta em Curitiba.",
   "category": "Revisão e manutenção preventiva",
   "publishedAt": "2026-12-13",
-  "image": "/images/blog/troca-oleo-filtros-carplus.svg",
+  "image": "/images/blog/troca-oleo-filtros-carplus.jpg",
   "imageAlt": "Frascos de óleo de motor sintético na prateleira da Carplus Pneus e Oficina, no Portão, em Curitiba",
   "readMinutes": 6,
   "sections": [
@@ -123,7 +344,7 @@ export const BLOG_POSTS: BlogPost[] = [
   "description": "Resposta direta: a correia dentada é trocada pelo prazo do manual, por quilometragem ou por idade, o que vier primeiro — e sempre com tensor e polias do kit, avaliando a bomba d'água. Sem histórico confiável, trate como vencida e inspecione em Curitiba.",
   "category": "Motor e revisão preventiva",
   "publishedAt": "2026-12-13",
-  "image": "/images/blog/correia-dentada-carplus.svg",
+  "image": "/images/blog/correia-dentada-carplus.jpg",
   "imageAlt": "Mecânico da Carplus trabalhando no compartimento do motor com o capô aberto, em Curitiba",
   "readMinutes": 6,
   "sections": [
@@ -225,7 +446,7 @@ export const BLOG_POSTS: BlogPost[] = [
   "description": "Resposta direta: bucha rachada, deformada ou com folga deve ser trocada após inspeção no elevador. Entenda os sinais — batida seca, rangido, direção imprecisa e desgaste irregular dos pneus — e por que adiar sai mais caro em Curitiba.",
   "category": "Suspensão e direção",
   "publishedAt": "2026-12-11",
-  "image": "/images/blog/buchas-suspensao-carplus.svg",
+  "image": "/images/blog/buchas-suspensao-carplus.jpg",
   "imageAlt": "Suspensão traseira de carro no elevador da Carplus, com amortecedor e conjunto da roda expostos para inspeção das buchas",
   "readMinutes": 6,
   "sections": [
@@ -332,7 +553,7 @@ export const BLOG_POSTS: BlogPost[] = [
   "description": "Resposta direta: troque a pastilha quando o material de atrito chegar perto do limite (em geral 2 a 3 mm) ou quando houver aviso sonoro/eletrônico, raspado metálico ou perda de eficiência. Veja os sinais e o que revisar junto em Curitiba.",
   "category": "Freios e segurança",
   "publishedAt": "2026-12-11",
-  "image": "/images/blog/pastilha-freio-carplus.svg",
+  "image": "/images/blog/pastilha-freio-carplus.jpg",
   "imageAlt": "Disco e pinça de freio expostos com a roda removida em carro no elevador da Carplus, em Curitiba",
   "readMinutes": 6,
   "sections": [
@@ -442,7 +663,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "description": "Resposta direta: troque o pneu quando o sulco atingir o indicador TWI (1,6 mm), quando houver dano na estrutura ou quando a idade e o ressecamento comprometerem a borracha. Entenda como conferir em casa e quando procurar avaliação no Portão, em Curitiba.",
     "category": "Cuidados com pneus",
     "publishedAt": "2026-12-09",
-    "image": "/images/blog/quando-trocar-os-pneus-carplus.svg",
+    "image": "/images/blog/quando-trocar-os-pneus-carplus.jpg",
     "imageAlt": "Pneu desgastado mostrando os sulcos baixos da banda de rodagem",
     "readMinutes": 6,
     "sections": [
@@ -541,7 +762,7 @@ export const BLOG_POSTS: BlogPost[] = [
     "description": "Alinhamento corrige os ângulos das rodas; balanceamento corrige a distribuição de peso do conjunto roda-pneu. Entenda os sinais de cada problema, quando fazer cada serviço e por que os dois protegem a vida útil dos pneus em Curitiba.",
     "category": "Manutenção e segurança",
     "publishedAt": "2026-12-09",
-    "image": "/images/blog/alinhamento-3d-balanceamento-carplus.svg",
+    "image": "/images/blog/alinhamento-3d-balanceamento-carplus.jpg",
     "imageAlt": "Mecânico balanceando roda e pneu em equipamento de balanceamento na oficina",
     "readMinutes": 6,
     "sections": [

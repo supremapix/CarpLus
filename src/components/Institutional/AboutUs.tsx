@@ -12,7 +12,7 @@ export default function AboutUs() {
     title: 'Quem Somos | Carplus Pneus e Oficina em Curitiba desde 2014',
     description: 'Conheça a Carplus Pneus: referência em pneus e serviços automotivos no Portão, Curitiba, desde 2014. Equipe especializada, estrutura moderna e atendimento transparente.',
     canonical: 'https://www.carpluspneuseoficina.com.br/quem-somos',
-    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
     keywords: ['quem somos Carplus', 'oficina Curitiba Portão', 'centro automotivo Curitiba', 'história Carplus Pneus'],
   });
 

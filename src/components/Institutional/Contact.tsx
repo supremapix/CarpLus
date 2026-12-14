@@ -8,7 +8,7 @@ export default function Contact() {
     title: 'Contato – Carplus Pneus e Oficina no Portão, Curitiba',
     description: 'Fale com a Carplus Centro Automotivo: (41) 3082-7282, WhatsApp e endereço na Av. Arthur da Silva Bernardes, 1323 – Portão, Curitiba. Orçamento de pneus e serviços.',
     canonical: 'https://www.carpluspneuseoficina.com.br/contato',
-    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
     keywords: ['contato Carplus', 'telefone oficina Curitiba', 'WhatsApp pneus Curitiba', 'orçamento pneus Portão'],
   });
 

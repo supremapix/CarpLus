@@ -7,7 +7,7 @@ export default function PrivacyPolicy() {
     title: 'Política de Privacidade | Carplus Pneus e Oficina Curitiba',
     description: 'Saiba como a Carplus Centro Automotivo coleta, usa e protege os dados dos clientes em Curitiba. Política de Privacidade da loja de pneus e oficina no Portão.',
     canonical: 'https://www.carpluspneuseoficina.com.br/politica-de-privacidade',
-    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
   });
 
   return (

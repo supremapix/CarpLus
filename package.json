@@ -8,7 +8,7 @@
     "sitemap": "node scripts/run-ts.mjs scripts/generate-sitemap.ts",
     "redirects": "node scripts/run-ts.mjs scripts/generate-redirects.ts",
     "validate:redirects": "node scripts/validate-redirects.mjs",
-    "prebuild": "node scripts/run-ts.mjs scripts/generate-sitemap.ts && node scripts/run-ts.mjs scripts/generate-redirects.ts",
+    "prebuild": "node scripts/generate-raster-images.mjs && node scripts/run-ts.mjs scripts/generate-sitemap.ts && node scripts/run-ts.mjs scripts/generate-redirects.ts",
     "build": "node scripts/build-deploy.mjs",
     "build:spa": "vite build",
     "generate:static:pilot": "node scripts/run-ts.mjs scripts/generate-static-pages.entry.ts",

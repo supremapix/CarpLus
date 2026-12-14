@@ -29,7 +29,7 @@ export default function Home() {
     description:
       'Carplus Pneus e Oficina: centro automotivo no Portão, Curitiba. Venda e montagem de pneus, alinhamento 3D, balanceamento, freios e suspensão. Av. Pres. Arthur da Silva Bernardes, 1323.',
     canonical: 'https://www.carpluspneuseoficina.com.br/',
-    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
     schemaJSON: HOME_SCHEMA,
     keywords: [
       // Oficina

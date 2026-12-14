@@ -13,3 +13,9 @@ coverage/
 .v0-static-checkpoint.json
 reports/e6-progress.json
 reports/e6-generation-summary.json
+
+# JPG/ícones gerados no build a partir dos SVG-fonte (scripts/generate-raster-images.mjs)
+public/og-carplus.jpg
+public/images/blog/*.jpg
+public/web-app-manifest-192x192.png
+public/web-app-manifest-512x512.png

@@ -76,7 +76,7 @@ export default function BairrosPage() {
     title: 'Bairros Atendidos em Curitiba e Região | Carplus Pneus e Oficina',
     description: 'A Carplus atende todos os bairros de Curitiba e a região metropolitana a partir do Portão. Conheça as regiões e consulte a rota atual até a unidade do Portão.',
     canonical: 'https://www.carpluspneuseoficina.com.br/bairros',
-    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
     keywords: ['pneus Curitiba bairros', 'oficina mecânica Curitiba', 'pneus região metropolitana Curitiba', 'Carplus Portão'],
     schemaJSON: {
       '@context': 'https://schema.org',

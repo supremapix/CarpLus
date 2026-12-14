@@ -65,6 +65,7 @@ console.log(`[build-deploy] Ambiente Vercel: ${process.env.VERCEL ? 'sim' : 'nao
 console.log('[build-deploy] HTML inicial obrigatório para todo o inventário indexado existente.');
 
 // Camada 1 — essencial.
+run('node scripts/generate-raster-images.mjs', { essential: true });
 run('npm run sitemap', { essential: true });
 run('npm run redirects', { essential: true });
 run('npm run build:spa', { essential: true });

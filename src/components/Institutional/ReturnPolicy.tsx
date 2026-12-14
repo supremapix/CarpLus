@@ -7,7 +7,7 @@ export default function ReturnPolicy() {
     title: 'Trocas, Devoluções e Garantia | Carplus Pneus Curitiba',
     description: 'Política de trocas, devoluções e garantia da Carplus Centro Automotivo: garantia de fábrica nos pneus e 90 dias nos serviços de oficina, conforme o CDC.',
     canonical: 'https://www.carpluspneuseoficina.com.br/trocas-e-devolucoes',
-    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+    ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
   });
 
   return (

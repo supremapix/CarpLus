@@ -459,7 +459,7 @@ export default function ServiceDetail() {
             SERVICE_SEO_OVERRIDES[service.slug]?.description ??
             `${service.description} na Carplus, bairro Portão em Curitiba. Agende: (41) 3082-7282.`,
           canonical: `https://www.carpluspneuseoficina.com.br/servico/${service.slug}`,
-          ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.webp',
+          ogImage: 'https://www.carpluspneuseoficina.com.br/og-carplus.jpg',
           // As keywords por servico ja existiam em SEO_CONTENT mas nunca chegavam
           // ao useSEO. Passamos aqui para cada pagina ter seu proprio conjunto.
           keywords: seoContent?.keywords ?? [

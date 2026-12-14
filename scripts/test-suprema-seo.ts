@@ -34,7 +34,7 @@ assert.equal(applies({ page: '20' }), true);
 for (const key of ['marca', 'aro', 'largura', 'altura']) assert.equal(applies({ [key]: '15' }), true);
 const shell = fs.readFileSync('index.html', 'utf8');
 assert.equal([...shell.matchAll(/property="og:image"/g)].length, 1);
-for (const asset of ['favicon.svg', 'favicon-96x96.png', 'favicon.ico', 'apple-touch-icon.png', 'site.webmanifest', 'og-carplus.webp']) assert.ok(fs.existsSync(`public/${asset}`), asset);
+for (const asset of ['favicon.svg', 'favicon-96x96.png', 'favicon.ico', 'apple-touch-icon.png', 'site.webmanifest', 'og-carplus.svg']) assert.ok(fs.existsSync(`public/${asset}`), asset);
 console.log('Suprema SEO: catalog pagination, query headers, manual routing, 1533 sitemap URLs, 64 customer/service routes and share assets passed.');
 
 const catalogSource = fs.readFileSync('src/components/TireCatalog.tsx', 'utf8');
