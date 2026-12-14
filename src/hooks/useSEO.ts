@@ -93,7 +93,7 @@ export function useSEO({
 
     setMeta('meta[property="og:image"]', 'content', fullImageUrl);
     const imageWidth = ogImageWidth ?? (fullImageUrl === DEFAULT_OG_IMAGE ? 1200 : undefined);
-    const imageHeight = ogImageHeight ?? (fullImageUrl === DEFAULT_OG_IMAGE ? 960 : undefined);
+    const imageHeight = ogImageHeight ?? (fullImageUrl === DEFAULT_OG_IMAGE ? 630 : undefined);
     for (const [dimension, value] of [['width', imageWidth], ['height', imageHeight]] as const) {
       const selector = `meta[property="og:image:${dimension}"]`;
       if (value) setMeta(selector, 'content', String(value));
