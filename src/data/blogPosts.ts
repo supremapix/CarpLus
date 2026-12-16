@@ -10,6 +10,211 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "rodizio-de-pneus-quando-fazer-esquema-curitiba",
+  "title": "Rodízio de pneus: quando fazer, esquema por tração e cuidados",
+  "description": "Resposta direta: faça o rodízio no intervalo do manual do carro — em geral a cada 8 a 10 mil km — seguindo o esquema da tração e do tipo de pneu, com calibragem reajustada no fim. Veja como funciona em Curitiba.",
+  "category": "Pneus e segurança",
+  "publishedAt": "2026-12-16",
+  "image": "/images/blog/rodizio-pneus-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus manuseando um pneu na montadora, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: a cada 8 a 10 mil km, ou no prazo do manual",
+      "paragraphs": [
+        "O rodízio de pneus deve seguir primeiro o intervalo do manual do proprietário. Na falta de uma indicação específica, fabricantes como a Michelin orientam rodar os pneus aproximadamente a cada 8.000 a 10.000 km. O objetivo é simples: igualar o desgaste entre os quatro pneus, porque cada posição do carro gasta a banda de rodagem de um jeito diferente.",
+        "Nos carros de tração dianteira — a maioria no Brasil — os pneus da frente dirigem, tracionam e concentram a maior parte da frenagem, então gastam bem mais rápido que os traseiros. Sem rodízio, os dianteiros acabam muito antes, o conjunto fica desequilibrado e a troca de apenas dois pneus vira rotina. Com o rodízio em dia, os quatro envelhecem juntos e a vida útil do jogo aumenta."
+      ]
+    },
+    {
+      "heading": "O esquema depende da tração do carro",
+      "paragraphs": [
+        "Não existe um desenho único de rodízio: o esquema correto depende de qual eixo traciona o veículo. Para pneus da mesma medida nas quatro rodas, os padrões mais usados são:"
+      ],
+      "bullets": [
+        "Tração dianteira: os dianteiros vão retos para trás, no mesmo lado; os traseiros cruzam de lado ao vir para a frente.",
+        "Tração traseira: o inverso — os traseiros vão retos para a frente, no mesmo lado; os dianteiros cruzam de lado ao ir para trás.",
+        "Tração integral ou 4x4: em geral o cruzamento em X, com cada pneu indo para o canto oposto, salvo orientação diferente do fabricante do veículo.",
+        "O manual do carro sempre prevalece: se ele indicar um esquema próprio, é esse que deve ser seguido."
+      ]
+    },
+    {
+      "heading": "Pneu direcional e assimétrico mudam a regra",
+      "paragraphs": [
+        "Pneus direcionais, identificados pela seta de sentido de rotação na lateral, só podem trocar de posição entre frente e trás do mesmo lado — nunca cruzar de lado sem desmontar o pneu da roda e remontar no sentido correto. Rodar um pneu direcional ao contrário compromete a drenagem de água e o comportamento em piso molhado.",
+        "Pneus assimétricos têm lado externo definido, marcado como OUTSIDE na lateral: ao trocar a roda inteira de posição, o lado de fora continua para fora, o que permite os esquemas usuais conforme a tração. Em qualquer caso, quem faz o serviço deve conferir as marcações da lateral antes de definir o desenho — é um detalhe de segundos que evita erro de montagem."
+      ]
+    },
+    {
+      "heading": "Quando o rodízio NÃO resolve (e o que olhar junto)",
+      "paragraphs": [
+        "Rodízio iguala desgaste normal entre posições; ele não corrige desgaste irregular causado por outro problema. Se um pneu está gastando só por dentro, só por fora, em escamas ou em manchas, a causa pode ser alinhamento fora do padrão, pressão incorreta, amortecedor gasto ou folga na suspensão e na direção. Nesses casos, rodar os pneus sem diagnosticar só transfere o problema para outra posição.",
+        "Por isso o rodízio rende mais quando vem acompanhado de inspeção: profundidade dos sulcos dos quatro pneus, estado das laterais, calibragem, e conferência de alinhamento e balanceamento quando houver sintoma — vibração no volante, carro puxando para um lado ou desgaste desigual. Se o pneu é desmontado da roda no processo, o balanceamento deve ser refeito; se a roda troca de lugar inteira, ele se mantém."
+      ]
+    },
+    {
+      "heading": "Medidas diferentes, estepe e pneu novo: exceções importantes",
+      "paragraphs": [
+        "Carros com medidas diferentes entre dianteira e traseira não fazem rodízio entre eixos — no máximo trocam de lado, se o tipo de pneu permitir e o manual autorizar. O estepe temporário, aquele mais fino, não entra no rodízio: ele é só para emergência, com limites de velocidade e distância indicados pelo fabricante.",
+        "E quando só dois pneus são trocados, a recomendação dos fabricantes é montar os novos — ou os menos gastos — no eixo traseiro, para preservar a estabilidade do carro em piso molhado e em manobras de emergência, mesmo em carros de tração dianteira. Parece contraintuitivo, mas é a orientação consolidada da indústria."
+      ]
+    },
+    {
+      "heading": "Rodízio de pneus no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para organizar o rodízio, chame no WhatsApp (41) 3082-7282 informando modelo, ano e medida dos pneus — e, se souber, há quantos quilômetros foi o último rodízio. No fim do serviço, a calibragem é reajustada para a pressão indicada para cada eixo. Conteúdo informativo: não substitui a inspeção presencial dos pneus."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Michelin: rotação de pneus — intervalo e esquemas por tração",
+      "url": "https://www.michelin.pt/auto/conselhos/cuidar-dos-pneus/rotacao-pneus"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Rodízio de pneus na Carplus",
+      "href": "/servico/rodizio-de-pneus"
+    },
+    {
+      "label": "Alinhamento 3D e balanceamento: quando fazer",
+      "href": "/blog/alinhamento-3d-e-balanceamento-quando-fazer-curitiba"
+    },
+    {
+      "label": "Quando trocar os pneus: TWI, idade e desgaste",
+      "href": "/blog/quando-trocar-os-pneus-twi-idade-desgaste"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "De quantos em quantos quilômetros faz rodízio de pneus?",
+      "answer": "Vale primeiro o manual do carro. Como referência geral, fabricantes como a Michelin orientam aproximadamente a cada 8.000 a 10.000 km, para igualar o desgaste entre os quatro pneus."
+    },
+    {
+      "question": "Pneu direcional pode cruzar de lado no rodízio?",
+      "answer": "Não sem desmontar: pneu direcional só troca entre frente e trás do mesmo lado, mantendo o sentido de rotação da seta na lateral. Cruzar de lado exige desmontar e remontar o pneu na roda."
+    },
+    {
+      "question": "Depois do rodízio precisa balancear e alinhar?",
+      "answer": "Se a roda trocou de lugar inteira, o balanceamento se mantém; se o pneu foi desmontado da roda, balanceia de novo. O alinhamento é conferido quando há sintoma ou desgaste irregular — e a calibragem sempre é reajustada por eixo no fim."
+    },
+    {
+      "question": "Troquei só dois pneus: eles vão na frente ou atrás?",
+      "answer": "Atrás. Fabricantes recomendam os pneus novos ou menos gastos no eixo traseiro para preservar a estabilidade em piso molhado e em manobras de emergência, inclusive em carros de tração dianteira."
+    }
+  ],
+  "video": {
+    "id": "FRSVvo-NW84",
+    "title": "Carplus Pneus e Oficina Mecânica em Curitiba",
+    "caption": "Conheça a Carplus Pneus e Oficina no Portão, em Curitiba — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "ar-condicionado-automotivo-nao-gela-causas-curitiba",
+  "title": "Ar-condicionado automotivo não gela: causas, diagnóstico e higienização",
+  "description": "Resposta direta: se o ar sai morno, o problema costuma estar no circuito de refrigeração — falta de gás por vazamento, compressor ou condensador; se sai fraco ou com cheiro, é filtro de cabine e higienização. Veja como diferenciar em Curitiba.",
+  "category": "Conforto e climatização",
+  "publishedAt": "2026-12-16",
+  "image": "/images/blog/ar-condicionado-automotivo-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus verificando o compartimento do motor com o capô aberto, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: primeiro separe temperatura de vazão",
+      "paragraphs": [
+        "Ar-condicionado que não gela tem dois grandes grupos de causa, e separar os dois economiza tempo e dinheiro. Se o ar sai com boa vazão, mas morno ou pouco gelado, o problema está no circuito de refrigeração: falta de gás refrigerante, compressor, condensador, válvulas ou controles. Se o ar sai gelado, mas fraco mesmo com o ventilador no máximo — ou com cheiro de mofo —, o problema está no caminho do ar: filtro de cabine saturado, sujeira no evaporador e nos dutos.",
+        "Essa distinção importa porque os serviços são diferentes: diagnóstico de refrigeração de um lado; troca do filtro de cabine e higienização do outro. Trocar gás em carro com filtro entupido, ou higienizar sistema que está vazando gás, não resolve o sintoma."
+      ]
+    },
+    {
+      "heading": "Falta de gás quase sempre significa vazamento",
+      "paragraphs": [
+        "O circuito do ar-condicionado é fechado: o gás refrigerante não acaba com o tempo nem evapora no uso normal. Se o nível baixou a ponto de o ar gelar pouco — ou parar de gelar aos poucos, ao longo de semanas —, há um vazamento em algum ponto: mangueiras e conexões envelhecidas, anéis de vedação ressecados, condensador furado por pedra, evaporador ou o próprio compressor.",
+        "Completar o gás sem localizar o vazamento é solução temporária: o gás novo escapa pelo mesmo ponto e o problema volta. O diagnóstico correto localiza o vazamento — por detector eletrônico, corante com luz ultravioleta ou teste de pressão —, corrige a causa e só então recarrega o sistema com o tipo e a quantidade de gás especificados para o veículo (R-134a ou R-1234yf, conforme a aplicação), junto do óleo lubrificante correto."
+      ]
+    },
+    {
+      "heading": "Compressor, condensador e ventilação",
+      "paragraphs": [
+        "O compressor é quem pressuriza e faz o gás circular; se ele não aciona, aciona e desarma, ou comprime mal, o ar não gela. As causas vão de falha elétrica e sensores a desgaste interno — por isso o diagnóstico mede pressões e verifica o acionamento antes de condenar a peça.",
+        "O condensador, que fica na frente do radiador, precisa liberar o calor do sistema para o ar externo. Sujeira, folhas, insetos e aletas amassadas prejudicam essa troca e fazem o ar gelar menos, principalmente no trânsito parado. O eletroventilador também entra na conta: se ele não arma quando deve, a pressão sobe e o sistema pode até desligar por proteção. Um sintoma clássico é o ar que gela andando na estrada e perde força no anda e para."
+      ]
+    },
+    {
+      "heading": "Filtro de cabine, cheiro ruim e higienização",
+      "paragraphs": [
+        "O filtro de cabine (antipólen) limpa o ar que entra no habitáculo — é diferente do filtro de ar do motor. Saturado, ele reduz a vazão, piora o desembaçamento dos vidros e pode gerar cheiro desagradável. A troca segue o plano de manutenção do fabricante do veículo e o estado encontrado na inspeção.",
+        "O cheiro de mofo ou pano molhado ao ligar o ar costuma vir de fungos e bactérias no evaporador, que trabalha úmido e escuro dentro da caixa de ar. A higienização completa trata evaporador e dutos com produto antimicrobiano, em geral junto com a troca do filtro de cabine. Se o ar gela bem mas incomoda pelo cheiro ou provoca espirros, é esse o caminho — não é gás."
+      ]
+    },
+    {
+      "heading": "Cuidados que prolongam a vida do sistema",
+      "paragraphs": [
+        "Usar o ar-condicionado regularmente, inclusive no inverno por alguns minutos, ajuda a circular o óleo que lubrifica vedações e compressor. Em dias muito quentes, ventilar a cabine antes de ligar o ar no máximo reduz o esforço inicial do sistema. E qualquer perda progressiva de refrigeração merece diagnóstico cedo: rodar com pouco gás força o compressor, que trabalha com lubrificação deficiente.",
+        "Evite recargas repetidas sem diagnóstico e produtos milagrosos de vedação: além de não corrigirem a causa, podem contaminar o circuito e encarecer o reparo definitivo."
+      ]
+    },
+    {
+      "heading": "Ar-condicionado automotivo no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o ar parou de gelar, está fraco ou com cheiro, chame no WhatsApp (41) 3082-7282 informando modelo, ano e versão do carro e descrevendo o sintoma: sai morno, sai fraco, cheira mal ou gela só andando. Conteúdo informativo: não substitui o diagnóstico presencial do sistema."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Garagem do Cristhian: ar-condicionado do carro fraco — causas e diagnóstico",
+      "url": "https://garagemdocristhian.com.br/blog/ar-condicionado-do-carro-fraco/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Manutenção de ar-condicionado na Carplus",
+      "href": "/servico/manutencao-de-ar-condicionado"
+    },
+    {
+      "label": "Higienização de ar-condicionado na Carplus",
+      "href": "/servico/higienizacao-de-ar-condicionado"
+    },
+    {
+      "label": "Troca de óleo e filtros: quando fazer",
+      "href": "/blog/troca-de-oleo-e-filtros-quando-fazer-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Ar-condicionado que não gela é sempre falta de gás?",
+      "answer": "Não. Falta de gás é causa frequente quando o ar sai morno, mas compressor, condensador sujo, eletroventilador, válvulas e controles também causam o sintoma. E se o ar sai fraco ou com cheiro, o problema costuma ser filtro de cabine e sujeira no evaporador."
+    },
+    {
+      "question": "O gás do ar-condicionado acaba com o tempo?",
+      "answer": "Não: o circuito é fechado e o gás não evapora no uso normal. Se o nível baixou, há vazamento em mangueiras, vedações, condensador, evaporador ou compressor — completar sem corrigir o vazamento só adia o problema."
+    },
+    {
+      "question": "Cheiro de mofo ao ligar o ar é problema de gás?",
+      "answer": "Não. Cheiro de mofo indica fungos e bactérias no evaporador úmido e filtro de cabine saturado. A solução é higienização do sistema com produto antimicrobiano, em geral junto com a troca do filtro de cabine."
+    },
+    {
+      "question": "Por que o ar gela na estrada e perde força no trânsito?",
+      "answer": "Esse padrão aponta para troca de calor deficiente no condensador: sujeira, aletas amassadas ou eletroventilador que não arma direito. Andando, o vento ajuda; parado, a pressão sobe e o sistema rende menos ou desliga por proteção."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "amortecedores-quando-trocar-sinais-curitiba",
   "title": "Amortecedores: quando trocar, sinais de desgaste e troca em pares",
   "description": "Resposta direta: não existe quilometragem fixa para trocar amortecedores — a troca é indicada quando a inspeção confirma perda de eficiência, vazamento ou dano, sempre em pares no mesmo eixo e com o kit avaliado. Veja os sinais em Curitiba.",
