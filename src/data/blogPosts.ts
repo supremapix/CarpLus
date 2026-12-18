@@ -10,6 +10,206 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "luz-de-injecao-acesa-o-que-pode-ser-curitiba",
+  "title": "Luz de injeção acesa no painel: o que pode ser e quando parar o carro",
+  "description": "Resposta direta: luz de injeção acesa fixa pede diagnóstico com scanner o quanto antes; se estiver piscando, o motor está falhando e o certo é parar e não forçar o carro. Veja as causas mais comuns e como é feito o diagnóstico em Curitiba.",
+  "category": "Motor e diagnóstico",
+  "publishedAt": "2026-12-18",
+  "image": "/images/blog/luz-injecao-acesa-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus trabalhando no compartimento do motor, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: acesa fixa é aviso; piscando é urgência",
+      "paragraphs": [
+        "A luz de injeção — aquele símbolo de motor no painel — acende quando a central eletrônica do carro detecta algo fora do padrão no motor ou nas emissões e grava um código de falha. Se a luz fica acesa de forma fixa e o carro anda normalmente, o problema costuma permitir rodar com cautela até a oficina, mas não é para ignorar: a falha tende a piorar, aumentar o consumo e pode danificar peças caras, como o catalisador.",
+        "Se a luz está piscando, a situação muda: em geral indica falha de combustão ativa (misfire), com combustível sem queimar chegando ao escapamento. Nesse caso, reduza a velocidade, evite acelerar forte e pare o carro em local seguro — continuar rodando pode superaquecer e destruir o catalisador. O mesmo vale se, junto da luz, o carro perde força, falha, trepida ou a temperatura sobe."
+      ]
+    },
+    {
+      "heading": "As causas mais comuns (e por que chute não resolve)",
+      "paragraphs": [
+        "Entre as causas frequentes da luz de injeção acesa estão: velas e cabos de vela gastos, bobinas de ignição, bicos injetores sujos ou com defeito, sonda lambda (sensor de oxigênio), sensor de fluxo de ar (MAF) ou de pressão (MAP), corpo de borboleta (TBI) sujo, combustível de má qualidade, tampa do tanque mal vedada e falhas no catalisador. Em carros flex, combustível adulterado é causa recorrente no Brasil.",
+        "O ponto é que o mesmo sintoma — luz acesa — pode vir de dezenas de componentes diferentes. Trocar peça por tentativa sai caro e nem sempre resolve: o diagnóstico correto começa lendo o código de falha gravado na central e interpretando os parâmetros ao vivo, não substituindo o primeiro suspeito da lista."
+      ]
+    },
+    {
+      "heading": "Como é feito o diagnóstico com scanner",
+      "paragraphs": [
+        "O diagnóstico eletrônico liga o scanner na tomada OBD do carro e lê os códigos de falha (DTCs) gravados pela central. Mas o código é só o ponto de partida: ele indica o circuito ou sistema que saiu do padrão, não necessariamente a peça culpada. Um código de mistura pobre, por exemplo, pode vir de entrada falsa de ar, bico entupido, bomba de combustível fraca ou sonda com leitura errada.",
+        "Por isso o diagnóstico sério cruza o código com leituras ao vivo (sondas, sensores, avanço de ignição, correções de mistura), testes de atuadores e inspeção visual de chicotes, conectores e mangueiras. Só depois dessa etapa é que se define o reparo — e é isso que separa diagnóstico de 'apagar a luz': apagar o código sem corrigir a causa só faz a luz voltar dias depois."
+      ]
+    },
+    {
+      "heading": "Luz acesa aumenta consumo e reprova na inspeção de emissões",
+      "paragraphs": [
+        "Muitas falhas que acendem a luz fazem a central trabalhar com estratégias de emergência: mistura mais rica para proteger o motor, avanço de ignição conservador e, em alguns casos, limitação de potência. O resultado prático é consumo maior, desempenho pior e emissões acima do normal.",
+        "Além do bolso, há o aspecto legal: veículo com luz de injeção acesa indica falha no sistema de controle de emissões, o que pode reprovar em inspeções veiculares de emissões onde elas são exigidas. Resolver a causa cedo costuma sair mais barato do que esperar a falha evoluir para o catalisador ou para o motor."
+      ]
+    },
+    {
+      "heading": "O que NÃO fazer quando a luz acender",
+      "paragraphs": [
+        "Não desconecte a bateria para 'resetar' a luz: isso apaga códigos e aprendizados da central, apaga também as evidências que o diagnóstico precisa e a luz volta assim que a falha reaparece. Não ignore a luz por semanas contando que 'o carro está andando bem' — falhas de ignição silenciosas destroem o catalisador aos poucos. E desconfie de quem condena uma peça cara sem mostrar o código de falha e os testes feitos.",
+        "O que fazer: observe se a luz pisca ou fica fixa, note sintomas (falha, perda de força, consumo, cheiro), verifique se a tampa do tanque está bem fechada — causa simples e real — e agende o diagnóstico. Anotar quando a luz acendeu (após abastecer? em viagem? na partida a frio?) ajuda muito a investigação."
+      ]
+    },
+    {
+      "heading": "Diagnóstico de injeção eletrônica no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se a luz de injeção acendeu, chame no WhatsApp (41) 3082-7282 informando modelo, ano e motor do carro e descrevendo o comportamento: luz fixa ou piscando, falha ou não, e se acendeu depois de abastecer. Conteúdo informativo: não substitui o diagnóstico presencial com scanner."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: luz de injeção acesa — causas e diagnóstico",
+      "url": "https://guiadoauto.com.br/luz-injecao-acesa/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Injeção eletrônica na Carplus",
+      "href": "/servico/injecao-eletronica"
+    },
+    {
+      "label": "Scanner automotivo na Carplus",
+      "href": "/servico/scanner-automotivo"
+    },
+    {
+      "label": "Diagnóstico eletrônico na Carplus",
+      "href": "/servico/diagnostico-eletronico"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Posso andar com a luz de injeção acesa?",
+      "answer": "Se a luz está fixa e o carro anda normalmente, dá para rodar com cautela até a oficina — mas agende o diagnóstico logo, porque a falha pode piorar, aumentar o consumo e danificar o catalisador. Se a luz estiver piscando, pare o carro: indica falha de combustão ativa."
+    },
+    {
+      "question": "Luz de injeção piscando é grave?",
+      "answer": "Sim. Piscar costuma indicar falha de combustão (misfire) em curso, com combustível sem queimar indo para o escapamento, o que pode superaquecer e destruir o catalisador. Reduza, pare em local seguro e não force o motor."
+    },
+    {
+      "question": "Apagar o código de falha resolve o problema?",
+      "answer": "Não. Apagar o código só apaga o registro: sem corrigir a causa, a central detecta a falha de novo e a luz volta. O diagnóstico lê o código, interpreta os parâmetros ao vivo e testa os componentes antes de definir o reparo."
+    },
+    {
+      "question": "Combustível ruim acende a luz de injeção?",
+      "answer": "Pode acender. Combustível adulterado ou fora do padrão altera a mistura e a combustão, e a central registra falha. Se a luz acendeu logo depois de abastecer, informe isso na oficina — é uma pista importante para o diagnóstico."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "motor-esquentando-superaquecimento-arrefecimento-curitiba",
+  "title": "Motor esquentando demais: superaquecimento, arrefecimento e o que fazer",
+  "description": "Resposta direta: ponteiro de temperatura subindo ou luz de temperatura acesa pede parada imediata em local seguro — nunca abra a tampa do reservatório com o motor quente. Veja as causas do superaquecimento e o papel do fluido de arrefecimento em Curitiba.",
+  "category": "Motor e diagnóstico",
+  "publishedAt": "2026-12-18",
+  "image": "/images/blog/superaquecimento-arrefecimento-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus inspecionando o compartimento do motor e o reservatório de arrefecimento, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: temperatura subiu, pare o carro",
+      "paragraphs": [
+        "O sistema de arrefecimento mantém o motor na faixa ideal de trabalho. Quando o ponteiro de temperatura passa do meio, entra na zona vermelha ou a luz de temperatura acende, o motor está superaquecendo — e continuar rodando, mesmo 'só mais um pouquinho', pode empenar o cabeçote e transformar um reparo simples em retífica de motor.",
+        "Pare em local seguro, desligue o motor e não abra a tampa do reservatório nem do radiador com o sistema quente: o líquido pressurizado pode jorrar e causar queimaduras graves. Espere o motor esfriar por completo antes de qualquer verificação — e nunca jogue água fria em motor quente, o choque térmico também danifica componentes."
+      ]
+    },
+    {
+      "heading": "As causas mais comuns do superaquecimento",
+      "paragraphs": [
+        "Superaquecimento quase sempre nasce de um destes pontos: nível baixo de fluido (por vazamento em mangueiras, radiador, bomba d'água ou reservatório), válvula termostática travada, eletroventilador que não arma (motor elétrico, relé, fusível ou sensor), radiador obstruído por sujeira interna ou externa, bomba d'água desgastada, correia de acessórios rompida ou ar no sistema após uma manutenção mal sangrada.",
+        "O sintoma ajuda a separar: esquenta no trânsito parado mas normaliza andando aponta para o eletroventilador; esquenta em qualquer situação, com nível baixando, aponta para vazamento ou válvula termostática; vapor saindo do capô indica vazamento sob pressão. Em todos os casos, completar o nível sem achar a causa só adia o problema — fluido não some sozinho de um sistema fechado e íntegro."
+      ]
+    },
+    {
+      "heading": "Fluido de arrefecimento não é 'água com corante'",
+      "paragraphs": [
+        "O fluido correto é a mistura de água desmineralizada com aditivo (etilenoglicol ou orgânico, conforme a especificação do fabricante do veículo), na proporção indicada. O aditivo eleva o ponto de ebulição, baixa o de congelamento, inibe a corrosão interna de radiador, bomba e galerias do motor e lubrifica a bomba d'água.",
+        "Usar só água de torneira acelera corrosão e ferrugem interna, que entopem o radiador e reduzem a troca de calor — o carro passa a trabalhar cada vez mais quente. E misturar aditivos de tecnologias diferentes, ou completar com produto fora da especificação, pode gerar reação e borra no sistema. A troca do fluido segue o prazo do manual do veículo; fluido escuro, com ferrugem ou partículas é sinal de que a troca está atrasada."
+      ]
+    },
+    {
+      "heading": "Sinais de alerta antes do superaquecimento",
+      "paragraphs": [
+        "O sistema costuma avisar antes de ferver: ponteiro de temperatura oscilando acima do normal, necessidade frequente de completar o reservatório, manchas de fluido colorido (verde, rosa ou laranja, conforme o aditivo) sob o carro, mangueiras estufadas ou ressecadas, cheiro adocicado no compartimento do motor e ar quente do aquecedor interno que para de funcionar.",
+        "Qualquer um desses sinais merece inspeção com teste de pressão do sistema, que revela vazamentos que a olho nu não aparecem. Diagnosticar nessa fase custa uma fração do que custa um cabeçote empenado."
+      ]
+    },
+    {
+      "heading": "Ferveu: o que fazer (e o que nunca fazer)",
+      "paragraphs": [
+        "Ferveu no trânsito? Ligue o alerta, pare em local seguro e desligue o motor. Se houver vapor, não abra o capô de imediato — espere dissipar. Nunca abra o reservatório quente, nunca complete com água fria em motor quente e não insista em rodar 'devagarinho' até em casa: superaquecimento sustentado queima a junta do cabeçote e pode fundir componentes internos.",
+        "Depois de frio, se o nível estiver muito baixo e não houver oficina por perto, a saída segura é o guincho. Se o carro ferveu uma vez, ele precisa de diagnóstico antes de voltar ao uso normal — mesmo que a temperatura 'volte ao normal' depois de completar o nível."
+      ]
+    },
+    {
+      "heading": "Arrefecimento e revisão no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro está esquentando, baixando fluido ou com o ponteiro oscilando, chame no WhatsApp (41) 3082-7282 informando modelo, ano e motor e descrevendo o sintoma: esquenta parado, andando, ou está baixando nível. Conteúdo informativo: não substitui a inspeção presencial do sistema de arrefecimento."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: arrefecimento e superaquecimento — causas e cuidados",
+      "url": "https://guiadoauto.com.br/arrefecimento-superaquecimento/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de fluido de arrefecimento na Carplus",
+      "href": "/servico/troca-de-fluido-de-arrefecimento"
+    },
+    {
+      "label": "Manutenção de motor na Carplus",
+      "href": "/servico/manutencao-motor"
+    },
+    {
+      "label": "Revisão geral na Carplus",
+      "href": "/servico/revisao-geral"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Posso abrir a tampa do reservatório com o motor quente?",
+      "answer": "Não, nunca. O sistema trabalha pressurizado e o fluido quente pode jorrar e causar queimaduras graves. Espere o motor esfriar por completo antes de abrir o reservatório ou o radiador."
+    },
+    {
+      "question": "Posso usar só água no lugar do fluido de arrefecimento?",
+      "answer": "Não como prática permanente. O correto é água desmineralizada com o aditivo especificado pelo fabricante, na proporção indicada: o aditivo evita corrosão, eleva o ponto de ebulição e protege bomba e radiador. Água de torneira sozinha acelera ferrugem e entupimento interno."
+    },
+    {
+      "question": "O carro esquenta no trânsito, mas andando normaliza. O que pode ser?",
+      "answer": "Esse padrão aponta para o eletroventilador (motor, relé, fusível ou sensor) ou para o radiador com troca de calor prejudicada: parado, o sistema depende do ventilador; andando, o vento faz o trabalho. Precisa de diagnóstico para confirmar."
+    },
+    {
+      "question": "Completei o fluido e a temperatura normalizou. Está resolvido?",
+      "answer": "Não necessariamente. Fluido não baixa em sistema fechado e íntegro: se baixou, há vazamento ou consumo anormal a investigar. Rodar sem diagnóstico arrisca novo superaquecimento e danos ao cabeçote."
+    }
+  ],
+  "video": {
+    "id": "_psm6rgS4yQ",
+    "title": "Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus",
+    "caption": "Revisão preventiva em dia evita imprevistos com o seu carro — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "rodizio-de-pneus-quando-fazer-esquema-curitiba",
   "title": "Rodízio de pneus: quando fazer, esquema por tração e cuidados",
   "description": "Resposta direta: faça o rodízio no intervalo do manual do carro — em geral a cada 8 a 10 mil km — seguindo o esquema da tração e do tipo de pneu, com calibragem reajustada no fim. Veja como funciona em Curitiba.",
