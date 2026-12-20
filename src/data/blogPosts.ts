@@ -10,6 +10,206 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "direcao-dura-barulho-vazamento-sinais-curitiba",
+  "title": "Direção dura, com barulho ou vazando: sinais na direção hidráulica e elétrica",
+  "description": "Resposta direta: direção pesada, ruído ao esterçar, fluido baixando ou folga no volante pedem inspeção — direção é item de segurança e não se adia. Veja como diferenciar direção hidráulica, elétrica e eletro-hidráulica e o que é verificado na oficina em Curitiba.",
+  "category": "Suspensão e direção",
+  "publishedAt": "2026-12-20",
+  "image": "/images/blog/direcao-hidraulica-eletrica-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus inspecionando o carro no elevador, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: direção é segurança — sintoma nela não se adia",
+      "paragraphs": [
+        "A direção é o sistema que liga o volante às rodas e permite controlar a trajetória do carro. Quando ela fica dura de repente, faz barulho ao esterçar, apresenta folga ou vaza fluido, o carro está avisando que algo saiu do padrão — e direção não é item para 'ir levando': uma falha em curva ou em desvio rápido compromete diretamente o controle do veículo.",
+        "O sintoma mais urgente é a direção que endurece de forma súbita ou intermitente (pesada em manobra, normal em seguida): pode indicar bomba hidráulica fraca, correia de acessórios patinando ou, nos sistemas elétricos, falha no motor ou no sensor de torque. Nesses casos, reduza a velocidade, evite manobras bruscas e leve o carro à oficina sem forçar o volante."
+      ]
+    },
+    {
+      "heading": "Hidráulica, elétrica ou eletro-hidráulica: qual é a do seu carro?",
+      "paragraphs": [
+        "Na direção hidráulica, uma bomba acionada por correia pressuriza o fluido que ajuda a girar a caixa de direção. Sinais típicos de problema: chiado ou ronco ao esterçar até o fim do curso, fluido baixando no reservatório, manchas avermelhadas sob o carro e volante pesado em baixa velocidade.",
+        "Na direção elétrica (EPS), um motor elétrico faz a assistência e não há fluido nem bomba hidráulica. Os sintomas mudam: luz de direção/EPS acesa no painel, assistência que some e volta, volante 'puxando' para um lado ou tremendo. Já a eletro-hidráulica combina bomba elétrica com circuito hidráulico — e pode apresentar os dois tipos de sintoma. Identificar o sistema do carro é o primeiro passo do diagnóstico, porque as causas e os testes são diferentes."
+      ]
+    },
+    {
+      "heading": "As causas mais comuns de direção dura e barulhenta",
+      "paragraphs": [
+        "No sistema hidráulico, as causas frequentes são: nível baixo de fluido por vazamento em mangueiras, retentores da caixa ou da bomba; fluido vencido ou contaminado; bomba desgastada; e correia de acessórios frouxa, gasta ou contaminada com óleo. Um detalhe importante: fluido não baixa em sistema fechado e íntegro — completar o nível sem achar o vazamento só adia a falha e pode deixar a bomba trabalhar seca.",
+        "No sistema elétrico, entram sensor de torque, motor da coluna ou da caixa, chicote e conectores, bateria/alternador fracos (a EPS é grande consumidora de energia) e necessidade de calibração após alinhamento ou troca de componentes. Por isso 'direção dura' não tem peça única: o diagnóstico separa causa mecânica, hidráulica e elétrica antes de condenar qualquer componente."
+      ]
+    },
+    {
+      "heading": "Folga no volante e carro puxando: nem tudo é direção",
+      "paragraphs": [
+        "Folga excessiva no volante e desgaste irregular dos pneus também aparecem quando há folga em terminais de direção, barras axiais, buchas ou na própria caixa — componentes que trabalham junto com a suspensão. E carro puxando para um lado pode ser alinhamento fora do especificado, pressão desigual dos pneus ou problema de freio, não necessariamente da direção.",
+        "É por isso que a inspeção séria levanta o carro e verifica o conjunto: caixa, terminais, axiais, coifas, correia, fluido e, no sistema elétrico, leitura de falhas com scanner. Trocar a caixa de direção — peça cara — sem esse roteiro é o caminho mais rápido para gastar muito e não resolver."
+      ]
+    },
+    {
+      "heading": "O que NÃO fazer com a direção apresentando sintoma",
+      "paragraphs": [
+        "Não complete fluido hidráulico com produto fora da especificação do fabricante: fluidos de direção têm especificações próprias e o produto errado ataca retentores e acelera vazamentos. Não use 'veda-vazamento' como solução definitiva — no máximo mascara o sintoma enquanto o desgaste continua. Não force o volante parado com o carro desligado, hábito que sobrecarrega caixa e terminais.",
+        "E não adie: direção que vaza perde assistência progressivamente, e direção elétrica com falha intermitente pode perder a assistência justamente numa manobra. Anote quando o sintoma aparece (a frio, em manobra, ao esterçar tudo, em velocidade) — essa informação encurta o diagnóstico."
+      ]
+    },
+    {
+      "heading": "Inspeção de direção no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se a direção está dura, barulhenta, com folga ou vazando, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma: pesa em manobra, faz ruído ao esterçar ou está baixando fluido. Conteúdo informativo: não substitui a inspeção presencial do sistema de direção."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: direção hidráulica e elétrica — sinais e manutenção",
+      "url": "https://guiadoauto.com.br/direcao-hidraulica-eletrica/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Reparo de direção hidráulica na Carplus",
+      "href": "/servico/reparo-de-direcao-hidraulica"
+    },
+    {
+      "label": "Direção hidráulica na Carplus",
+      "href": "/servico/direcao-hidraulica"
+    },
+    {
+      "label": "Suspensão e direção na Carplus",
+      "href": "/servico/suspensao-direcao"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Direção hidráulica pesada em manobra: o que pode ser?",
+      "answer": "As causas mais comuns são nível baixo de fluido por vazamento, bomba hidráulica desgastada, fluido vencido ou correia de acessórios patinando. Como fluido não baixa em sistema íntegro, é preciso achar o vazamento — só completar o nível não resolve."
+    },
+    {
+      "question": "Posso andar com a direção vazando fluido?",
+      "answer": "Não é recomendado. O vazamento tende a aumentar, a bomba pode trabalhar seca e a assistência pode falhar de forma progressiva ou súbita. Direção é item de segurança: agende a inspeção o quanto antes."
+    },
+    {
+      "question": "Direção elétrica não usa fluido?",
+      "answer": "A direção elétrica pura (EPS) não usa fluido nem bomba hidráulica: a assistência vem de um motor elétrico. Os sintomas típicos são luz de EPS no painel, assistência intermitente e volante puxando. Já a eletro-hidráulica usa bomba elétrica com circuito hidráulico e fluido."
+    },
+    {
+      "question": "Barulho ao esterçar é sempre da direção?",
+      "answer": "Não necessariamente. Ruído ao esterçar também pode vir de buchas, rolamento do amortecedor (prato), terminais ou da suspensão. A inspeção no elevador separa a origem antes de qualquer troca de peça."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "troca-de-oleo-do-cambio-automatico-quando-fazer-curitiba",
+  "title": "Troca de óleo do câmbio automático: quando fazer e por que não é 'vitalício'",
+  "description": "Resposta direta: o fluido do câmbio automático envelhece com calor e uso e deve ser trocado no intervalo do manual do veículo — a ideia de fluido 'vitalício' vale para condições ideais, não para o trânsito urbano. Veja os sinais de fluido vencido e como a troca é feita em Curitiba.",
+  "category": "Motor e diagnóstico",
+  "publishedAt": "2026-12-20",
+  "image": "/images/blog/oleo-cambio-automatico-carplus.jpg",
+  "imageAlt": "Equipe da Carplus trabalhando em carros na oficina, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: fluido de câmbio envelhece — siga o manual do seu carro",
+      "paragraphs": [
+        "O fluido do câmbio automático (ATF) não serve só para lubrificar: ele transmite força no conversor de torque, refrigera o conjunto, protege engrenagens e alimenta o corpo de válvulas que comanda as trocas. Com calor, tempo e quilometragem, o fluido oxida, perde aditivos e carrega partículas do desgaste natural — e câmbio que trabalha com fluido vencido troca marcha pior e desgasta mais rápido.",
+        "Alguns fabricantes anunciam fluido 'vitalício' ou intervalos longos, mas essas recomendações pressupõem uso em condições ideais. Trânsito urbano pesado, anda-e-para, subidas e calor — o uso real em Curitiba e em qualquer capital — é classificado pelos próprios manuais como uso severo, que encurta intervalos. A referência segura é o plano de manutenção do manual do seu veículo, interpretado conforme o uso que o carro realmente tem."
+      ]
+    },
+    {
+      "heading": "Sinais de que o fluido do câmbio pode estar vencido",
+      "paragraphs": [
+        "Os sinais clássicos são: trocas de marcha com tranco ou atraso, patinação (giro sobe e o carro demora a responder), hesitação ao engatar D ou R, ruídos incomuns do câmbio, vibração em velocidade constante e, em carros com vareta ou em inspeção, fluido escuro e com cheiro de queimado — fluido novo é avermelhado e translúcido.",
+        "Importante: esses sintomas também aparecem em falhas eletrônicas e mecânicas do câmbio. Fluido vencido é a causa mais simples e barata de verificar primeiro, mas trocar o fluido não conserta câmbio já danificado — por isso o sintoma pede avaliação, não apenas a troca automática do fluido."
+      ]
+    },
+    {
+      "heading": "Troca parcial, total e o filtro: o que muda",
+      "paragraphs": [
+        "Na troca parcial (por gravidade), sai apenas parte do fluido — o que está no cárter — e o restante fica no conversor e no corpo de válvulas. É melhor do que nada, mas dilui fluido novo em fluido velho. Na troca total com máquina de diálise (flush controlado), o equipamento substitui praticamente todo o fluido do circuito enquanto o motor funciona, com o câmbio operando nas marchas.",
+        "Alguns câmbios têm filtro interno substituível, outros apenas tela lavável, e há modelos selados sem vareta, em que nível e troca exigem procedimento e temperatura controlados por scanner. O método correto depende do modelo do câmbio — seguir o procedimento do fabricante é o que separa uma manutenção preventiva de um problema criado na oficina."
+      ]
+    },
+    {
+      "heading": "O fluido certo: especificação não é detalhe",
+      "paragraphs": [
+        "ATF não é tudo igual: cada câmbio exige uma especificação (como Dexron, Mercon, CVT fluid ou fluidos proprietários de cada montadora), e câmbios CVT e automatizados de dupla embreagem usam fluidos completamente diferentes dos automáticos convencionais. Usar fluido fora da especificação altera o atrito das embreagens internas e pode causar patinação, trancos e desgaste acelerado.",
+        "Também não se resolve sintoma com aditivo 'milagroso' no câmbio: se há tranco ou patinação, o caminho é diagnóstico. A manutenção correta registra qual fluido foi usado, a quantidade e a quilometragem — informação que valoriza o histórico do carro, inclusive na revenda."
+      ]
+    },
+    {
+      "heading": "Quando trocar: intervalo, uso severo e histórico desconhecido",
+      "paragraphs": [
+        "Sem uma regra única para todos os carros, o roteiro prudente é: siga o intervalo do manual; considere uso severo (trânsito diário pesado, trajetos curtos, reboque) como motivo para antecipar; e, em carro usado recém-comprado sem histórico comprovado, inclua a avaliação do fluido do câmbio na primeira revisão — é um dos itens mais esquecidos pelos donos anteriores.",
+        "Se o câmbio já apresenta sintomas fortes (patinação intensa, trancos severos, luz de falha), a avaliação vem antes da troca: em câmbios muito desgastados, a decisão sobre o fluido faz parte do diagnóstico, não um passo automático. Transparência aqui evita gastar com troca quando o problema já é mecânico."
+      ]
+    },
+    {
+      "heading": "Câmbio automático no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para avaliar o fluido do câmbio automático, chame no WhatsApp (41) 3082-7282 informando modelo, ano, motorização e quilometragem do carro, e se há algum sintoma nas trocas de marcha. Conteúdo informativo: não substitui a avaliação presencial do câmbio."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: óleo do câmbio automático — troca e intervalos",
+      "url": "https://guiadoauto.com.br/oleo-cambio-automatico/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de óleo de câmbio automático na Carplus",
+      "href": "/servico/troca-de-oleo-de-cambio-automatico"
+    },
+    {
+      "label": "Oficina especializada em câmbio automático em Curitiba",
+      "href": "/oficina/oficina-especializada-cambio-automatico-curitiba"
+    },
+    {
+      "label": "Revisão geral na Carplus",
+      "href": "/servico/revisao-geral"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Óleo de câmbio automático é vitalício mesmo?",
+      "answer": "A recomendação de fluido 'vitalício' pressupõe condições ideais de uso. No trânsito urbano — anda-e-para, calor e trajetos curtos — os manuais classificam o uso como severo e os intervalos caem. A referência segura é o plano de manutenção do manual do seu carro, interpretado pelo uso real."
+    },
+    {
+      "question": "Quais os sinais de fluido de câmbio vencido?",
+      "answer": "Trancos ou atraso nas trocas, patinação, hesitação ao engatar D ou R, vibração em velocidade constante e fluido escuro com cheiro de queimado. Os mesmos sintomas podem indicar falha eletrônica ou mecânica, por isso pedem avaliação — o fluido é o primeiro item a verificar."
+    },
+    {
+      "question": "Troca parcial ou total do fluido: qual a diferença?",
+      "answer": "Na parcial, sai só o fluido do cárter e parte do fluido velho permanece no conversor e no corpo de válvulas. Na total, com máquina apropriada, praticamente todo o fluido do circuito é substituído. O método indicado depende do modelo do câmbio e do procedimento do fabricante."
+    },
+    {
+      "question": "Posso usar qualquer ATF no meu câmbio?",
+      "answer": "Não. Cada câmbio exige uma especificação de fluido, e CVT e dupla embreagem usam fluidos próprios. Fluido fora da especificação altera o atrito interno e pode causar patinação, trancos e desgaste acelerado."
+    }
+  ],
+  "video": {
+    "id": "_psm6rgS4yQ",
+    "title": "Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus",
+    "caption": "Revisão preventiva em dia evita imprevistos com o seu carro — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "luz-de-injecao-acesa-o-que-pode-ser-curitiba",
   "title": "Luz de injeção acesa no painel: o que pode ser e quando parar o carro",
   "description": "Resposta direta: luz de injeção acesa fixa pede diagnóstico com scanner o quanto antes; se estiver piscando, o motor está falhando e o certo é parar e não forçar o carro. Veja as causas mais comuns e como é feito o diagnóstico em Curitiba.",
