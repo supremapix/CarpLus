@@ -10,6 +10,210 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "velas-de-ignicao-quando-trocar-sinais-curitiba",
+  "title": "Velas e cabos de ignição: sinais de falha, quando trocar e o efeito no consumo",
+  "description": "Resposta direta: vela gasta ou cabo de ignição danificado causa partida difícil, falhas, perda de força e aumento de consumo — e o intervalo de troca está no manual do carro. Veja os sinais, a diferença entre vela comum, platina e irídio e o que é verificado na oficina em Curitiba.",
+  "category": "Motor e diagnóstico",
+  "publishedAt": "2026-12-21",
+  "image": "/images/blog/velas-ignicao-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus trabalhando no compartimento do motor, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: vela gasta faz o carro falhar, gastar mais e partir mal",
+      "paragraphs": [
+        "A vela de ignição é a peça que produz a faísca que inflama a mistura de ar e combustível dentro do cilindro. Quando ela está gasta, com folga fora do especificado ou suja de óleo/carbono, a faísca enfraquece e a combustão fica incompleta: o carro falha, perde força, consome mais e pode ter dificuldade para partir, principalmente a frio ou em dias úmidos.",
+        "Não existe um quilômetro único válido para todos os carros: o intervalo de troca das velas está no plano de manutenção do manual do veículo e varia conforme o tipo de vela (comum, platina ou irídio) e o motor. A regra segura é seguir o manual e inspecionar o conjunto — velas, cabos ou bobinas — sempre que surgir sintoma de ignição, em vez de esperar o carro parar de funcionar."
+      ]
+    },
+    {
+      "heading": "Os sinais clássicos de vela ou cabo de ignição com problema",
+      "paragraphs": [
+        "Os sinais mais comuns são: partida longa ou difícil, marcha lenta irregular (o motor 'treme' parado), falhas e engasgos ao acelerar, perda de força em subida ou com o ar-condicionado ligado, aumento perceptível de consumo, cheiro de combustível não queimado no escapamento e luz de injeção acesa no painel.",
+        "Nos carros com cabos de vela, cabo ressecado, rachado ou com fuga de corrente pode provocar falha só em dias de chuva ou umidade — a faísca 'escapa' pelo cabo em vez de chegar à vela. Já nos sistemas com bobina sobre cada vela (coil-on-plug), não há cabos: o sintoma parecido costuma vir da bobina ou da própria vela. Identificar qual sistema equipa o carro é o primeiro passo do diagnóstico."
+      ]
+    },
+    {
+      "heading": "Vela comum, platina ou irídio: o que muda e por que não 'melhorar' por conta própria",
+      "paragraphs": [
+        "Velas convencionais (eletrodo de cobre/níquel) têm vida útil menor; as de platina duram mais; e as de irídio, com eletrodo fino e material nobre, têm a maior durabilidade e faísca mais concentrada — por isso equipam muitos motores modernos de fábrica. A durabilidade maior não é convite para ignorar o manual: é o fabricante que define tipo, grau térmico e folga (gap) para cada motor.",
+        "Trocar por uma vela 'mais fria', 'mais quente' ou de outro modelo sem seguir a especificação pode causar pré-ignição, falhas e até dano ao motor. O correto é usar exatamente a vela especificada para o modelo e ano do carro — e, ao trocar, verificar o estado das velas removidas: a cor e os depósitos do eletrodo contam como o motor está queimando (mistura rica, consumo de óleo, superaquecimento)."
+      ]
+    },
+    {
+      "heading": "O que a vela gasta faz com consumo, catalisador e partida",
+      "paragraphs": [
+        "Com combustão incompleta, parte do combustível não vira trabalho: o consumo sobe e o combustível não queimado chega ao escapamento, onde pode superaquecer e danificar o catalisador — peça cara. Falhas de ignição repetidas (misfire) também são registradas pela central e acendem a luz de injeção; insistir rodando assim transforma uma manutenção simples em reparo maior.",
+        "Na partida, vela gasta exige mais da bateria e do motor de arranque, porque o motor precisa girar mais tempo até pegar. Por isso, em carro que 'custa a pegar', o diagnóstico não olha só a bateria: velas, cabos/bobinas e alimentação de combustível entram no mesmo roteiro de verificação."
+      ]
+    },
+    {
+      "heading": "Diagnóstico: nem toda falha é vela — e nem toda vela ruim aparece no scanner",
+      "paragraphs": [
+        "Falha de cilindro também pode vir de bico injetor sujo ou defeituoso, bobina queimada, baixa compressão, sensor com problema ou combustível de má qualidade. O scanner aponta o cilindro e o código da falha, mas a confirmação vem do teste cruzado: trocar vela/bobina de posição entre cilindros e ver se a falha acompanha a peça, medir resistência dos cabos quando existem e inspecionar visualmente cada vela removida.",
+        "Esse cuidado evita a troca em sequência de peças boas. E atenção: vela apertada com torque errado (frouxa vaza compressão; apertada demais pode danificar a rosca do cabeçote) é causa conhecida de problema criado na manutenção — a troca deve seguir o torque do fabricante."
+      ]
+    },
+    {
+      "heading": "Velas e ignição no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro está falhando, gastando mais ou custando a partir, chame no WhatsApp (41) 3082-7282 informando modelo, ano e quilometragem do carro e o sintoma percebido. Conteúdo informativo: não substitui o diagnóstico presencial do sistema de ignição."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: velas de ignição — sinais de desgaste e troca",
+      "url": "https://guiadoauto.com.br/velas-de-ignicao/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Injeção eletrônica na Carplus",
+      "href": "/servico/injecao-eletronica"
+    },
+    {
+      "label": "Scanner automotivo na Carplus",
+      "href": "/servico/scanner-automotivo"
+    },
+    {
+      "label": "Ajuste de motor na Carplus",
+      "href": "/servico/ajuste-de-motor"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "De quanto em quanto tempo se trocam as velas de ignição?",
+      "answer": "O intervalo está no plano de manutenção do manual do veículo e varia com o tipo de vela: convencionais duram menos, platina e irídio duram mais. Sintomas como falha, partida difícil e consumo alto pedem inspeção imediata, independentemente do intervalo."
+    },
+    {
+      "question": "Vela gasta aumenta o consumo de combustível?",
+      "answer": "Sim. Com a faísca enfraquecida, a combustão fica incompleta: parte do combustível não gera trabalho, o consumo sobe e combustível não queimado pode ainda danificar o catalisador."
+    },
+    {
+      "question": "Carro falhando é sempre vela ou cabo?",
+      "answer": "Não. Bico injetor, bobina, combustível de má qualidade, sensores e baixa compressão causam sintomas parecidos. O diagnóstico com scanner e testes cruzados identifica a peça realmente defeituosa antes da troca."
+    },
+    {
+      "question": "Posso colocar vela de irídio no lugar da comum para durar mais?",
+      "answer": "Só se o fabricante especificar esse tipo para o seu motor. Tipo, grau térmico e folga da vela são definidos por projeto; trocar por conta própria pode causar falhas e pré-ignição. Siga a especificação do manual."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "revisao-de-ferias-viagem-checklist-curitiba",
+  "title": "Revisão de férias: checklist completo do carro antes de viajar no fim de ano",
+  "description": "Resposta direta: antes de viajar, o carro precisa passar por um checklist que cobre pneus (incluindo o estepe), freios, fluidos, bateria, ar-condicionado, iluminação e limpadores — feito com alguns dias de antecedência, não na véspera. Veja o roteiro completo usado na revisão pré-viagem em Curitiba.",
+  "category": "Manutenção preventiva",
+  "publishedAt": "2026-12-21",
+  "image": "/images/blog/revisao-ferias-viagem-carplus.jpg",
+  "imageAlt": "Equipe da Carplus revisando carros na oficina antes das viagens de férias, no Portão, em Curitiba",
+  "readMinutes": 7,
+  "sections": [
+    {
+      "heading": "Resposta direta: revisão de viagem se faz com dias de antecedência, não na véspera",
+      "paragraphs": [
+        "Viagem de fim de ano significa carro carregado, estrada longa, calor e, muitas vezes, trânsito parado — combinação que exige do carro bem mais do que o uso urbano do dia a dia. A revisão pré-viagem existe para encontrar, ainda na cidade, o item que falharia a 300 km de casa: um pneu no fim da vida, uma pastilha gasta, uma bateria no limite ou um fluido vencido.",
+        "O momento certo é alguns dias antes de partir: se a revisão apontar uma troca de peça, há tempo de fazer o serviço com calma e rodar um pouco com o carro antes da estrada para confirmar que está tudo normal. Deixar para a véspera transforma qualquer achado em correria — ou em viagem com o problema junto."
+      ]
+    },
+    {
+      "heading": "Pneus e estepe: o item número um do checklist",
+      "paragraphs": [
+        "Confira os quatro pneus de rodagem: profundidade dos sulcos (o indicador TWI mostra o limite legal de 1,6 mm — para viajar, o ideal é estar bem acima disso), desgaste irregular (sinal de alinhamento ou suspensão), bolhas e cortes nas laterais e a calibragem feita com os pneus frios, já considerando a carga da viagem conforme o manual do carro. Desgaste irregular ou vibração pedem alinhamento e balanceamento antes da estrada.",
+        "E não esqueça o estepe: ele também perde pressão parado e também envelhece. Verifique calibragem (estepes temporários usam pressão bem mais alta, indicada na lateral e no manual), estado da borracha e a presença e o funcionamento de macaco, chave de roda e triângulo. Estepe murcho ou vencido descoberto no acostamento não ajuda em nada."
+      ]
+    },
+    {
+      "heading": "Freios, fluidos e correias: o que entra na inspeção",
+      "paragraphs": [
+        "Freios: pastilhas e discos (espessura e desgaste), nível e estado do fluido de freio — fluido é higroscópico, absorve umidade com o tempo e perde eficiência; a troca segue o intervalo do manual. Em descida de serra carregado, freio é o sistema mais exigido da viagem.",
+        "Fluidos e filtros: nível e prazo do óleo do motor e do filtro (se a troca vence durante a viagem, antecipe), fluido de arrefecimento no nível e com aditivo na proporção correta, fluido da direção e água do limpador de para-brisa. Correia de acessórios (e a dentada, se estiver no intervalo do manual) entram na inspeção visual e pelo histórico: correia não avisa antes de romper."
+      ]
+    },
+    {
+      "heading": "Bateria, iluminação, limpadores e ar-condicionado",
+      "paragraphs": [
+        "Bateria: a maioria das panes em viagem começa numa bateria que já vinha dando sinais (partida pesada, luzes fracas ao dar partida). O teste de carga e do sistema de recarga leva minutos e evita a pane no posto ou na praia. Iluminação: faróis, lanternas, setas, luz de freio e de ré — lâmpada queimada em estrada é risco e multa. Limpadores: palhetas ressecadas não limpam sob chuva de verão; a troca é barata e rápida.",
+        "Ar-condicionado: em viagem de verão, ele trabalha horas seguidas. Se gela pouco, tem odor ou faz ruído, a revisão antes da viagem verifica gás, filtro de cabine e funcionamento do eletroventilador — o mesmo ventilador que ajuda o arrefecimento do motor em trânsito parado. Conforto aqui também é segurança: motorista descansado e cabine ventilada rendem atenção na estrada."
+      ]
+    },
+    {
+      "heading": "Documentos, itens de emergência e o que levar no carro",
+      "paragraphs": [
+        "Além do carro, revise o kit: triângulo em condições, macaco e chave de roda testados, cabo de transferência (chupeta), lanterna, colete refletivo quando houver, e os contatos de emergência e do seguro/guincho salvos no celular. Confira documento do veículo e habilitação (também nas versões digitais) e a validade do licenciamento.",
+        "Na véspera, o básico que o próprio motorista faz: calibrar os pneus frios já com a carga prevista, completar a água do limpador, testar todas as luzes com ajuda de alguém, conferir o nível do óleo pela vareta (nos carros que a têm) e planejar paradas — a revisão cuida do carro; o descanso cuida de quem dirige."
+      ]
+    },
+    {
+      "heading": "Revisão de férias no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para agendar a revisão antes da viagem, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e a data prevista da viagem — assim o checklist completo entra na agenda com folga. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: revisão de férias e checklist de viagem",
+      "url": "https://guiadoauto.com.br/revisao-de-ferias/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão geral na Carplus",
+      "href": "/servico/revisao-geral"
+    },
+    {
+      "label": "Inspeção veicular na Carplus",
+      "href": "/servico/inspecao-veicular"
+    },
+    {
+      "label": "Manutenção de freios na Carplus",
+      "href": "/servico/manutencao-de-freios"
+    },
+    {
+      "label": "Bateria automotiva na Carplus",
+      "href": "/servico/bateria-automotiva"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Com quanta antecedência devo fazer a revisão antes de viajar?",
+      "answer": "Alguns dias antes da viagem. Se a inspeção apontar troca de peça, há tempo de fazer o serviço com calma e rodar com o carro na cidade antes da estrada, confirmando que está tudo normal."
+    },
+    {
+      "question": "O estepe também entra na revisão de viagem?",
+      "answer": "Sim, e é um dos itens mais esquecidos. Estepe perde pressão parado e a borracha envelhece: confira calibragem, estado geral e a presença e o funcionamento de macaco, chave de roda e triângulo."
+    },
+    {
+      "question": "Se a troca de óleo vence durante a viagem, antecipo?",
+      "answer": "Sim. Viajar com óleo vencido ou no limite, com o carro carregado e em uso intenso, não vale o risco. O mesmo vale para fluido de freio e correia dentada próximos do intervalo do manual."
+    },
+    {
+      "question": "A revisão de férias inclui ar-condicionado?",
+      "answer": "Inclui a verificação do sistema: eficiência de refrigeração, filtro de cabine, ruídos e o eletroventilador — que também participa do arrefecimento do motor em trânsito parado. Se o ar gela pouco, o diagnóstico aponta a causa antes da viagem."
+    }
+  ],
+  "video": {
+    "id": "bk9FPJlmgik",
+    "title": "Não deixe para a última hora! Agende sua revisão de fim de ano | Carplus Pneus",
+    "caption": "Revisão de fim de ano antes das viagens de férias — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "direcao-dura-barulho-vazamento-sinais-curitiba",
   "title": "Direção dura, com barulho ou vazando: sinais na direção hidráulica e elétrica",
   "description": "Resposta direta: direção pesada, ruído ao esterçar, fluido baixando ou folga no volante pedem inspeção — direção é item de segurança e não se adia. Veja como diferenciar direção hidráulica, elétrica e eletro-hidráulica e o que é verificado na oficina em Curitiba.",
