@@ -10,6 +10,210 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "geometria-veicular-cambagem-caster-curitiba",
+  "title": "Geometria veicular: o que são cambagem e caster, sinais de ângulos fora do especificado e a diferença para o alinhamento 3D",
+  "description": "Resposta direta: cambagem é a inclinação vertical da roda e caster é a inclinação do eixo de direção; quando saem do especificado pelo fabricante, o carro puxa para um lado, o volante fica torto e o pneu desgasta de forma irregular. Veja os sinais, quando verificar e a diferença para o alinhamento 3D em Curitiba.",
+  "category": "Alinhamento e geometria",
+  "publishedAt": "2026-12-23",
+  "image": "/images/blog/geometria-cambagem-caster-carplus.jpg",
+  "imageAlt": "Carro da Carplus em serviço de alinhamento e geometria veicular, no Portão, em Curitiba",
+  "readMinutes": 7,
+  "sections": [
+    {
+      "heading": "Resposta direta: cambagem e caster são ângulos da geometria — fora do especificado, o pneu paga a conta",
+      "paragraphs": [
+        "Geometria veicular é o conjunto de ângulos que posiciona as rodas em relação ao solo, à carroceria e entre si, conforme o projeto de cada carro. Dois desses ângulos são os mais citados na oficina: a cambagem, que é a inclinação vertical da roda vista de frente (para dentro ou para fora), e o caster, que é a inclinação do eixo em torno do qual a roda esterça, visto de lado.",
+        "Quando cambagem ou caster saem da faixa especificada pelo fabricante, os sintomas aparecem rápido: desgaste irregular do pneu (mais de um lado do que do outro), carro puxando para um lado, volante torto ou pesado e retorno fraco do volante após a curva. Geometria não é 'deixar a roda reta a olho': é medir cada ângulo com equipamento e comparar com a tabela do modelo e ano do veículo."
+      ]
+    },
+    {
+      "heading": "Cambagem: o que é e o que o desgaste do pneu revela",
+      "paragraphs": [
+        "Com a cambagem fora do especificado, o pneu apoia mais uma das bordas da banda de rodagem: desgaste concentrado na borda interna ou na externa é o sinal clássico. Em muitos carros de passeio atuais, a cambagem dianteira tem pouca ou nenhuma regulagem de fábrica — nesses casos, ângulo fora da faixa costuma indicar componente empenado ou desgastado (bandeja, manga de eixo, amortecedor, buchas), e o correto é trocar ou reparar a peça causadora, não 'forçar' um ajuste.",
+        "Por isso, diante de cambagem fora do padrão, o diagnóstico vem antes do ajuste: medir, identificar a causa e só então corrigir. Ajustar o ângulo sem tratar a peça danificada apenas mascara o problema por pouco tempo — e o desgaste irregular do pneu continua."
+      ]
+    },
+    {
+      "heading": "Caster: estabilidade em linha reta e retorno do volante",
+      "paragraphs": [
+        "O caster funciona como o ângulo da forquilha de uma bicicleta: é ele que dá estabilidade direcional em linha reta e faz o volante retornar sozinho ao centro depois da curva. Caster fora do especificado — ou diferente entre os lados — deixa a direção leve ou pesada demais, o volante sem retorno e o carro instável ou puxando para um lado, mesmo com a convergência correta.",
+        "Como o caster também depende da integridade de bandejas, buchas e torres do amortecedor, diferença grande entre os lados após uma batida forte em buraco ou guia levanta a suspeita de componente empenado. A medição completa da geometria é o que separa um simples ajuste de um reparo de suspensão."
+      ]
+    },
+    {
+      "heading": "Geometria x alinhamento 3D: não são a mesma coisa",
+      "paragraphs": [
+        "O alinhamento 3D mede, com sensores e câmeras, todos os ângulos das quatro rodas — convergência, cambagem e caster — e compara cada um com a especificação do fabricante. É o equipamento que revela se o problema é só convergência (o ajuste mais comum) ou se há cambagem/caster fora da faixa pedindo investigação de suspensão.",
+        "Na prática: alinhamento é o serviço de medir e ajustar os ângulos reguláveis; geometria é o conjunto completo desses ângulos. Quando a oficina fala em 'fazer a geometria', está falando da medição completa — e é ela que deve acompanhar qualquer intervenção em suspensão ou direção, porque trocar uma peça altera os ângulos medidos."
+      ]
+    },
+    {
+      "heading": "Quando verificar a geometria: os momentos certos",
+      "paragraphs": [
+        "Verifique a geometria sempre que: trocar componentes de suspensão ou direção (amortecedores, bandejas, terminais, buchas); bater forte em buraco, guia ou meio-fio; notar desgaste irregular nos pneus; o carro puxar para um lado ou o volante ficar torto; e após qualquer reparo estrutural na frente do carro. São as situações em que os ângulos mudam sem avisar.",
+        "Também vale incluir a medição na revisão periódica de quem roda muito em ruas esburacadas: o custo de um jogo de pneus perdido por desgaste irregular é sempre maior do que o da verificação feita a tempo. Pneu desgastado de um lado só não se recupera com rodízio — rodízio distribui desgaste uniforme, não corrige ângulo errado."
+      ]
+    },
+    {
+      "heading": "Geometria, cambagem e caster no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o pneu está gastando de um lado, o carro puxa ou o volante ficou torto depois de um buraco, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a medição presencial da geometria do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: cambagem — o que é e quando verificar",
+      "url": "https://guiadoauto.com.br/cambagem/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Cambagem e caster na Carplus",
+      "href": "/servico/cambagem-e-caster"
+    },
+    {
+      "label": "Alinhamento 3D na Carplus",
+      "href": "/servico/alinhamento-3d"
+    },
+    {
+      "label": "Alinhamento e balanceamento na Carplus",
+      "href": "/servico/alinhamento-e-balanceamento"
+    },
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Cambagem fora do especificado sempre tem regulagem?",
+      "answer": "Não. Em muitos carros atuais a cambagem dianteira não tem regulagem de fábrica; ângulo fora da faixa costuma indicar peça empenada ou desgastada, como bandeja, manga de eixo ou amortecedor. O correto é diagnosticar e corrigir a causa, não forçar o ajuste."
+    },
+    {
+      "question": "Qual a diferença entre geometria e alinhamento 3D?",
+      "answer": "Geometria é o conjunto de ângulos das rodas (convergência, cambagem e caster). O alinhamento 3D é o equipamento e o serviço que medem esses ângulos nas quatro rodas e ajustam os que têm regulagem, comparando tudo com a especificação do fabricante."
+    },
+    {
+      "question": "Bater num buraco pode tirar a geometria do carro?",
+      "answer": "Sim. Impacto forte em buraco, guia ou meio-fio pode alterar os ângulos e até empenar componentes. Volante torto, carro puxando ou desgaste irregular depois do impacto são sinais para medir a geometria."
+    },
+    {
+      "question": "Rodízio resolve pneu gastando só de um lado?",
+      "answer": "Não. Desgaste concentrado numa borda indica ângulo fora do especificado; o rodízio só distribui desgaste uniforme. Primeiro corrige-se a geometria e a causa, depois o rodízio volta a fazer sentido."
+    }
+  ],
+  "video": {
+    "id": "FRSVvo-NW84",
+    "title": "Carplus Pneus e Oficina Mecânica em Curitiba",
+    "caption": "Conheça a Carplus Pneus e Oficina, no Portão — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "fluido-de-freio-por-que-trocar-dot-curitiba",
+  "title": "Fluido de freio: por que ele vence, sinais de fluido contaminado e o que significam DOT 3, DOT 4 e DOT 5.1",
+  "description": "Resposta direta: o fluido de freio é higroscópico — absorve a umidade do ar com o tempo, o ponto de ebulição cai e o pedal pode ficar esponjoso e perder eficiência justamente na frenagem forte. Veja os sinais de fluido vencido, o intervalo do manual e a diferença entre DOT 3, 4 e 5.1 em Curitiba.",
+  "category": "Freios e segurança",
+  "publishedAt": "2026-12-23",
+  "image": "/images/blog/fluido-de-freio-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus em serviço no compartimento do motor e no sistema de freios, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: fluido de freio vence porque absorve água — e freio não avisa duas vezes",
+      "paragraphs": [
+        "O fluido de freio é higroscópico: mesmo com o sistema fechado, ele absorve gradualmente a umidade do ar através de respiros e vedações. Com água misturada, o ponto de ebulição do fluido cai. Numa frenagem longa ou repetida — descida de serra, trânsito pesado — o calor nas pinças pode ferver esse fluido contaminado, formar bolhas de vapor no circuito e o pedal afunda sem frear como deveria: é o chamado fading por vapor.",
+        "Além disso, a umidade acelera a corrosão interna de cilindros, pinças e do módulo do ABS. Por isso o fluido tem prazo de troca definido no plano de manutenção do manual do veículo, mesmo que o carro rode pouco: o envelhecimento é por tempo, não só por quilometragem."
+      ]
+    },
+    {
+      "heading": "Sinais de fluido vencido ou contaminado",
+      "paragraphs": [
+        "Os sinais mais comuns são: pedal esponjoso ou 'borrachudo', pedal que desce mais do que o normal, necessidade de bombear o pedal para frear, fluido escurecido no reservatório (novo, ele é claro, levemente amarelado) e nível baixando sem vazamento visível — o que também pode indicar pastilhas gastas, já que o nível acompanha o desgaste delas.",
+        "Pedal esponjoso também pode ser ar no circuito, vazamento ou problema no cilindro mestre: o sintoma não fecha diagnóstico sozinho. O que ele sempre significa é uma coisa só — sistema de freio pedindo inspeção imediata, porque freio é item de segurança e não entra em lista de espera."
+      ]
+    },
+    {
+      "heading": "DOT 3, DOT 4 e DOT 5.1: o que muda entre as especificações",
+      "paragraphs": [
+        "DOT 3, DOT 4 e DOT 5.1 são especificações de desempenho, principalmente de ponto de ebulição (seco e úmido): quanto maior o número, maior a resistência ao calor. Os três são à base de glicol e, em regra, miscíveis entre si — mas isso não é convite para trocar a especificação por conta própria: o correto é usar exatamente o DOT indicado pelo fabricante do veículo, que considera o projeto do sistema, vedações e o ABS.",
+        "Atenção ao nome parecido: DOT 5 (sem o .1) é outro produto, à base de silicone, incompatível com os demais e não indicado para a maioria dos carros de passeio. Confundir DOT 5 com DOT 5.1 é um erro clássico — confira sempre o rótulo completo e a especificação do manual antes de completar ou trocar o fluido."
+      ]
+    },
+    {
+      "heading": "Completar o nível não é trocar o fluido",
+      "paragraphs": [
+        "Completar o reservatório repõe volume, mas não remove a água já absorvida pelo fluido que está no circuito — é nas pinças, onde o calor é maior, que o fluido velho faz diferença. A troca correta substitui o fluido de todo o sistema, com sangria nas quatro rodas na ordem indicada pelo fabricante, até sair fluido novo e limpo em cada sangrador.",
+        "Também não se reaproveita fluido de embalagem aberta guardada há muito tempo: aberto, ele começa a absorver umidade ainda na prateleira. E nível baixando repetidamente pede investigação de vazamento ou de desgaste de pastilhas — completar sem procurar a causa só adia o problema."
+      ]
+    },
+    {
+      "heading": "Troca do fluido dentro da manutenção completa dos freios",
+      "paragraphs": [
+        "A troca do fluido é o momento ideal para avaliar o sistema inteiro: espessura de pastilhas e discos, estado de flexíveis (mangueiras) — que ressecam e trincam com os anos —, pinças, cilindros de roda e sinais de vazamento. Fluido novo em sistema com flexível trincado ou pinça travando não devolve a segurança esperada.",
+        "Quem desce serra com frequência, carrega peso ou usa o carro em trânsito pesado todos os dias exige mais do freio e deve respeitar o intervalo do manual sem esticar. Em caso de pedal estranho em qualquer situação, a orientação é reduzir o uso do carro e procurar a oficina — freio com sintoma não se testa na estrada."
+      ]
+    },
+    {
+      "heading": "Fluido de freio e manutenção de freios no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o pedal está esponjoso, o fluido escureceu ou a troca está vencida pelo manual, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a inspeção presencial do sistema de freios."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: fluido de freio — troca, DOT e sinais de contaminação",
+      "url": "https://guiadoauto.com.br/fluido-de-freio/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de fluido de freio na Carplus",
+      "href": "/servico/troca-de-fluido-de-freio"
+    },
+    {
+      "label": "Manutenção de freios na Carplus",
+      "href": "/servico/manutencao-de-freios"
+    },
+    {
+      "label": "Troca de pastilha de freio na Carplus",
+      "href": "/servico/troca-de-pastilha-de-freio"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Por que o fluido de freio precisa ser trocado se o sistema é fechado?",
+      "answer": "Porque ele é higroscópico: absorve umidade do ar com o tempo, mesmo em sistema fechado. A água reduz o ponto de ebulição do fluido — em frenagem forte ele pode ferver, formar vapor e deixar o pedal sem resposta — e ainda corrói componentes internos e o módulo do ABS."
+    },
+    {
+      "question": "Pedal esponjoso é sempre fluido vencido?",
+      "answer": "Não. Ar no circuito, vazamento, flexível danificado e cilindro mestre com problema causam o mesmo sintoma. Pedal esponjoso é sempre sinal de inspeção imediata do sistema de freios, qualquer que seja a causa."
+    },
+    {
+      "question": "Posso trocar DOT 3 por DOT 4 para melhorar o freio?",
+      "answer": "Use sempre a especificação indicada pelo fabricante no manual. DOT 3, 4 e 5.1 diferem principalmente pelo ponto de ebulição, mas a escolha considera o projeto do sistema e do ABS. E nunca confunda DOT 5.1 com DOT 5, que é à base de silicone e incompatível."
+    },
+    {
+      "question": "Completar o nível do fluido resolve?",
+      "answer": "Não. Completar repõe volume, mas não tira a água absorvida pelo fluido que está no circuito. A troca substitui o fluido de todo o sistema, com sangria nas quatro rodas. Nível baixando repetidamente também pede investigação de vazamento ou pastilhas gastas."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "velas-de-ignicao-quando-trocar-sinais-curitiba",
   "title": "Velas e cabos de ignição: sinais de falha, quando trocar e o efeito no consumo",
   "description": "Resposta direta: vela gasta ou cabo de ignição danificado causa partida difícil, falhas, perda de força e aumento de consumo — e o intervalo de troca está no manual do carro. Veja os sinais, a diferença entre vela comum, platina e irídio e o que é verificado na oficina em Curitiba.",
