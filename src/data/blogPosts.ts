@@ -10,6 +10,202 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "barulhos-na-suspensao-o-que-cada-ruido-indica-curitiba",
+  "title": "Barulhos na suspensão: o que cada ruído indica — batida seca, rangido, estalo e toc-toc",
+  "description": "Resposta direta: cada barulho da suspensão aponta para um componente — batida seca em buraco sugere amortecedor ou batente, rangido indica buchas ressecadas, estalo ao esterçar aponta para pivôs, terminais ou rolamento do coxim, e toc-toc em lombada é clássico de bieleta gasta. Veja o que cada ruído indica, o que não fazer e quando parar em Curitiba.",
+  "category": "Suspensão e direção",
+  "publishedAt": "2026-12-25",
+  "image": "/images/blog/barulhos-na-suspensao-carplus.jpg",
+  "imageAlt": "Carro da Carplus no elevador em revisão de suspensão, no Portão, em Curitiba",
+  "readMinutes": 7,
+  "sections": [
+    {
+      "heading": "Resposta direta: o tipo de barulho é a primeira pista do componente com problema",
+      "paragraphs": [
+        "A suspensão trabalha com dezenas de peças móveis — amortecedores, buchas, bieletas, pivôs, terminais, batentes e coxins — e cada uma, quando gasta ou com folga, produz um ruído característico em uma situação característica. Batida seca ao passar em buraco costuma envolver amortecedor, batente ou coxim; rangido em baixa velocidade aponta para buchas ressecadas; estalo ao esterçar parado ou em manobra sugere pivô, terminal de direção ou rolamento do coxim; e o toc-toc ritmado em lombadas e ruas irregulares é o sintoma clássico da bieleta da barra estabilizadora com folga.",
+        "O ruído sozinho não fecha diagnóstico: ele indica onde começar a inspeção. O que ele nunca deve ser é ignorado — componente de suspensão com folga tende a desgastar o vizinho, desalinhar o carro e aumentar o desgaste irregular dos pneus. Barulho novo na suspensão é motivo de inspeção, não de aumentar o volume do rádio."
+      ]
+    },
+    {
+      "heading": "Batida seca em buraco e rangido: amortecedores, batentes, coxins e buchas",
+      "paragraphs": [
+        "A batida seca e metálica ao passar em buraco, quebra-molas ou emenda de pista costuma vir de amortecedor no fim da vida, batente de suspensão destruído ou coxim do amortecedor com folga. Sem o batente íntegro, o fim de curso da suspensão vira impacto direto na estrutura — e cada buraco cobra mais caro. Amortecedor vazando ou sem ação também deixa a roda 'quicando' após o obstáculo, o que aparece como instabilidade e desgaste em ondas na banda de rodagem do pneu.",
+        "Já o rangido — aquele som de borracha atritando, mais audível em baixa velocidade, ao esterçar ou ao passar devagar por uma lombada — é típico de buchas ressecadas ou trincadas. Buchas são os elementos de borracha que isolam bandejas, barra estabilizadora e agregados; com os anos, calor e sujeira, elas ressecam, racham e perdem a capacidade de absorver movimento e ruído."
+      ]
+    },
+    {
+      "heading": "Estalo ao esterçar e toc-toc em lombada: pivôs, terminais e bieletas",
+      "paragraphs": [
+        "Estalo ou 'clique' ao esterçar o volante, principalmente em manobra e ao sair de uma vaga, levanta suspeita sobre pivôs da bandeja, terminais de direção e o rolamento do coxim do amortecedor. São componentes de articulação: com folga, eles 'pulam' de uma posição para outra ao mudar a carga — daí o estalo seco, que tende a se repetir sempre na mesma situação.",
+        "O toc-toc em lombadas, valetas e asfalto irregular, por sua vez, é quase assinatura da bieleta: a haste que liga a barra estabilizadora à suspensão tem articulações nas pontas e, com folga, bate a cada oscilação da carroceria. Bieleta é peça relativamente simples, mas a mesma folga pode existir em buchas da barra estabilizadora — por isso a inspeção levanta o carro e testa componente por componente, com a suspensão carregada e descarregada."
+      ]
+    },
+    {
+      "heading": "O que NÃO fazer: ignorar o barulho, rodar assim ou trocar peça no chute",
+      "paragraphs": [
+        "O primeiro erro é acostumar-se com o ruído e adiar a inspeção: folga em pivô ou terminal é item de segurança — em estágio avançado, a articulação pode se soltar, e a direção e a estabilidade do carro dependem diretamente dessas peças. O segundo erro é trocar peças no chute, pela descrição do barulho: ruídos parecidos têm causas diferentes, e trocar o componente errado não resolve o sintoma nem a folga real.",
+        "Também não adianta apenas apertar ou lubrificar por fora articulações que são seladas e sem manutenção: pivôs, terminais e bieletas com folga se substituem, não se recuperam. E depois de qualquer troca de componente de suspensão ou direção, a geometria precisa ser medida e ajustada — peça nova com ângulo fora do especificado continua gastando pneu de forma irregular."
+      ]
+    },
+    {
+      "heading": "Quando parar: os sinais de que o carro não deve continuar rodando",
+      "paragraphs": [
+        "Pare de rodar e procure atendimento imediato quando o barulho vier acompanhado de: volante puxando ou folga nova na direção, carro instável ou 'flutuando' em curva, batida forte seguida de ruído permanente (possível quebra de mola ou componente), roda visivelmente torta ou pneu raspando em alguma parte do carro. São situações em que o componente pode ter rompido, e continuar rodando transforma um reparo localizado em risco e em dano maior.",
+        "Nos demais casos — ruído intermitente, sem mudança no comportamento do carro — a orientação é agendar a inspeção para os próximos dias e evitar longos deslocamentos e estradas até lá. Anote quando o barulho acontece (buraco, lombada, esterçar, frear) e de qual lado parece vir: essa informação encurta o diagnóstico na oficina."
+      ]
+    },
+    {
+      "heading": "Revisão de suspensão no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro começou a bater, ranger ou estalar, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e em que situação o barulho aparece. Conteúdo informativo: não substitui a inspeção presencial da suspensão do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: suspensão e direção — guia completo",
+      "url": "https://guiadoauto.com.br/barulho-na-suspensao/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Troca de amortecedores na Carplus",
+      "href": "/servico/troca-de-amortecedores"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Toc-toc ao passar em lombada é sempre bieleta?",
+      "answer": "É a causa mais comum: a bieleta da barra estabilizadora com folga bate a cada oscilação da carroceria. Mas buchas da barra estabilizadora e outros componentes com folga produzem ruído parecido — a confirmação vem da inspeção com o carro no elevador, testando componente por componente."
+    },
+    {
+      "question": "Rangido na suspensão é grave?",
+      "answer": "Geralmente indica buchas ressecadas ou trincadas, que ainda não são emergência, mas mostram envelhecimento do conjunto. Bucha rompida gera folga, ruído e desgaste irregular de pneu; o rangido é o aviso para agendar a revisão, não para ignorar."
+    },
+    {
+      "question": "Posso continuar rodando com barulho na suspensão?",
+      "answer": "Se o barulho vier com folga na direção, instabilidade, roda torta ou surgir de repente após uma batida forte, pare de rodar e procure atendimento. Ruído leve e intermitente, sem mudança de comportamento, pede inspeção agendada nos próximos dias — não meses de adiamento."
+    },
+    {
+      "question": "Depois de trocar peça da suspensão precisa alinhar?",
+      "answer": "Sim. Trocar amortecedores, bandejas, terminais ou buchas altera os ângulos da geometria. Sem medir e ajustar, o carro pode puxar para um lado e o pneu continua desgastando de forma irregular, mesmo com peças novas."
+    }
+  ],
+  "video": {
+    "id": "a0C8kpc_eKs",
+    "title": "Buchas da suspensão: quando verificar e por que elas são importantes | Carplus",
+    "caption": "Buchas da suspensão: quando verificar e por que importam — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "escapamento-barulho-furo-consumo-sinais-curitiba",
+  "title": "Escapamento com barulho, furo ou cheiro de gases: sinais, riscos e o papel do catalisador e da sonda lambda",
+  "description": "Resposta direta: escapamento saudável é silencioso e veda os gases do motor até a saída traseira; ronco alto, sopro, cheiro de gases dentro do carro, perda de desempenho e consumo maior indicam furo, junta queimada, catalisador comprometido ou leitura errada da sonda lambda. Veja os sinais, os riscos e o que é verificado em Curitiba.",
+  "category": "Motor e escapamento",
+  "publishedAt": "2026-12-25",
+  "image": "/images/blog/escapamento-carplus.jpg",
+  "imageAlt": "Carros da Carplus em oficina para verificação do sistema de escapamento, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: barulho alto, sopro ou cheiro de gases significam vazamento no sistema",
+      "paragraphs": [
+        "O sistema de escapamento conduz os gases do motor do coletor até a saída traseira, passando por catalisador, tubulações, abafadores e silencioso, que reduzem o ruído e tratam parte dos poluentes. Quando qualquer trecho fura, trinca ou perde a vedação das juntas, o sintoma aparece na hora: ronco mais alto que o normal, sopro ou 'assobio' ao acelerar e, nos casos mais sérios, cheiro de gases dentro do habitáculo.",
+        "O sistema trabalha quente e exposto a água, sal de pista e impactos na parte inferior do carro, por isso corrosão e furo são desgaste esperado com os anos — principalmente em silenciosos e tubulações. O que não é normal é conviver com o vazamento: além do ruído, ele pode alterar a leitura dos sensores do motor e deixar gases entrarem onde não devem."
+      ]
+    },
+    {
+      "heading": "Furo, junta queimada e silencioso furado: de onde vem o ronco",
+      "paragraphs": [
+        "O ronco que aumenta com a aceleração costuma vir de furo no silencioso ou no abafador intermediário, corroídos de dentro para fora pela condensação dos gases. Já o sopro ritmado, que acompanha o giro do motor e aparece mais com o motor frio, aponta para o início do sistema: junta do coletor queimada, trinca no coletor ou furo no tubo primário, antes do catalisador.",
+        "A localização importa: vazamento antes da sonda lambda permite entrada de ar falso no escapamento, a sonda lê mistura errada e a injeção compensa enriquecendo a mistura — resultado, consumo maior e desempenho pior sem nenhum defeito no motor em si. Por isso barulho de escapamento e consumo alto, quando surgem juntos, devem ser investigados como um problema só."
+      ]
+    },
+    {
+      "heading": "Catalisador e sonda lambda: desempenho, consumo e luz de injeção",
+      "paragraphs": [
+        "O catalisador converte parte dos gases nocivos em compostos menos agressivos e depende de temperatura e mistura corretas para trabalhar. Catalisador entupido ou derretido internamente — consequência comum de falhas de ignição e mistura rica por muito tempo — restringe a saída dos gases: o carro perde força, principalmente em subida e retomada, esquenta mais e pode apresentar cheiro forte e ruído oco ou de peças soltas dentro da carcaça.",
+        "A sonda lambda mede o oxigênio dos gases e alimenta o cálculo da mistura pela injeção eletrônica. Sonda lenta ou com defeito gera consumo elevado, marcha lenta irregular e luz de injeção acesa. Nem toda luz de injeção é sonda, e nem todo catalisador condenado está condenado de fato: o diagnóstico com scanner e a leitura dos parâmetros é o que separa a causa do sintoma antes de trocar qualquer peça."
+      ]
+    },
+    {
+      "heading": "Os riscos de rodar com o escapamento vazando",
+      "paragraphs": [
+        "O risco mais sério é a entrada de gases no habitáculo: o monóxido de carbono é inodoro e tóxico, e vazamento próximo ao assoalho ou ao cofre, com o carro parado ou em baixa velocidade, favorece essa entrada — cheiro de gases dentro do carro é sinal para ventilar, parar em local aberto e procurar inspeção, não para continuar a viagem com os vidros fechados.",
+        "Há também os riscos práticos: ruído acima do padrão original pode gerar autuação e reprovação em inspeção, o calor de um vazamento próximo a mangueiras, chicotes ou ao assoalho danifica componentes vizinhos, e um silencioso ou tubo com a fixação comprometida pode se soltar em movimento. Escapamento vazando não é defeito 'só estético' nem 'só de barulho'."
+      ]
+    },
+    {
+      "heading": "O que é verificado na inspeção do escapamento",
+      "paragraphs": [
+        "A inspeção levanta o carro e percorre o sistema inteiro: coletor e juntas, catalisador, sondas, tubulações, abafadores, silencioso, coxins de borracha que sustentam o conjunto e sinais de corrosão ou impacto. Com o motor ligado, o técnico procura sopros e vazamentos por som e por proximidade; com o scanner, confere leitura das sondas e códigos de falha quando há luz de injeção ou consumo alterado.",
+        "Nem sempre o reparo é a troca do sistema inteiro: furo localizado em tubo íntegro pode admitir reparo pontual, enquanto silencioso corroído por dentro e catalisador com o elemento interno comprometido pedem substituição da peça. A decisão correta depende do estado real de cada trecho — e é mostrada ao cliente no elevador, peça por peça."
+      ]
+    },
+    {
+      "heading": "Sistema de escapamento no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro ficou barulhento, está com cheiro de gases, perdeu força ou passou a consumir mais, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: emissões, escape e catalisador",
+      "url": "https://guiadoauto.com.br/escapamento/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Sistema de escapamento na Carplus",
+      "href": "/servico/sistema-de-escapamento"
+    },
+    {
+      "label": "Reparo de motor na Carplus",
+      "href": "/servico/reparo-de-motor"
+    },
+    {
+      "label": "Revisão geral na Carplus",
+      "href": "/servico/revisao-geral"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Escapamento furado aumenta o consumo de combustível?",
+      "answer": "Pode aumentar. Vazamento antes da sonda lambda admite ar falso, a sonda lê mistura pobre e a injeção compensa injetando mais combustível. Além disso, catalisador obstruído faz o motor trabalhar forçado. Barulho novo e consumo maior ao mesmo tempo devem ser investigados juntos."
+    },
+    {
+      "question": "Cheiro de gases dentro do carro é perigoso?",
+      "answer": "Sim. Indica vazamento no sistema e possível entrada de gases no habitáculo — o monóxido de carbono é inodoro e tóxico. Ventile o carro, evite continuar rodando com os vidros fechados e procure inspeção o quanto antes."
+    },
+    {
+      "question": "Luz de injeção acesa significa catalisador condenado?",
+      "answer": "Não necessariamente. Sonda lambda com defeito, falha de ignição e vazamento no escapamento geram códigos parecidos. O diagnóstico com scanner e a leitura dos parâmetros ao vivo mostram se o catalisador realmente perdeu eficiência ou se a causa está antes dele."
+    },
+    {
+      "question": "Furo no escapamento pode ser reparado ou precisa trocar tudo?",
+      "answer": "Depende do trecho e do estado do metal. Furo localizado em tubo íntegro pode admitir reparo pontual; silencioso corroído de dentro para fora ou catalisador com o elemento interno comprometido pedem substituição da peça. A inspeção no elevador define o reparo correto, trecho por trecho."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "geometria-veicular-cambagem-caster-curitiba",
   "title": "Geometria veicular: o que são cambagem e caster, sinais de ângulos fora do especificado e a diferença para o alinhamento 3D",
   "description": "Resposta direta: cambagem é a inclinação vertical da roda e caster é a inclinação do eixo de direção; quando saem do especificado pelo fabricante, o carro puxa para um lado, o volante fica torto e o pneu desgasta de forma irregular. Veja os sinais, quando verificar e a diferença para o alinhamento 3D em Curitiba.",
