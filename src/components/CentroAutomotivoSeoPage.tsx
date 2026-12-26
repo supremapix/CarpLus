@@ -8,6 +8,8 @@ import {
   type LucideIcon,
 } from 'lucide-react';
 import Navbar from './Navbar';
+import CarplusLocalMedia, { localMediaSchema, type LocalMediaKind } from './CarplusLocalMedia';
+import { LOCAL_WORKSHOP_HUBS } from '../data/localWorkshopHubs';
 import Footer from './Footer';
 import { generateFaqSchema, generateBreadcrumbSchema } from '../lib/schema';
 import {
@@ -107,7 +109,10 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
   const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(page.whatsappMessage)}`;
   const isPertoDeMim = page.slug === 'centro-automotivo-perto-de-mim';
   const isToday = page.slug === 'auto-center-aberto-hoje-curitiba';
-  const isNavigation = isPertoDeMim || isToday;
+  const isNewLocalHub = LOCAL_WORKSHOP_HUBS.some(h => h.slug === page.slug);
+  const isCityHub = page.slug === 'centro-automotivo-curitiba';
+  const isNavigation = isPertoDeMim || isToday || isNewLocalHub || isCityHub;
+  const mediaKind: LocalMediaKind = page.slug === 'oficina-peugeot-curitiba' || page.slug === 'orcamento-oficina-mecanica-curitiba' ? 'diagnosis' : 'workshop';
 
   const schemaFaq = generateFaqSchema(page.faq);
   const schemaBreadcrumb = generateBreadcrumbSchema([
@@ -125,7 +130,8 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
     schemaJSON: isNavigation ? [
       schemaFaq, schemaBreadcrumb,
       { '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: page.metaTitle, description: page.metaDescription, inLanguage: 'pt-BR', isPartOf: { '@id': BASE_URL + '/#website' }, about: { '@id': BASE_URL + '/#localbusiness' }, primaryImageOfPage: { '@type': 'ImageObject', url: ogImageFull, caption: page.heroImageAlt } },
-      { '@context': 'https://schema.org', '@type': 'ImageGallery', '@id': canonical + '#galeria', name: 'Fotos da Carplus no Portão', image: NAVIGATION_PHOTOS.map(img => ({ '@type': 'ImageObject', contentUrl: BASE_URL + img.src, caption: img.alt, description: img.caption })) }
+      { '@context': 'https://schema.org', '@type': 'ImageGallery', '@id': canonical + '#galeria', name: 'Fotos da Carplus no Portão', image: NAVIGATION_PHOTOS.map(img => ({ '@type': 'ImageObject', contentUrl: BASE_URL + img.src, caption: img.alt, description: img.caption })) },
+      localMediaSchema(mediaKind, canonical)
     ] : [schemaFaq, schemaBreadcrumb],
   });
 
@@ -218,6 +224,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
       </section>
 
       {isNavigation && <NavigationHub today={isToday} whatsappHref={whatsappHref} />}
+      {isNavigation && <CarplusLocalMedia kind={mediaKind} currentPath={'/'+page.slug} />}
 
       {/* Aviso comparativo (páginas alternativa-*) */}
       {page.comparativeNotice && (

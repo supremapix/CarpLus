@@ -8,6 +8,7 @@ import {
   Phone, ChevronRight, ChevronDown, MessageCircle, CreditCard, FileText,
 } from 'lucide-react';
 import Navbar from './Navbar';
+import CarplusLocalMedia, { localMediaSchema } from './CarplusLocalMedia';
 import Footer from './Footer';
 import {
   getOficinaMarcaPage,
@@ -51,7 +52,8 @@ export default function OficinaMarcaPage({ slug }: Props) {
 
   const isMarca = page.tipo === 'marca';
   const canonical = `${BASE_URL}/oficina/${page.slug}`;
-  const heroImage = '/images/loja/carplus-oficina-portao-fachada-curitiba.jpg';
+  const isPilar = page.slug === 'oficina-mecanica-curitiba' || page.slug === 'oficina-mecanica-portao-curitiba';
+  const heroImage = isPilar ? '/images/galeria/fachada-fullservice.webp' : '/images/loja/carplus-oficina-portao-fachada-curitiba.jpg';
   const ogImageFull = `${BASE_URL}${heroImage}`;
   const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(page.whatsappMessage)}`;
   const telHref = `tel:${PHONE_TEL}`;
@@ -98,7 +100,7 @@ export default function OficinaMarcaPage({ slug }: Props) {
     canonical,
     ogImage: ogImageFull,
     keywords: page.keywordsSecundarias,
-    schemaJSON: schemaGraph,
+    schemaJSON: isPilar ? [schemaGraph, localMediaSchema('workshop',canonical), { '@context':'https://schema.org','@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:page.titleTag,description:page.metaDescription,about:{'@id':BASE_URL+'/#localbusiness'},inLanguage:'pt-BR' }] : schemaGraph,
   });
 
   // Garante de forma imediata e determinística a unicidade do <title> da página de oficina
@@ -549,6 +551,7 @@ export default function OficinaMarcaPage({ slug }: Props) {
         </div>
       </section>
 
+      {isPilar && <CarplusLocalMedia kind="workshop" currentPath={'/oficina/'+page.slug}/>}
       <Footer />
 
       {/* Botão flutuante de WhatsApp */}

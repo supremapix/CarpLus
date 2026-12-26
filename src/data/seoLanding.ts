@@ -2195,13 +2195,13 @@ export const INTENT_PAGES: IntentPage[] = [
     metaDescription:
       'Pneus baratos em Curitiba com procedência, garantia e montagem sob consulta. Consulte valores por medida e opções econômicas no Portão pelo WhatsApp: (41) 3082-7282.',
     intro:
-      'Economia de verdade é comprar pneu novo com procedência, nota fiscal e montagem sob consulta, sem cair em armadilhas de pneus remold ou usados. Na Carplus (Portão, Curitiba), você encontra opções econômicas de marcas confiáveis (como Delinte, Prinx, Comforser, JK Tyre, Tornel, Linglong e linhas de entrada da Pirelli e Continental), com parcelamento em até 10x sem juros e desconto no PIX.',
+      'Economia de verdade é comprar pneu novo com procedência, nota fiscal e montagem sob consulta, sem cair em armadilhas de pneus remold ou usados. Na Carplus (Portão, Curitiba), você encontra opções econômicas de marcas confiáveis (como Delinte, Prinx, Comforser, JK Tyre, Tornel, Linglong e linhas de entrada da Pirelli e Continental), com parcelamento em até 10x sem juros e condições de pagamento sob consulta.',
     tags: ['Novos com Garantia', 'Montagem sob consulta', '10x Sem Juros', 'Não Vendemos Remold'],
     sections: [
       {
         title: 'Como escolher pneus baratos sem abrir mão da segurança',
         content:
-          'Pneu barato confiável deve ser novo de fábrica, certificado pelo Inmetro e com nota fiscal. Pneus remoldados ou riscados desgastam rápido, aumentam a distância de frenagem na chuva curitibana e podem falhar na pista. Na Carplus comercializamos exclusivamente pneus novos com procedência garantida e durabilidade comprovada.',
+          'Pneu barato confiável deve ser novo de fábrica, certificado pelo Inmetro e com nota fiscal. Compare a etiqueta, a procedência e a condição de cada pneu, sem presumir desempenho apenas pelo preço. Na Carplus comercializamos exclusivamente pneus novos com procedência garantida e durabilidade comprovada.',
       },
       {
         title: 'Montagem, balanceamento e calibragem sob consulta na loja',
@@ -2223,7 +2223,7 @@ export const INTENT_PAGES: IntentPage[] = [
       {
         question: 'A montagem e o balanceamento já estão inclusos no preço?',
         answer:
-          'Sim! Consulte os valores de montagem, balanceamento, calibragem e alinhamento e confirme o que está incluído no orçamento antes de contratar.',
+          'Consulte os valores de montagem, balanceamento, calibragem e alinhamento e confirme o que está incluído no orçamento antes de contratar.',
       },
       {
         question: 'Quais são as marcas com melhor custo-benefício disponíveis?',
@@ -2233,7 +2233,7 @@ export const INTENT_PAGES: IntentPage[] = [
       {
         question: 'Como faço para saber o preço para o meu carro?',
         answer:
-          'Basta conferir a numeração gravada na lateral do seu pneu atual (ex.: 175/70R13, 175/65R14, 185/60R14, 185/65R15, 195/55R15, 205/55R16) e nos enviar pelo WhatsApp. Nossa equipe envia as opções mais econômicas disponíveis em estoque no mesmo instante.',
+          'Basta conferir a numeração gravada na lateral do seu pneu atual (ex.: 175/70R13, 175/65R14, 185/60R14, 185/65R15, 195/55R15, 205/55R16) e nos enviar pelo WhatsApp. Nossa equipe envia as opções mais econômicas disponíveis em estoque após consulta.',
       },
     ],
     whatsappMsg: 'Olá! Estou pesquisando pneus baratos em Curitiba e gostaria de cotação para o meu carro. Minha medida é:',

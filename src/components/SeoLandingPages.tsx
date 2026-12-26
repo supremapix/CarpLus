@@ -263,7 +263,7 @@ export function IntentLandingPage({ slug: slugProp }: { slug?: string }) {
         {
           title: 'Facilidade para pedir orçamento da sua medida',
           content:
-            'Não sabe a medida do seu carro? Veja os números gravados na lateral do pneu atual (ex: 175/65R14 ou 195/55R15) ou envie o modelo e ano do veículo pelo nosso WhatsApp (41) 3082-7282. Nossa equipe consulta o estoque no mesmo instante e passa as opções mais baratas disponíveis.',
+            'Não sabe a medida do seu carro? Veja os números gravados na lateral do pneu atual (ex: 175/65R14 ou 195/55R15) ou envie o modelo e ano do veículo pelo nosso WhatsApp (41) 3082-7282. A equipe consulta a disponibilidade e apresenta opções compatíveis com a medida.',
         },
       ]
     : page.sections;

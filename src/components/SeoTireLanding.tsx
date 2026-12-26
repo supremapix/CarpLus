@@ -28,6 +28,7 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import TireCard from './TireCard';
 import ServicosGaleria, { getGaleriaSchema } from './ServicosGaleria';
+import CarplusLocalMedia, { localMediaSchema } from './CarplusLocalMedia';
 import { useSEO } from '../hooks/useSEO';
 import {
   generateBreadcrumbSchema,
@@ -205,6 +206,7 @@ export default function SeoTireLanding({
   galleryLocal,
   aroCluster,
 }: SeoTireLandingProps) {
+  const isBudget = canonicalPath === '/pneus-baratos-curitiba';
   const displayTires = tires.slice(0, 12);
   const brands = [...new Set(tires.filter((t) => t && t.marca).map((t) => t.marca))];
 
@@ -231,14 +233,14 @@ export default function SeoTireLanding({
     title: metaTitle,
     description: metaDescription,
     canonical: `${BASE_URL}${canonicalPath}`,
-    ogImage: OG_IMAGE,
+    ogImage: isBudget ? BASE_URL+'/images/galeria/display-pneus.webp' : OG_IMAGE,
     ogType: 'website',
     schemaJSON: [
       itemListSchema,
       generateBreadcrumbSchema(breadcrumb.map((b) => ({ name: b.name, url: `${BASE_URL}${b.path}` }))),
       generateFaqSchema(faq),
       getRelatedServicesSchema(),
-      ...(galleryLocal ? [getGaleriaSchema(galleryLocal)] : []),
+      ...(isBudget ? [localMediaSchema('tires',BASE_URL+canonicalPath)] : galleryLocal ? [getGaleriaSchema(galleryLocal)] : []),
     ],
   });
 
@@ -284,7 +286,7 @@ export default function SeoTireLanding({
           <div className="absolute inset-0">
             <img
               loading="lazy"
-              src="/images/hero/pneu-prinx-hicity-curitiba.webp"
+              src={isBudget ? "/images/galeria/display-pneus.webp" : "/images/hero/pneu-prinx-hicity-curitiba.webp"}
               width={1200}
               height={801}
               className="w-full h-full object-cover"
@@ -501,7 +503,8 @@ export default function SeoTireLanding({
         )}
 
         {/* Galeria de fotos da oficina e serviços (localizada) */}
-        {galleryLocal && (
+        {isBudget && <CarplusLocalMedia kind="tires" currentPath={canonicalPath}/>}
+        {galleryLocal && !isBudget && (
           <section className="mb-16 -mx-4 md:-mx-6">
             <ServicosGaleria local={galleryLocal} variant="light" />
           </section>

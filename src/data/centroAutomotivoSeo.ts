@@ -6,6 +6,7 @@ import { GOOGLE_REVIEW_SUMMARY } from './reviewSummary';
 // sem se passar por concorrentes (linguagem comparativa e informativa).
 // ════════════════════════════════════════════════════════════════
 
+import { LOCAL_WORKSHOP_HUBS } from './localWorkshopHubs';
 import type { FaqItem, SeoLandingSection } from './seoLanding';
 
 export const WHATSAPP_NUMBER = '554130827282';
@@ -118,6 +119,7 @@ const DEPOIMENTOS_PADRAO: Testimonial[] = [
 // ════════════════════════════════════════════════════════════════
 
 export const CENTRO_AUTOMOTIVO_PAGES: CentroAutomotivoPage[] = [
+  ...LOCAL_WORKSHOP_HUBS,
   // ─────────────────────────────────────────────────────────────
   // 1) Centro Automotivo no Portão (alternativa / região)
   // ─────────────────────────────────────────────────────────────
@@ -199,7 +201,7 @@ export const CENTRO_AUTOMOTIVO_PAGES: CentroAutomotivoPage[] = [
     h1: 'Centro Automotivo em Curitiba para Todas as Necessidades do Seu Veículo',
     heroSubtitle:
       'Da revisão preventiva à troca de pneus, a Carplus é o centro automotivo em Curitiba que cuida do seu carro com tecnologia, garantia e atendimento transparente.',
-    heroImage: '/images/loja/carplus-oficina-portao-fachada-curitiba.jpg',
+    heroImage: '/images/galeria/fachada-fullservice.webp',
     heroImageAlt: 'Fachada do centro automotivo Carplus em Curitiba',
     benefits: BENEFICIOS_PADRAO,
     services: SERVICOS_PADRAO,
