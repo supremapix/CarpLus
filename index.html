@@ -73,7 +73,7 @@
 
     <!-- Schema.org global (fonte UNICA): Organization + WebSite + LocalBusiness em um unico @graph -->
     <!-- Entidade unica: Carplus Pneus e Oficina (@id #localbusiness). Nao duplicar no React. -->
-    <!-- Sem geoCoordinates, avaliacoes, precos ou estoque inventados. -->
+    <!-- Coordenadas do destino confirmadas pelo link oficial do Google Maps; sem avaliacoes, precos ou estoque inventados. -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -157,6 +157,7 @@
               "closes": "12:00"
             }
           ],
+          "geo": { "@type": "GeoCoordinates", "latitude": -25.4636458, "longitude": -49.300298 },
           "hasMap": "https://maps.app.goo.gl/75ZjiqbsPe9QWrPs7",
           "sameAs": [
             "https://www.instagram.com/carpluscwb",

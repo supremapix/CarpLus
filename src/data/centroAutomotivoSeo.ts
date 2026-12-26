@@ -503,64 +503,279 @@ export const CENTRO_AUTOMOTIVO_PAGES: CentroAutomotivoPage[] = [
     whatsappMessage: 'Olá! Tenho um veículo MAN e gostaria de um orçamento de manutenção.',
   },
 
-  // ─────────────────────────────────────────────────────────────
-  // 7) Centro Automotivo Perto de Mim
-  // ─────────────────────────────────────────────────────────────
+  // Intenções distintas: proximidade/rota e disponibilidade/expediente.
   {
-    slug: 'centro-automotivo-perto-de-mim',
-    metaTitle: 'Centro Automotivo Perto de Mim em Curitiba',
-    metaDescription:
-      'Centro automotivo perto de você em Curitiba: mecânica, pneus, alinhamento, balanceamento e revisão. Veja o endereço, telefone e como chegar. WhatsApp (41) 3082-7282.',
-    keywords: [
-      'centro automotivo perto de mim',
-      'oficina mecânica perto de mim curitiba',
-      'centro automotivo próximo',
-      'mecânica perto de mim curitiba',
+    "slug": "centro-automotivo-perto-de-mim",
+    "metaTitle": "Auto Center Perto de Mim em Curitiba | Carplus Portão",
+    "metaDescription": "Procurando auto center perto de mim em Curitiba? Veja rota no Google Maps e Waze para a Carplus no Portão, telefone, horários e fotos reais da oficina.",
+    "keywords": [
+      "auto center perto de mim",
+      "auto center perto de mim Curitiba",
+      "centro automotivo perto de mim",
+      "auto center mais próximo",
+      "oficina mecânica perto de mim",
+      "auto center no Portão",
+      "centro automotivo próximo",
+      "auto center GPS Curitiba"
     ],
-    breadcrumbName: 'Centro Automotivo Perto de Mim',
-    eyebrow: 'Perto de você • Curitiba',
-    h1: 'Procurando um Centro Automotivo Próximo?',
-    heroSubtitle:
-      'A Carplus é o centro automotivo perto de você em Curitiba. Mecânica completa, pneus e revisão no bairro Portão, com fácil acesso de toda a cidade.',
-    heroImage: '/images/loja/carplus-oficina-portao.webp',
-    heroImageAlt: 'Centro automotivo perto de você no bairro Portão em Curitiba',
-    benefits: BENEFICIOS_PADRAO,
-    services: SERVICOS_PADRAO,
-    differentials: DIFERENCIAIS_PADRAO,
-    sections: [
+    "breadcrumbName": "Auto Center Perto de Mim",
+    "eyebrow": "Rota e endereço • Portão, Curitiba",
+    "h1": "Auto Center Perto de Mim em Curitiba",
+    "heroSubtitle": "Procurando um auto center próximo pelo GPS? A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão. Abra a rota a partir de onde você está e confirme o atendimento antes de ir.",
+    "heroImage": "/images/galeria/fachada-fullservice.webp",
+    "heroImageAlt": "Fachada da Carplus Pneus e Oficina Full Service no Portão, Curitiba",
+    "benefits": [
       {
-        title: 'Um centro automotivo perto de você',
-        content:
-          'Quando o carro precisa de atenção, ninguém quer rodar a cidade inteira atrás de uma oficina. Buscar um “centro automotivo perto de mim” é a forma mais rápida de encontrar atendimento de confiança sem perder tempo. A Carplus fica no bairro Portão, em Curitiba, em um ponto de fácil acesso e bem conectado às principais vias da cidade. Estamos pertinho de quem mora ou trabalha na região sul e central, e recebemos clientes de toda a capital e da região metropolitana.',
+        "icon": "mapPin",
+        "title": "Endereço confirmado",
+        "description": "Uma unidade no Portão, Curitiba. Use o mapa para comparar a distância do seu ponto de partida."
       },
       {
-        title: 'Bairros e regiões que atendemos',
-        content:
-          'Por estarmos no Portão, atendemos com facilidade motoristas da Água Verde, Fazendinha, Novo Mundo, Santa Quitéria, Capão Raso, Cidade Industrial, Vila Izabel, Guaíra e Lindóia, além do Centro e do Batel, que ficam a poucos minutos. Também recebemos clientes de cidades vizinhas como Araucária, Fazenda Rio Grande, São José dos Pinhais, Colombo e Pinhais. Não importa de onde você vem: chegar até a Carplus é simples e rápido.',
+        "icon": "clock",
+        "title": "Horário habitual",
+        "description": "Segunda a sexta: 8h às 18h. Sábado: 8h às 12h. Domingos e feriados fechado; confirme exceções."
       },
       {
-        title: 'Como chegar, endereço e contato',
-        content:
-          'Nosso endereço é Avenida Presidente Arthur da Silva Bernardes, 1323, bairro Portão, Curitiba – PR. Você pode usar o mapa abaixo para traçar a rota a partir da sua localização. Para falar com a gente, ligue ou mande mensagem no WhatsApp (41) 3082-7282 — atendemos de segunda a sexta das 8h às 18h e aos sábados das 8h às 13h. Se preferir, agende o horário para ser atendido com ainda mais agilidade.',
+        "icon": "users",
+        "title": "Contato direto",
+        "description": "Telefone e WhatsApp (41) 3082-7282. Confirme disponibilidade antes de sair."
       },
       {
-        title: 'Tudo o que seu carro precisa por perto',
-        content:
-          'Ter um centro automotivo completo por perto significa resolver vários serviços em uma única parada: troca de óleo, freios, suspensão, alinhamento 3D, balanceamento, diagnóstico eletrônico, revisão preventiva e pneus das melhores marcas. Somos um Pirelli Performance Center certificado, com garantia em todos os serviços e orçamento transparente. Da próxima vez que pesquisar por um centro automotivo perto de você em Curitiba, conte com a Carplus.',
-      },
+        "icon": "wrench",
+        "title": "Pneus e oficina",
+        "description": "Conheça os serviços e solicite avaliação e orçamento no mesmo endereço."
+      }
     ],
-    testimonials: DEPOIMENTOS_PADRAO,
-    faq: [
-      { question: 'Qual o endereço do centro automotivo?', answer: 'Av. Presidente Arthur da Silva Bernardes, 1323, bairro Portão, Curitiba – PR.' },
-      { question: 'Quais bairros vocês atendem?', answer: 'Atendemos toda Curitiba, com facilidade para quem vem da Água Verde, Fazendinha, Novo Mundo, Capão Raso, CIC, Centro e Batel, além da região metropolitana.' },
-      { question: 'Qual o telefone e WhatsApp?', answer: 'O contato é (41) 3082-7282, disponível também no WhatsApp para orçamentos e agendamentos.' },
-      { question: 'Qual o horário de funcionamento?', answer: 'De segunda a sexta das 8h às 18h e aos sábados das 8h às 13h.' },
-      { question: 'Preciso agendar?', answer: 'Atendemos por ordem de chegada e com hora marcada. Para mais agilidade, agende pelo WhatsApp (41) 3082-7282.' },
-      { question: 'Tem estacionamento?', answer: 'Sim, há acesso fácil e opções de estacionamento próximas à loja, no bairro Portão.' },
+    "services": [
+      {
+        "icon": "truck",
+        "name": "Pneus e montagem",
+        "description": "Consulte medida, estoque e montagem no mesmo endereço.",
+        "link": "/pneus"
+      },
+      {
+        "icon": "gauge",
+        "name": "Alinhamento 3D",
+        "description": "Medição da geometria e orientação conforme avaliação.",
+        "link": "/servico/alinhamento"
+      },
+      {
+        "icon": "gauge",
+        "name": "Balanceamento",
+        "description": "Avaliação de vibração e equilíbrio do conjunto roda-pneu.",
+        "link": "/servico/balanceamento"
+      },
+      {
+        "icon": "shield",
+        "name": "Freios",
+        "description": "Avaliação das pastilhas, discos e demais componentes.",
+        "link": "/servico/troca-de-pastilha-de-freio"
+      },
+      {
+        "icon": "wrench",
+        "name": "Suspensão",
+        "description": "Verificação de ruídos e componentes de suspensão.",
+        "link": "/servico/troca-de-amortecedor"
+      },
+      {
+        "icon": "wrench",
+        "name": "Troca de óleo",
+        "description": "Consulte especificação do veículo e disponibilidade.",
+        "link": "/servico/troca-de-oleo"
+      }
     ],
-    ctaTitle: 'O centro automotivo perto de você em Curitiba',
-    ctaSubtitle: 'Veja como chegar, agende seu horário ou peça um orçamento sem compromisso. Estamos pertinho de você, no Portão.',
-    whatsappMessage: 'Olá! Procurei um centro automotivo perto de mim e gostaria de um orçamento.',
+    "differentials": [
+      {
+        "icon": "mapPin",
+        "title": "Rota até a unidade real",
+        "description": "Google Maps ou Waze calculam a rota conforme seu ponto de partida e trânsito; não afirmamos estar a uma distância fixa."
+      },
+      {
+        "icon": "badgeCheck",
+        "title": "Avalie antes de autorizar",
+        "description": "Informe o sintoma e peça a orientação da equipe, com orçamento e previsão após avaliar."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Como encontrar um auto center próximo usando o GPS?",
+        "content": "Com o carro estacionado em segurança, toque em Traçar rota no Google Maps ou Abrir no Waze. O aplicativo calcula o caminho até a unidade Carplus no Portão usando sua localização, se você permitir, ou o endereço que você informar. Não é preciso compartilhar sua posição com este site. Confira distância, trânsito, horário e se o atendimento está disponível."
+      },
+      {
+        "title": "De quais bairros é possível chegar à Carplus?",
+        "content": "A unidade está na Avenida Presidente Arthur da Silva Bernardes, no Portão. Se estiver no Novo Mundo, Água Verde, Vila Izabel, Guaíra, Fanny, Lindóia, Santa Quitéria, Seminário, Fazendinha ou Capão Raso, use o mapa para conferir o trajeto real. Quem sai do Centro, Batel ou da região metropolitana deve fazer a mesma consulta: a Carplus não tem filial nesses locais."
+      },
+      {
+        "title": "Que tipo de oficina automotiva você precisa?",
+        "content": "Se você está comparando lojas de pneus, informe a medida completa e quantos pneus deseja. Para alinhamento, balanceamento, freios, suspensão ou óleo, descreva o sintoma, o modelo e o ano. A Carplus pode orientar a avaliação no local e informar o orçamento conforme o serviço. Não presuma que toda intervenção pode ser feita na hora."
+      },
+      {
+        "title": "O carro apresentou uma falha durante o trajeto?",
+        "content": "Priorize a segurança. Não use o celular enquanto dirige e não continue rodando se o veículo não puder circular de forma segura. Pare em local seguro e solicite assistência de trânsito ou guincho quando necessário. A Carplus é uma oficina fixa, não um serviço de socorro móvel ou atendimento 24 horas."
+      }
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "Qual auto center fica perto de mim em Curitiba?",
+        "answer": "A Carplus Pneus e Oficina está no Portão, na Av. Presidente Arthur da Silva Bernardes, 1323. A distância depende do local onde você está; use o botão de rota e compare o percurso."
+      },
+      {
+        "question": "Como usar o GPS para chegar à Carplus?",
+        "answer": "Abra a rota no Google Maps ou Waze e informe ou autorize seu ponto de partida no próprio aplicativo. O destino é a unidade Carplus no Portão, Curitiba."
+      },
+      {
+        "question": "O auto center atende hoje?",
+        "answer": "O horário habitual é de segunda a sexta das 8h às 18h e aos sábados das 8h às 12h. Domingos e feriados fechado. Confirme possíveis alterações pelo (41) 3082-7282."
+      },
+      {
+        "question": "A Carplus atende sem agendamento?",
+        "answer": "Consulte a equipe pelo telefone ou WhatsApp (41) 3082-7282 para confirmar disponibilidade e a necessidade de agendamento."
+      },
+      {
+        "question": "A Carplus tem auto center no Centro de Curitiba?",
+        "answer": "Não. A unidade indicada neste site fica no bairro Portão. Consulte o percurso real a partir de onde estiver."
+      }
+    ],
+    "ctaTitle": "Trace a rota até a Carplus no Portão",
+    "ctaSubtitle": "Confirme o horário e a disponibilidade antes de se deslocar. Veja a rota no Google Maps ou Waze.",
+    "whatsappMessage": "Olá! Encontrei a Carplus ao pesquisar auto center perto de mim. Gostaria de confirmar o atendimento."
+  },
+  {
+    "slug": "auto-center-aberto-hoje-curitiba",
+    "metaTitle": "Auto Center Aberto Hoje em Curitiba? Horários e Rota | Carplus",
+    "metaDescription": "Auto center aberto hoje perto de mim? Consulte os horários habituais da Carplus no Portão, Curitiba, telefone, Google Maps e Waze. Confirme antes de sair.",
+    "keywords": [
+      "auto center aberto hoje perto de mim",
+      "auto center aberto agora",
+      "auto center aberto hoje Curitiba",
+      "auto center aberto sábado Curitiba",
+      "oficina aberta hoje perto de mim",
+      "centro automotivo aberto agora",
+      "oficina mecânica aberta sábado Portão"
+    ],
+    "breadcrumbName": "Auto Center Aberto Hoje",
+    "eyebrow": "Horários e confirmação • Curitiba",
+    "h1": "Auto Center Aberto Hoje Perto de Mim? Curitiba",
+    "heroSubtitle": "Antes de dirigir até a oficina, consulte o horário habitual da Carplus Pneus e Oficina no Portão e fale com a equipe para confirmar se há atendimento hoje. A unidade não funciona 24 horas.",
+    "heroImage": "/images/galeria/oficina-carros.webp",
+    "heroImageAlt": "Veículos nos elevadores da oficina Carplus Pneus e Oficina no Portão, Curitiba",
+    "benefits": [
+      {
+        "icon": "mapPin",
+        "title": "Endereço confirmado",
+        "description": "Uma unidade no Portão, Curitiba. Use o mapa para comparar a distância do seu ponto de partida."
+      },
+      {
+        "icon": "clock",
+        "title": "Horário habitual",
+        "description": "Segunda a sexta: 8h às 18h. Sábado: 8h às 12h. Domingos e feriados fechado; confirme exceções."
+      },
+      {
+        "icon": "users",
+        "title": "Contato direto",
+        "description": "Telefone e WhatsApp (41) 3082-7282. Confirme disponibilidade antes de sair."
+      },
+      {
+        "icon": "wrench",
+        "title": "Pneus e oficina",
+        "description": "Conheça os serviços e solicite avaliação e orçamento no mesmo endereço."
+      }
+    ],
+    "services": [
+      {
+        "icon": "truck",
+        "name": "Pneus e montagem",
+        "description": "Consulte medida, estoque e montagem no mesmo endereço.",
+        "link": "/pneus"
+      },
+      {
+        "icon": "gauge",
+        "name": "Alinhamento 3D",
+        "description": "Medição da geometria e orientação conforme avaliação.",
+        "link": "/servico/alinhamento"
+      },
+      {
+        "icon": "gauge",
+        "name": "Balanceamento",
+        "description": "Avaliação de vibração e equilíbrio do conjunto roda-pneu.",
+        "link": "/servico/balanceamento"
+      },
+      {
+        "icon": "shield",
+        "name": "Freios",
+        "description": "Avaliação das pastilhas, discos e demais componentes.",
+        "link": "/servico/troca-de-pastilha-de-freio"
+      },
+      {
+        "icon": "wrench",
+        "name": "Suspensão",
+        "description": "Verificação de ruídos e componentes de suspensão.",
+        "link": "/servico/troca-de-amortecedor"
+      },
+      {
+        "icon": "wrench",
+        "name": "Troca de óleo",
+        "description": "Consulte especificação do veículo e disponibilidade.",
+        "link": "/servico/troca-de-oleo"
+      }
+    ],
+    "differentials": [
+      {
+        "icon": "mapPin",
+        "title": "Rota até a unidade real",
+        "description": "Google Maps ou Waze calculam a rota conforme seu ponto de partida e trânsito; não afirmamos estar a uma distância fixa."
+      },
+      {
+        "icon": "badgeCheck",
+        "title": "Avalie antes de autorizar",
+        "description": "Informe o sintoma e peça a orientação da equipe, com orçamento e previsão após avaliar."
+      }
+    ],
+    "sections": [
+      {
+        "title": "Qual é o horário do auto center Carplus hoje?",
+        "content": "O expediente habitual em Curitiba é de segunda a sexta-feira das 8h às 18h e sábado das 8h às 12h. Aos domingos e feriados a oficina fecha. Datas especiais, alterações de expediente e disponibilidade por serviço precisam ser confirmadas diretamente pelo telefone ou WhatsApp (41) 3082-7282; esta página não afirma ter uma vaga ou estar aberta em tempo real."
+      },
+      {
+        "title": "Auto center aberto no sábado: o que confirmar?",
+        "content": "Se o seu carro precisa de atendimento no sábado, consulte com antecedência o horário de chegada, a possibilidade de avaliação e o tempo necessário para o serviço. Para pneus, tenha em mãos a medida e quantidade; para manutenção, informe modelo, ano e sintoma. O término do expediente habitual é ao meio-dia, por isso não deixe para chegar sem confirmar."
+      },
+      {
+        "title": "Encontre a rota quando estiver procurando uma oficina aberta agora",
+        "content": "Abra o Google Maps ou o Waze com destino à Av. Presidente Arthur da Silva Bernardes, 1323, Portão, Curitiba. Confira o horário exibido no perfil e ligue para confirmar se é possível atender o seu caso. A rota leva à única unidade indicada neste site, não a uma filial no bairro onde você se encontra."
+      },
+      {
+        "title": "Se precisar de atendimento fora do expediente",
+        "content": "A Carplus não anuncia atendimento 24 horas, guincho ou socorro móvel. Se estiver em uma situação em que não seja seguro dirigir, pare em segurança e procure assistência adequada. Para manutenção agendada, entre em contato com a oficina no horário habitual."
+      }
+    ],
+    "testimonials": [],
+    "faq": [
+      {
+        "question": "A Carplus está aberta hoje ou agora?",
+        "answer": "Consulte o dia e o horário: segunda a sexta, 8h às 18h; sábado, 8h às 12h; domingos e feriados, fechado. Confirme o funcionamento e a disponibilidade no (41) 3082-7282 antes de sair."
+      },
+      {
+        "question": "Tem auto center aberto no sábado no Portão?",
+        "answer": "O horário habitual da Carplus aos sábados é das 8h às 12h. Confirme se não há alteração de expediente e se conseguem avaliar o veículo."
+      },
+      {
+        "question": "A Carplus é auto center 24 horas ou abre aos domingos?",
+        "answer": "Não. O expediente habitual é de segunda a sábado, com fechamento aos domingos e feriados."
+      },
+      {
+        "question": "Como localizar uma oficina aberta perto de mim pelo GPS?",
+        "answer": "Use Google Maps ou Waze para calcular a rota até o endereço da Carplus no Portão e confirme se o estabelecimento está atendendo. A distância e o tempo variam conforme seu ponto de partida."
+      },
+      {
+        "question": "Posso solicitar atendimento de pneus ou mecânica para hoje?",
+        "answer": "Sim, você pode consultar a equipe pelo telefone ou WhatsApp (41) 3082-7282. A disponibilidade e o prazo dependem da demanda e da avaliação do veículo."
+      }
+    ],
+    "ctaTitle": "Confirme o atendimento de hoje antes de vir",
+    "ctaSubtitle": "Ligue ou fale pelo WhatsApp e abra o GPS somente quando estiver estacionado em segurança.",
+    "whatsappMessage": "Olá! Encontrei a Carplus ao pesquisar auto center aberto hoje. Gostaria de confirmar o horário e a disponibilidade."
   },
 ];
 

@@ -12,7 +12,7 @@ const TOPICS: Record<Page, { heading: string; intro: string; hubs: readonly Hub[
     hubs: [
       { title: 'Comprar pneus em Curitiba', answer: 'Use a medida recomendada para o seu veículo e compare os modelos. A Carplus atende quem procura uma loja de pneus e quer consultar a montagem no mesmo endereço.', links: [['Ver catálogo de pneus', '/pneus'], ['Consultar pneus em promoção', '/pneus-promocao']] },
       { title: 'Trocar pneus e verificar o desgaste', answer: 'Além de pesquisar o pneu, confira se o orçamento inclui montagem, balanceamento e, quando indicado após avaliação, alinhamento. Desgaste irregular merece investigação antes da troca.', links: [['Como funciona a montagem', '/servico/montagem-de-pneu'], ['Ver opção de troca de pneus', '/centro-automotivo-para-troca-de-pneus-curitiba']] },
-      { title: 'Encontrar uma oficina perto de você', answer: 'Se estiver no Centro ou em outro bairro de Curitiba, consulte o trajeto real até o Portão. A Carplus não tem filial no Centro; o tempo e a distância variam conforme seu ponto de partida.', links: [['Conferir endereço e rotas', '/como-chegar'], ['Ver serviços da oficina', '/servicos']] },
+      { title: 'Auto center perto de mim ou aberto hoje?', answer: 'Encontre a rota até a Carplus no Portão pelo GPS. Veja os horários habituais, telefone e fotos da oficina; confirme se há atendimento disponível antes de sair. A distância depende do seu ponto de partida.', links: [['Auto center perto de mim', '/centro-automotivo-perto-de-mim'], ['Auto center aberto hoje', '/auto-center-aberto-hoje-curitiba'], ['Conferir endereço e rotas', '/como-chegar']] },
     ],
   },
   tires: {
@@ -28,7 +28,7 @@ const TOPICS: Record<Page, { heading: string; intro: string; hubs: readonly Hub[
     heading: 'Oficina mecânica perto de mim: confirme a rota até o Portão',
     intro: 'Para saber se a Carplus está a 400 m ou a alguns quilômetros, consulte a rota com seu ponto de partida. A unidade fica no Portão, não no Centro de Curitiba.',
     hubs: [
-      { title: 'O que informar antes de levar o carro', answer: 'Diga marca, modelo, ano e quando aparece o sintoma: ao frear, em determinada velocidade ou ao passar por irregularidades. Isso ajuda a equipe a orientar a avaliação.', links: [['Localização e horários', '/como-chegar'], ['Falar com a equipe', '/contato']] },
+      { title: 'O que informar antes de levar o carro', answer: 'Diga marca, modelo, ano e quando aparece o sintoma: ao frear, em determinada velocidade ou ao passar por irregularidades. Isso ajuda a equipe a orientar a avaliação.', links: [['Localização e horários', '/como-chegar'], ['Auto center perto de mim', '/centro-automotivo-perto-de-mim'], ['Auto center aberto hoje', '/auto-center-aberto-hoje-curitiba'], ['Falar com a equipe', '/contato']] },
       { title: 'Onde trocar pneus em Curitiba?', answer: 'Na Carplus você pode consultar pneus, montagem e balanceamento. Informe a medida e quantas unidades precisa, e confirme se o orçamento inclui o serviço desejado.', links: [['Montagem de pneus', '/servico/montagem-de-pneu'], ['Escolher pneus por medida', '/pneus']] },
     ],
   },

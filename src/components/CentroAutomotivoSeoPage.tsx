@@ -1,10 +1,10 @@
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { motion } from 'motion/react';
 import { useSEO } from '../hooks/useSEO';
 import { Link } from 'react-router-dom';
 import {
   Clock, Users, Wrench, Shield, Award, MapPin, Star, BadgeCheck,
-  Gauge, Truck, Phone, ChevronRight, ChevronDown, Info, MessageCircle,
+  Gauge, Truck, Phone, ChevronRight, ChevronDown, Info, MessageCircle, Navigation, X,
   type LucideIcon,
 } from 'lucide-react';
 import Navbar from './Navbar';
@@ -15,11 +15,69 @@ import {
   WHATSAPP_NUMBER,
   PHONE_DISPLAY,
   ADDRESS_FULL,
-  MAPS_EMBED,
   type IconKey,
 } from '../data/centroAutomotivoSeo';
 
 const BASE_URL = 'https://www.carpluspneuseoficina.com.br';
+
+const ROUTE_ADDRESS = 'Av. Presidente Arthur da Silva Bernardes, 1323, Portão, Curitiba, PR, Brasil';
+const GOOGLE_ROUTE = 'https://www.google.com/maps/dir/?api=1&destination=' + encodeURIComponent(ROUTE_ADDRESS) + '&travelmode=driving';
+const WAZE_ROUTE = 'https://www.waze.com/ul?q=' + encodeURIComponent(ROUTE_ADDRESS) + '&navigate=yes';
+const NAVIGATION_PHOTOS = [
+  { src: '/images/galeria/fachada-fullservice.webp', alt: 'Fachada Carplus Pneus e Oficina Full Service, Portão', caption: 'Identifique a fachada da Carplus antes de chegar.' },
+  { src: '/images/galeria/oficina-carros.webp', alt: 'Veículos nos elevadores da oficina Carplus em Curitiba', caption: 'Veja a estrutura onde os veículos são avaliados.' },
+  { src: '/images/galeria/alinhamento-jeep.webp', alt: 'Equipamento de alinhamento na Carplus Pneus e Oficina', caption: 'Conheça a área de alinhamento da oficina.' },
+];
+function NavigationHub({ today, whatsappHref }: { today: boolean; whatsappHref: string }) {
+  const galleryDialog = useRef<HTMLDialogElement>(null);
+  const [photo, setPhoto] = useState(NAVIGATION_PHOTOS[0]);
+  return (
+    <section aria-labelledby="rotas-carplus" className="bg-neutral-900 py-10 sm:py-14">
+      <div className="container mx-auto px-4 max-w-5xl">
+        <h2 id="rotas-carplus" className="text-3xl font-bold text-white">{today ? 'Consulte o expediente antes de sair' : 'Localize a Carplus no GPS'}</h2>
+        <p className="mt-3 text-neutral-300">{ADDRESS_FULL}. CEP 80320-300. O aplicativo de navegação pode usar sua localização mediante sua autorização; este site não precisa coletá-la para abrir a rota.</p>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+          <a href={GOOGLE_ROUTE} target="_blank" rel="noopener noreferrer" className="min-h-14 flex items-center justify-center gap-2 rounded-xl bg-amber-500 text-black px-4 py-3 font-bold hover:bg-amber-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-white"><Navigation size={21} aria-hidden="true" /> Traçar rota no Google Maps</a>
+          <a href={WAZE_ROUTE} target="_blank" rel="noopener noreferrer" className="min-h-14 flex items-center justify-center gap-2 rounded-xl bg-white text-neutral-950 px-4 py-3 font-bold hover:bg-neutral-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400"><MapPin size={21} aria-hidden="true" /> Abrir rota no Waze</a>
+          <a href="tel:+554130827282" className="min-h-14 flex items-center justify-center gap-2 rounded-xl border border-neutral-500 text-white px-4 py-3 font-bold"><Phone size={21} aria-hidden="true" /> Ligar: {PHONE_DISPLAY}</a>
+          <a href={whatsappHref} target="_blank" rel="noopener noreferrer" className="min-h-14 flex items-center justify-center gap-2 rounded-xl bg-emerald-700 text-white px-4 py-3 font-bold"><MessageCircle size={21} aria-hidden="true" /> Confirmar pelo WhatsApp</a>
+        </div>
+        <div className="mt-6 rounded-xl border border-neutral-700 p-5 text-white">
+          <h3 className="font-bold text-xl">Horários habituais (Curitiba)</h3>
+          <dl className="mt-3 grid gap-2 text-neutral-200">
+            <div className="flex justify-between gap-3"><dt>Segunda a sexta</dt><dd>08h–18h</dd></div>
+            <div className="flex justify-between gap-3"><dt>Sábado</dt><dd>08h–12h</dd></div>
+            <div className="flex justify-between gap-3"><dt>Domingos e feriados</dt><dd>Fechado</dd></div>
+          </dl>
+          <p className="mt-3 text-sm text-neutral-300">Confirme alterações de expediente e disponibilidade. Não é uma informação de abertura ou vaga em tempo real.</p>
+          <a href="https://maps.app.goo.gl/75ZjiqbsPe9QWrPs7" target="_blank" rel="noopener noreferrer" className="mt-3 inline-flex min-h-11 items-center text-amber-400 underline font-bold">Ver perfil e localização no Google Maps</a>
+        </div>
+        <h3 className="text-2xl font-bold text-white mt-8 mb-4">Fotos reais para reconhecer a Carplus</h3>
+        <div className="grid gap-4 sm:grid-cols-3">
+          {NAVIGATION_PHOTOS.map(img => (
+            <button type="button" key={img.src} aria-label={'Ampliar: ' + img.alt} onClick={() => { setPhoto(img); galleryDialog.current?.showModal(); }} className="group overflow-hidden rounded-xl border border-neutral-700 bg-neutral-950 text-left text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber-400">
+              <img src={img.src} alt={img.alt} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover motion-safe:transition-transform motion-safe:group-hover:scale-105" />
+              <span className="block p-3 text-sm font-medium">{img.caption}</span>
+            </button>
+          ))}
+        </div>
+        <dialog ref={galleryDialog} aria-labelledby="foto-carplus-titulo" className="m-auto max-h-[90vh] max-w-[92vw] w-[52rem] overflow-auto rounded-xl bg-neutral-950 text-white p-4 backdrop:bg-black/80">
+          <div className="flex items-center justify-between gap-4 pb-3">
+            <h3 id="foto-carplus-titulo" className="font-bold">{photo.alt}</h3>
+            <button type="button" autoFocus onClick={() => galleryDialog.current?.close()} className="min-h-11 min-w-11 border border-neutral-500 rounded-lg flex items-center justify-center" aria-label="Fechar foto"><X aria-hidden="true" /></button>
+          </div>
+          <img src={photo.src} alt={photo.alt} className="w-full max-h-[65vh] object-contain rounded-lg" />
+          <p className="mt-3">{photo.caption}</p>
+        </dialog>
+        <nav aria-label="Outros guias de localização" className="mt-7 flex flex-col gap-3 text-amber-400 font-bold sm:flex-row sm:flex-wrap">
+          <Link className="underline min-h-11 flex items-center" to={today ? '/centro-automotivo-perto-de-mim' : '/auto-center-aberto-hoje-curitiba'}>{today ? 'Auto center perto de mim: consulte a rota' : 'Auto center aberto hoje: consulte os horários'}</Link>
+          <Link className="underline min-h-11 flex items-center" to="/como-chegar">Endereço e rotas</Link>
+          <Link className="underline min-h-11 flex items-center" to="/servicos">Ver todos os serviços da oficina</Link>
+        </nav>
+      </div>
+    </section>
+  );
+}
 
 const ICONS: Record<IconKey, LucideIcon> = {
   clock: Clock,
@@ -48,6 +106,8 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
   const ogImageFull = `${BASE_URL}${page.heroImage}`;
   const whatsappHref = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(page.whatsappMessage)}`;
   const isPertoDeMim = page.slug === 'centro-automotivo-perto-de-mim';
+  const isToday = page.slug === 'auto-center-aberto-hoje-curitiba';
+  const isNavigation = isPertoDeMim || isToday;
 
   const schemaFaq = generateFaqSchema(page.faq);
   const schemaBreadcrumb = generateBreadcrumbSchema([
@@ -60,8 +120,13 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
     description: page.metaDescription,
     canonical,
     ogImage: ogImageFull,
+    ...(isNavigation ? { ogImageWidth: 1200, ogImageHeight: 801 } : {}),
     keywords: page.keywords,
-    schemaJSON: [schemaFaq, schemaBreadcrumb],
+    schemaJSON: isNavigation ? [
+      schemaFaq, schemaBreadcrumb,
+      { '@context': 'https://schema.org', '@type': 'WebPage', '@id': canonical + '#webpage', url: canonical, name: page.metaTitle, description: page.metaDescription, inLanguage: 'pt-BR', isPartOf: { '@id': BASE_URL + '/#website' }, about: { '@id': BASE_URL + '/#localbusiness' }, primaryImageOfPage: { '@type': 'ImageObject', url: ogImageFull, caption: page.heroImageAlt } },
+      { '@context': 'https://schema.org', '@type': 'ImageGallery', '@id': canonical + '#galeria', name: 'Fotos da Carplus no Portão', image: NAVIGATION_PHOTOS.map(img => ({ '@type': 'ImageObject', contentUrl: BASE_URL + img.src, caption: img.alt, description: img.caption })) }
+    ] : [schemaFaq, schemaBreadcrumb],
   });
 
   return (
@@ -111,13 +176,13 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
 
             <div className="flex flex-col sm:flex-row gap-4">
               <a
-                href={whatsappHref}
+                href={isNavigation ? GOOGLE_ROUTE : whatsappHref}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-amber-500 hover:bg-amber-600 text-black font-bold px-8 py-4 rounded-xl transition-all hover:scale-105"
               >
-                <MessageCircle size={20} aria-hidden="true" />
-                Falar no WhatsApp
+                {isNavigation ? <Navigation size={20} aria-hidden="true" /> : <MessageCircle size={20} aria-hidden="true" />}
+                {isNavigation ? "Traçar rota no GPS" : "Falar no WhatsApp"}
               </a>
               <a
                 href={whatsappHref}
@@ -125,7 +190,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 bg-white/10 hover:bg-white/20 text-white font-bold px-8 py-4 rounded-xl border border-white/20 transition-all"
               >
-                Solicitar Orçamento
+                {isNavigation ? "Confirmar atendimento" : "Solicitar Orçamento"}
                 <ChevronRight size={20} aria-hidden="true" />
               </a>
             </div>
@@ -139,7 +204,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
                 <Phone className="w-6 h-6 text-amber-500 mb-2" aria-hidden="true" />
-                <p className="text-white font-medium text-sm">{PHONE_DISPLAY}</p>
+                <a href="tel:+554130827282" className="text-white font-medium text-sm underline">{PHONE_DISPLAY}</a>
                 <p className="text-neutral-400 text-sm">WhatsApp disponível</p>
               </div>
               <div className="bg-white/10 backdrop-blur-sm rounded-xl p-4 border border-white/10">
@@ -151,6 +216,8 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
           </motion.div>
         </div>
       </section>
+
+      {isNavigation && <NavigationHub today={isToday} whatsappHref={whatsappHref} />}
 
       {/* Aviso comparativo (páginas alternativa-*) */}
       {page.comparativeNotice && (
@@ -172,7 +239,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
               Por que escolher a <span className="text-amber-500">Carplus</span>
             </h2>
             <p className="text-neutral-400 max-w-2xl mx-auto">
-              Atendimento rápido, profissionais qualificados e garantia em tudo o que fazemos.
+              {isNavigation ? 'Informações para planejar a visita e confirmar o serviço.' : 'Atendimento rápido, profissionais qualificados e garantia em tudo o que fazemos.'}
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -207,7 +274,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
               Serviços do Centro Automotivo
             </h2>
             <p className="text-neutral-400 max-w-2xl mx-auto">
-              Tudo o que o seu veículo precisa em um só lugar, com tecnologia e garantia.
+              {isNavigation ? 'Pneus e manutenção no Portão; consulte as opções conforme o veículo.' : 'Tudo o que o seu veículo precisa em um só lugar, com tecnologia e garantia.'}
             </p>
           </div>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
@@ -294,7 +361,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
       </section>
 
       {/* Depoimentos */}
-      <section className="py-20 bg-neutral-900">
+      {!isNavigation && <section className="py-20 bg-neutral-900">
         <div className="container mx-auto px-4">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 text-balance">
@@ -333,30 +400,7 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
             ))}
           </div>
         </div>
-      </section>
-
-      {/* Mapa (apenas perto-de-mim) */}
-      {isPertoDeMim && (
-        <section className="py-20 bg-neutral-950">
-          <div className="container mx-auto px-4">
-            <div className="text-center mb-10">
-              <h2 className="text-3xl md:text-4xl font-bold text-white mb-4 text-balance">Como Chegar</h2>
-              <p className="text-neutral-400 max-w-2xl mx-auto">{ADDRESS_FULL}</p>
-            </div>
-            <div className="max-w-4xl mx-auto rounded-2xl overflow-hidden border border-neutral-800">
-              <iframe
-                title="Mapa da localização do Centro Automotivo Carplus em Curitiba"
-                src={MAPS_EMBED}
-                width="100%"
-                height="420"
-                style={{ border: 0 }}
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-              />
-            </div>
-          </div>
-        </section>
-      )}
+      </section>}
 
       {/* FAQ */}
       <section className="py-20 bg-neutral-900">
@@ -366,7 +410,12 @@ export default function CentroAutomotivoSeoPage({ slug }: Props) {
             <p className="text-neutral-400 max-w-2xl mx-auto">Tire suas dúvidas sobre o nosso centro automotivo.</p>
           </div>
           <div className="max-w-3xl mx-auto space-y-4">
-            {page.faq.map((item, i) => (
+            {isNavigation ? page.faq.map((item) => (
+              <details key={item.question} className="bg-neutral-800/50 rounded-xl border border-neutral-700/50 p-5 text-white">
+                <summary className="cursor-pointer font-bold min-h-11 flex items-center">{item.question}</summary>
+                <p className="text-neutral-300 leading-relaxed mt-3">{item.answer}</p>
+              </details>
+            )) : page.faq.map((item, i) => (
               <div key={i} className="bg-neutral-800/50 rounded-xl border border-neutral-700/50 overflow-hidden">
                 <button
                   className="w-full flex items-center justify-between p-6 text-left"

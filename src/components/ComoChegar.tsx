@@ -91,6 +91,11 @@ export default function ComoChegar() {
         </div>
       </section>
 
+      <nav aria-label="Guias de auto center e horário" className="mx-auto max-w-4xl px-4 py-5 flex flex-wrap gap-3">
+        <Link to="/centro-automotivo-perto-de-mim" className="min-h-12 inline-flex items-center gap-2 rounded-xl border border-neutral-300 px-4 py-2 font-bold text-neutral-900 underline"><Navigation size={18} aria-hidden="true" />Auto center perto de mim: rota GPS</Link>
+        <Link to="/auto-center-aberto-hoje-curitiba" className="min-h-12 inline-flex items-center gap-2 rounded-xl border border-neutral-300 px-4 py-2 font-bold text-neutral-900 underline"><Clock size={18} aria-hidden="true" />Auto center aberto hoje: horários</Link>
+      </nav>
+
       {/* Barra de Confiança padronizada */}
       <TrustBar variant="light" />
 
