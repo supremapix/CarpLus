@@ -10,6 +10,202 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "correia-de-acessorios-serpentina-quando-trocar-curitiba",
+  "title": "Correia de acessórios (serpentina/poly-V): o que ela toca, sinais de desgaste e por que ela não é a correia dentada",
+  "description": "Resposta direta: a correia de acessórios — também chamada de serpentina ou poly-V — é a correia externa que toca alternador, bomba da direção, compressor do ar-condicionado e, em alguns motores, a bomba d'água. Chiado ao ligar, rachaduras, direção pesada e bateria descarregando são sinais de desgaste. Veja a diferença para a correia dentada e quando trocar em Curitiba.",
+  "category": "Motor e manutenção",
+  "publishedAt": "2026-12-27",
+  "image": "/images/blog/correia-acessorios-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus verificando a correia de acessórios no compartimento do motor, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: a correia de acessórios toca os periféricos do motor — se ela arrebenta, o carro para",
+      "paragraphs": [
+        "A correia de acessórios, também chamada de correia serpentina ou poly-V, é a correia longa e externa, visível no compartimento do motor, que recebe o giro do virabrequim e toca os periféricos: alternador (que carrega a bateria), bomba da direção hidráulica, compressor do ar-condicionado e, em alguns motores, também a bomba d'água. Nos motores atuais, uma única correia serpenteia por todas essas polias — daí o nome serpentina.",
+        "Ela é diferente da correia dentada: a dentada fica protegida por capa, sincroniza o comando de válvulas com o virabrequim e a sua quebra pode danificar o motor por dentro. A de acessórios não sincroniza nada — mas, se arrebentar, o carro perde na hora direção assistida, ar-condicionado e carga da bateria (e o arrefecimento, nos motores em que ela toca a bomba d'água). É peça de desgaste com troca preventiva prevista no plano de manutenção."
+      ]
+    },
+    {
+      "heading": "Sinais de desgaste: chiado, rachaduras, brilho e direção pesada",
+      "paragraphs": [
+        "O sinal mais conhecido é o chiado ou assobio ao ligar o motor frio, ao esterçar até o fim ou ao ligar o ar-condicionado: é a correia patinando sobre a polia, por desgaste, perda de tensão ou contaminação com óleo e fluido. Chiado que some depois que o motor esquenta também conta — é o estágio inicial do mesmo problema.",
+        "Na inspeção visual, os sinais são rachaduras e ressecamento na parte estriada, fios ou pedaços faltando nas bordas, superfície brilhante e 'vidrada' e folga excessiva. Sintomas no uso completam o quadro: direção que pesa de repente, ar-condicionado que para de gelar com o motor em marcha lenta e luz da bateria acendendo (alternador sem giro) podem ser a correia — ou o tensor dela — falhando, e não defeito no componente que parou."
+      ]
+    },
+    {
+      "heading": "Tensor e polias: trocar só a correia pode não resolver",
+      "paragraphs": [
+        "A tensão da correia é mantida por um tensor, automático na maioria dos motores atuais, e o conjunto passa por polias guias. Tensor com mola cansada ou rolamento ruidoso e polia com folga fazem a correia nova chiar, patinar e desgastar em pouco tempo — por isso a troca correta avalia o conjunto inteiro: correia, tensor e polias.",
+        "Rolamento de polia ou de periférico travando também arrebenta correia nova em poucos dias. Se a correia arrebentou ou saiu do lugar, a pergunta certa não é só 'qual correia vai no lugar', e sim 'o que fez ela sair': alinhar as polias, testar cada rolamento à mão e conferir vazamentos de óleo ou fluido sobre a correia fazem parte do serviço."
+      ]
+    },
+    {
+      "heading": "O que acontece se a correia de acessórios arrebentar rodando",
+      "paragraphs": [
+        "Com a correia rompida, a direção hidráulica fica pesada de imediato (o carro continua dirigível, mas exige força bem maior no volante), o ar-condicionado para, a luz da bateria acende e a bateria passa a alimentar sozinha toda a parte elétrica — em poucos quilômetros ela descarrega e o motor apaga. Nos motores em que a correia toca a bomba d'água, soma-se o risco mais sério: sem circulação, o motor superaquece em minutos.",
+        "A conduta é parar em local seguro assim que possível, sem insistir em 'chegar em casa': rodar sem carga de bateria termina em pane elétrica, e rodar superaquecendo pode transformar a troca de uma correia em reparo de cabeçote. Pedaços da correia rompida também podem enroscar em outras partes do cofre — mais um motivo para não continuar rodando."
+      ]
+    },
+    {
+      "heading": "Quando trocar: manual, inspeção a cada revisão e troca junto com a dentada",
+      "paragraphs": [
+        "O intervalo de troca está no plano de manutenção do manual de cada veículo e varia por modelo e motorização. Independentemente do número, a correia deve ser inspecionada visualmente a cada revisão: rachadura, ressecamento ou contaminação com óleo antecipam a troca, mesmo antes do prazo — óleo e fluido de direção vazando sobre a correia degradam a borracha e são causa frequente de chiado e rompimento precoce.",
+        "Um momento prático para avaliar o conjunto é a troca da correia dentada, quando o mecânico já está trabalhando na frente do motor: conferir tensor, polias e a correia de acessórios na mesma intervenção evita pagar duas vezes pela mesma desmontagem parcial. O que não existe é 'correia vitalícia': borracha envelhece com calor e tempo, mesmo em carro que roda pouco."
+      ]
+    },
+    {
+      "heading": "Correia de acessórios no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro está chiando ao ligar, a direção pesou ou a luz da bateria acendeu, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: correia de acessórios — sinais e troca",
+      "url": "https://guiadoauto.com.br/correia-de-acessorios/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Troca de correia dentada na Carplus",
+      "href": "/servico/troca-de-correia-dentada"
+    },
+    {
+      "label": "Reparo elétrico na Carplus",
+      "href": "/servico/reparo-eletrico"
+    },
+    {
+      "label": "Manutenção de ar-condicionado na Carplus",
+      "href": "/servico/manutencao-de-ar-condicionado"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Correia de acessórios e correia dentada são a mesma peça?",
+      "answer": "Não. A dentada fica protegida por capa e sincroniza o comando de válvulas com o virabrequim — se quebra, pode danificar o motor por dentro. A de acessórios é externa e visível, e toca alternador, direção, ar-condicionado e, em alguns motores, a bomba d'água. As duas têm troca preventiva, em intervalos definidos pelo manual."
+    },
+    {
+      "question": "Chiado ao ligar o carro de manhã é sempre a correia?",
+      "answer": "É a causa mais comum: correia desgastada, tensor com pouca pressão ou contaminação com óleo fazem a correia patinar na polia, principalmente a frio. Mas rolamento de polia ou de periférico também chia — a inspeção identifica se é a correia, o tensor ou um rolamento."
+    },
+    {
+      "question": "Posso continuar rodando se a correia de acessórios arrebentar?",
+      "answer": "Não é recomendado. A direção fica pesada, a bateria descarrega em poucos quilômetros e o motor apaga; nos motores em que a correia toca a bomba d'água, o motor superaquece em minutos. Pare em local seguro e procure atendimento."
+    },
+    {
+      "question": "Ao trocar a correia precisa trocar o tensor também?",
+      "answer": "Precisa avaliar o conjunto. Tensor com mola cansada ou rolamento ruidoso faz a correia nova chiar e desgastar rápido. Na troca, correia, tensor e polias são inspecionados e substituídos conforme o estado de cada um."
+    }
+  ],
+  "video": {
+    "id": "_psm6rgS4yQ",
+    "title": "Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus",
+    "caption": "Revisão preventiva em dia evita pane na estrada — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "junta-homocinetica-estalo-ao-virar-sinais-curitiba",
+  "title": "Junta homocinética: estalo ao virar e acelerar, coifa rasgada e o risco de rodar com a junta no fim",
+  "description": "Resposta direta: estalo ritmado ('tec-tec-tec') ao virar o volante e acelerar, que aumenta com o ângulo da curva, é o sintoma clássico da junta homocinética externa desgastada; coifa de borracha rasgada é a causa mais comum, porque perde a graxa e entra sujeira. Veja os sinais, o que é junta fixa e deslizante e quando parar em Curitiba.",
+  "category": "Transmissão e suspensão",
+  "publishedAt": "2026-12-27",
+  "image": "/images/blog/homocinetica-carplus.jpg",
+  "imageAlt": "Roda e conjunto de transmissão de carro em inspeção na Carplus, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: estalo ao virar e acelerar é a assinatura da junta homocinética",
+      "paragraphs": [
+        "A junta homocinética é a articulação que transmite o giro do câmbio para as rodas dianteiras permitindo que elas estercem e acompanhem o sobe e desce da suspensão sem trancos. O sintoma clássico de desgaste é o estalo ritmado — 'tec-tec-tec' que acompanha a velocidade da roda — ao virar o volante e acelerar ao mesmo tempo, como ao sair de uma vaga, fazer uma conversão fechada ou uma rotatória. Quanto mais fechada a curva e mais aceleração, mais alto o estalo.",
+        "Em linha reta e sem acelerar, a junta gasta costuma ficar silenciosa — é justamente essa combinação (curva + tração) que separa o estalo da homocinética de outros ruídos de suspensão. Identificar de qual lado vem é simples de testar: o estalo aparece mais na curva para o lado oposto ao da junta desgastada, quando ela trabalha com mais ângulo e carga."
+      ]
+    },
+    {
+      "heading": "Coifa rasgada: a causa número um do desgaste prematuro",
+      "paragraphs": [
+        "A junta trabalha banhada em graxa especial, protegida por uma coifa de borracha sanfonada. Quando a coifa rasga — por idade, ressecamento ou impacto —, a graxa é centrifugada para fora e entram água e sujeira: a mistura vira uma pasta abrasiva que destrói as esferas e as pistas da junta em pouco tempo. Graxa espalhada por dentro da roda e da caixa de roda é o sinal visível de coifa rompida.",
+        "Por isso, coifa rasgada descoberta na revisão, antes de qualquer estalo, tem conserto barato e preserva a junta: limpa-se, troca-se a coifa e renova-se a graxa. Depois que o estalo começou, o desgaste interno já aconteceu e trocar só a coifa não devolve as folgas — a junta precisa ser substituída. Coifa é item de inspeção visual a cada revisão e a cada troca de óleo."
+      ]
+    },
+    {
+      "heading": "Junta externa (fixa) e junta interna (deslizante): sintomas diferentes",
+      "paragraphs": [
+        "Na maioria dos carros de tração dianteira há duas juntas por semieixo: a externa, junto à roda, que articula com o esterçamento — é a do estalo em curva —, e a interna, junto ao câmbio, do tipo deslizante, que absorve a variação de comprimento do semieixo quando a suspensão se move.",
+        "A junta interna desgastada dá sintomas diferentes: vibração ao acelerar em linha reta, principalmente entre 40 e 80 km/h, que some ao tirar o pé do acelerador, e tranco ou 'soco' ao engatar a marcha e sair. Vibração sob aceleração também pode ser semieixo empenado ou tulipa gasta — o diagnóstico diferencia junta, tulipa e semieixo antes da troca."
+      ]
+    },
+    {
+      "heading": "O risco de adiar: do estalo à perda de tração",
+      "paragraphs": [
+        "A junta com folga piora progressivamente: o estalo que só aparecia em curva fechada passa a surgir em curvas leves e, no estágio final, a junta pode travar ou se desmontar — e o carro perde a tração naquela roda, parando onde estiver. Não é defeito que 'estabiliza': cada quilômetro com sujeira dentro da junta aumenta a folga.",
+        "Há também o efeito vizinho: a vibração e os trancos da junta gasta castigam retentores do câmbio (com vazamento de óleo), rolamento de roda e os próprios pneus. Estalo novo em manobra é problema de agendamento próximo, não de próxima revisão daqui a meses."
+      ]
+    },
+    {
+      "heading": "Diagnóstico: teste de manobra, inspeção da coifa e folga do semieixo",
+      "paragraphs": [
+        "O diagnóstico combina o teste dinâmico — manobras em curva fechada acelerando, para um lado e para o outro, para localizar a junta — com a inspeção no elevador: estado das coifas, presença de graxa vazada, folga axial e radial do semieixo e sinais de vazamento nos retentores do câmbio.",
+        "Confirmada a junta desgastada, a substituição usa junta nova com coifa e graxa novas, e a geometria deve ser conferida se algum componente de suspensão ou direção tiver sido desmontado. Se a coifa rasgou mas a junta ainda não estala nem tem folga, a troca preventiva da coifa com graxa nova preserva a peça original — decisão que só a inspeção, junta por junta, permite tomar com segurança."
+      ]
+    },
+    {
+      "heading": "Junta homocinética no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro estala ao virar e acelerar, vibra ao acelerar em linha reta ou apareceu graxa dentro da roda, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: junta homocinética — estalos, coifa e troca",
+      "url": "https://guiadoauto.com.br/junta-homocinetica/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Suspensão e direção na Carplus",
+      "href": "/servico/suspensao-direcao"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Estalo ao virar e acelerar é sempre junta homocinética?",
+      "answer": "É a causa mais clássica: estalo ritmado que acompanha a velocidade da roda, aparece em curva com aceleração e some em linha reta. Mas pivôs, terminais e rolamento do coxim também estalam — o teste de manobra e a inspeção das coifas e folgas confirmam a origem."
+    },
+    {
+      "question": "Coifa rasgada sem estalo precisa trocar a junta?",
+      "answer": "Geralmente não: se a junta ainda não tem folga nem estalo, trocar a coifa, limpar e renovar a graxa preserva a peça. Depois que o estalo começa, o desgaste interno já ocorreu e a solução passa a ser a substituição da junta."
+    },
+    {
+      "question": "Posso continuar rodando com a homocinética estalando?",
+      "answer": "Por pouco tempo e sem adiar: a folga aumenta progressivamente e, no estágio final, a junta pode travar ou se desmontar e o carro perde a tração. Agende a inspeção nos próximos dias e evite manobras fechadas com aceleração forte até lá."
+    },
+    {
+      "question": "Vibração ao acelerar em linha reta pode ser homocinética?",
+      "answer": "Sim — da junta interna (deslizante) ou da tulipa do câmbio: vibra sob aceleração, tipicamente entre 40 e 80 km/h, e some ao aliviar o acelerador. O diagnóstico diferencia junta interna, semieixo e rolamento antes de trocar qualquer peça."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "barulhos-na-suspensao-o-que-cada-ruido-indica-curitiba",
   "title": "Barulhos na suspensão: o que cada ruído indica — batida seca, rangido, estalo e toc-toc",
   "description": "Resposta direta: cada barulho da suspensão aponta para um componente — batida seca em buraco sugere amortecedor ou batente, rangido indica buchas ressecadas, estalo ao esterçar aponta para pivôs, terminais ou rolamento do coxim, e toc-toc em lombada é clássico de bieleta gasta. Veja o que cada ruído indica, o que não fazer e quando parar em Curitiba.",
