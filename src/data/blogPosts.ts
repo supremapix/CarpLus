@@ -10,6 +10,206 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "rolamento-de-roda-zumbido-quando-trocar-curitiba",
+  "title": "Rolamento de roda: zumbido ou ronco que muda em curva, folga na roda e a relação com pneu e alinhamento",
+  "description": "Resposta direta: zumbido ou ronco contínuo que cresce com a velocidade e muda de intensidade ao fazer curva — some ou alivia virando para um lado e aumenta para o outro — é o sintoma clássico do rolamento de roda desgastado. Veja como diferenciar de pneu e de alinhamento, o risco de rodar com folga e quando trocar em Curitiba.",
+  "category": "Suspensão e rodas",
+  "publishedAt": "2026-12-28",
+  "image": "/images/blog/rolamento-roda-carplus.jpg",
+  "imageAlt": "Roda de carro em inspeção de rolamento na Carplus, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: ronco que muda em curva aponta para o rolamento de roda",
+      "paragraphs": [
+        "O rolamento de roda é o conjunto que permite à roda girar livremente sobre o eixo, sustentando o peso do carro. Quando ele desgasta, o sintoma clássico é um zumbido ou ronco contínuo — parecido com o som de pneu fora de estrada ou de um avião distante — que começa discreto em velocidade de avenida, cresce conforme a velocidade aumenta e, principalmente, muda de intensidade ao fazer curva: ao virar para um lado o ronco alivia ou some, e ao virar para o outro ele aumenta.",
+        "Isso acontece porque, em curva, o peso do carro se transfere para as rodas do lado externo: a roda carregada força o rolamento defeituoso e o ruído cresce; a roda aliviada silencia. É essa combinação — ronco proporcional à velocidade, que muda em curva e não muda ao tirar o pé do acelerador — que separa o rolamento de outros ruídos de transmissão e de suspensão."
+      ]
+    },
+    {
+      "heading": "Rolamento, pneu ou alinhamento? Como diferenciar o ronco",
+      "paragraphs": [
+        "Pneu também ronca: pneu com desgaste irregular em escamas (serrilhado), pneu muito rodado ou de desenho agressivo produz ruído que acompanha a velocidade — mas ele não muda de forma tão nítida em curva e costuma mudar de tom conforme o tipo de asfalto. Se o ronco muda ao trocar de pista ou de rua, desconfie primeiro do pneu; se muda em curva no mesmo asfalto, desconfie do rolamento.",
+        "Desalinhamento, por si, não faz ronco: ele desgasta o pneu de forma irregular — e é esse desgaste que passa a roncar. Por isso rolamento e alinhamento se confundem: um pneu serrilhado por falta de geometria imita o sintoma. A inspeção levanta a roda, gira à mão sentindo aspereza e vibração no rolamento, confere folga e examina a banda de rodagem do pneu antes de condenar qualquer peça."
+      ]
+    },
+    {
+      "heading": "Folga na roda e outros sinais que acompanham o ronco",
+      "paragraphs": [
+        "Com o desgaste avançado, surge folga: com o carro no elevador, a roda balança quando forçada com as mãos na vertical e na horizontal, além do movimento normal da direção. Outros sinais que podem acompanhar são vibração leve no volante ou no assoalho em velocidade de estrada, aquecimento anormal do cubo após rodar e, nos carros com ABS, luz de ABS acendendo — o sensor de velocidade da roda lê o anel magnético que fica no próprio rolamento, e a folga gera leitura errada.",
+        "No início, porém, pode não haver folga nenhuma perceptível à mão — só o ronco. Rolamento moderno é unidade selada (cubo com rolamento integrado): não se desmonta, não se engraxa e não se 'aperta'; quando apresenta ruído ou folga, a solução é a substituição do conjunto daquela roda."
+      ]
+    },
+    {
+      "heading": "O risco de adiar: do ronco ao travamento da roda",
+      "paragraphs": [
+        "O rolamento com desgaste piora de forma progressiva e cada vez mais rápida: as esferas e as pistas internas vão se marcando, a folga aumenta e o calor gerado acelera a degradação da graxa interna. No estágio final, o rolamento pode travar ou se desintegrar — e uma roda que trava ou se solta em movimento é situação de perda de controle do veículo.",
+        "Mesmo antes desse extremo, rodar meses com o rolamento roncando cobra de outros componentes: a vibração e a folga castigam o pneu (desgaste irregular), o sensor do ABS e o próprio cubo. Ronco novo que muda em curva é problema de agendamento próximo, não de deixar para a próxima revisão anual."
+      ]
+    },
+    {
+      "heading": "Diagnóstico e troca: teste de curva, elevador e geometria depois",
+      "paragraphs": [
+        "O diagnóstico combina o teste de rodagem — ouvir o ronco em velocidade constante e em curvas suaves para os dois lados, para localizar a roda — com a inspeção no elevador: girar cada roda à mão sentindo aspereza, conferir folga e verificar o estado e o desgaste dos pneus, que podem ser causa ou consequência do problema.",
+        "Confirmado o rolamento, troca-se o conjunto da roda afetada (não é obrigatório trocar o par do mesmo eixo, a menos que o outro lado apresente os mesmos sinais) e confere-se a geometria do carro ao final se algum componente de suspensão ou direção tiver sido desmontado — e porque o alinhamento correto protege o pneu novo e o rolamento novo de desgaste precoce."
+      ]
+    },
+    {
+      "heading": "Rolamento de roda no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro está roncando em velocidade, o ruído muda em curva ou apareceu folga na roda, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: rolamento de roda — sinais e troca",
+      "url": "https://guiadoauto.com.br/rolamento-de-roda/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Suspensão e direção na Carplus",
+      "href": "/servico/suspensao-direcao"
+    },
+    {
+      "label": "Alinhamento 3D na Carplus",
+      "href": "/servico/alinhamento-3d"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Zumbido que muda em curva é sempre rolamento de roda?",
+      "answer": "É a causa mais clássica: o ronco cresce com a velocidade e muda quando o peso se transfere em curva. Mas pneu com desgaste serrilhado também ronca e pode imitar o sintoma — o teste de rodagem e a inspeção da roda no elevador diferenciam rolamento, pneu e geometria."
+    },
+    {
+      "question": "Rolamento de roda tem conserto ou só troca?",
+      "answer": "Nos carros atuais o rolamento é uma unidade selada integrada ao cubo: não se desmonta, não se engraxa e não se ajusta. Com ruído ou folga confirmados, a solução é substituir o conjunto daquela roda."
+    },
+    {
+      "question": "Precisa trocar os rolamentos dos dois lados juntos?",
+      "answer": "Não é obrigatório. Troca-se a roda com defeito confirmado; o outro lado só entra na troca se apresentar os mesmos sinais de ruído ou folga na inspeção."
+    },
+    {
+      "question": "Posso continuar rodando com o rolamento roncando?",
+      "answer": "Por pouco tempo e sem adiar: o desgaste acelera, surgem folga e vibração e, no estágio final, o rolamento pode travar. Agende a inspeção nos próximos dias ao perceber o ronco que muda em curva."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "coxim-do-motor-vibracao-sinais-quando-trocar-curitiba",
+  "title": "Coxim do motor: vibração em marcha lenta, tranco ao engatar e o que faz o coxim hidráulico",
+  "description": "Resposta direta: vibração excessiva em marcha lenta, sentida no volante, no banco e nos retrovisores, que diminui ao acelerar, e tranco ou 'soco' ao engatar a marcha ou ao tirar o pé do acelerador são os sintomas clássicos de coxim do motor rompido. Veja os tipos de coxim, o hidráulico, os sinais visuais e quando trocar em Curitiba.",
+  "category": "Motor e manutenção",
+  "publishedAt": "2026-12-28",
+  "image": "/images/blog/coxim-motor-carplus.jpg",
+  "imageAlt": "Mecânico da Carplus inspecionando o compartimento do motor e os coxins, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: vibração em marcha lenta que some ao acelerar aponta para o coxim",
+      "paragraphs": [
+        "Os coxins são os apoios que prendem o motor e o câmbio à carroceria, com uma parte de borracha (e, em muitos modelos, uma câmara hidráulica interna) que absorve a vibração natural do motor. Quando um coxim rasga, afunda ou perde o fluido interno, o motor passa a transmitir a vibração direto para a carroceria: o carro vibra parado em marcha lenta — no volante, no banco, nos retrovisores e até no painel — e a vibração diminui ou some ao acelerar, quando o motor se apoia de outro jeito.",
+        "O segundo sintoma clássico é o tranco: um 'soco' seco ao engatar o D ou a ré no câmbio automático, ao soltar a embreagem ou nas transições de acelera e desacelera. É o motor se deslocando mais do que deveria dentro do cofre, porque o apoio que deveria segurá-lo está rompido."
+      ]
+    },
+    {
+      "heading": "Coxim de borracha, coxim hidráulico e coxim do câmbio",
+      "paragraphs": [
+        "O coxim simples é um bloco de borracha vulcanizada entre suportes de metal: com anos de calor, óleo e esforço, a borracha resseca, trinca e rasga, e o suporte afunda — o motor fica visivelmente mais baixo ou torto de um lado. O coxim hidráulico, comum em carros médios e automáticos, tem uma câmara com fluido interno que amortece melhor a vibração em marcha lenta; quando ele vaza ou a membrana interna rompe, o sintoma aparece justamente parado, em lenta, e pode haver mancha de fluido sob o suporte.",
+        "Além dos coxins do motor (geralmente dois ou três), há o coxim do câmbio e, em muitos modelos, um coxim inferior tipo 'tirante' ou 'raquete', que limita o balanço do conjunto ao acelerar e frear o motor. Tranco ao engatar costuma envolver esse coxim inferior ou o do câmbio; vibração em lenta, os laterais do motor. A inspeção identifica qual — trocar todos sem diagnóstico é gasto desnecessário."
+      ]
+    },
+    {
+      "heading": "Sinais visuais e o que a vibração NÃO é",
+      "paragraphs": [
+        "Na inspeção visual e com o motor sendo forçado com segurança (freio acionado, engatando D e ré em carro automático), observa-se o deslocamento excessivo do motor, borracha trincada ou rasgada, suporte afundado, vazamento no coxim hidráulico e batida de metal com metal. Motor 'pulando' ao engatar é sinal forte de coxim rompido.",
+        "Mas nem toda vibração é coxim: marcha lenta irregular por velas, bobinas, injeção ou corpo de borboleta sujo também faz o carro vibrar parado — só que, nesse caso, o motor oscila a rotação e pode falhar, e a vibração acompanha a falha. Volante vibrando em velocidade, por sua vez, costuma ser balanceamento ou pneu. Separar vibração de motor desregulado, de coxim e de roda é o papel do diagnóstico antes da troca."
+      ]
+    },
+    {
+      "heading": "O que acontece se rodar com o coxim rompido",
+      "paragraphs": [
+        "Com um coxim rompido, os demais coxins passam a receber o esforço que não era deles e desgastam em cadeia — adiar a troca de um costuma virar a troca de dois ou três depois. O deslocamento excessivo do motor também força componentes vizinhos: mangueiras, chicotes, tubulações, escapamento e as juntas homocinéticas trabalham fora do ângulo previsto e desgastam mais rápido.",
+        "No limite, o tranco constante incomoda, a vibração se espalha pela carroceria e podem surgir ruídos de batida a cada saída e a cada troca de marcha. Coxim é peça de desgaste silenciosa até romper — por isso entra na inspeção visual das revisões, principalmente em carros com mais anos de uso."
+      ]
+    },
+    {
+      "heading": "Troca do coxim: peça correta, posição e torque",
+      "paragraphs": [
+        "A troca exige apoiar o motor com equipamento adequado, substituir o coxim defeituoso pelo modelo correto para aquele motor e câmbio (há variações por motorização no mesmo carro) e reapertar os suportes com o torque especificado. Coxim de qualidade inferior ou fora da especificação devolve a vibração em pouco tempo — é peça em que a especificação importa mais do que parece.",
+        "Depois da troca, a conferência é prática: marcha lenta sem vibração anormal na carroceria, engates sem tranco e motor sem deslocamento excessivo ao forçar. Se a vibração persistir, a investigação volta ao funcionamento do motor (ignição e injeção), porque coxim novo não corrige lenta irregular de motor desregulado."
+      ]
+    },
+    {
+      "heading": "Coxim do motor no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro vibra em marcha lenta, dá tranco ao engatar ou o motor parece solto ao acelerar, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e o sintoma percebido. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: coxim do motor — sinais e troca",
+      "url": "https://guiadoauto.com.br/coxim-do-motor/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Manutenção de motor na Carplus",
+      "href": "/servico/manutencao-motor"
+    },
+    {
+      "label": "Ajuste de motor na Carplus",
+      "href": "/servico/ajuste-de-motor"
+    },
+    {
+      "label": "Revisão geral na Carplus",
+      "href": "/servico/revisao-geral"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Vibração em marcha lenta é sempre coxim do motor?",
+      "answer": "Não. É o sintoma clássico do coxim rompido ou afundado, mas marcha lenta irregular por velas, bobinas ou injeção também vibra — nesse caso a rotação oscila e o motor pode falhar. A inspeção do deslocamento do motor e dos suportes diferencia as causas."
+    },
+    {
+      "question": "Tranco ao engatar o D ou a ré pode ser coxim?",
+      "answer": "Sim. Com o coxim do câmbio ou o coxim inferior (tirante) rompido, o conjunto motor/câmbio se desloca demais ao engatar e ao acelerar, produzindo o 'soco' seco. O teste forçando o motor com o freio acionado mostra o deslocamento."
+    },
+    {
+      "question": "Coxim hidráulico tem diferença do coxim comum?",
+      "answer": "Tem: ele possui uma câmara interna com fluido que amortece melhor a vibração em marcha lenta. Quando vaza ou a membrana rompe, a vibração aparece justamente com o carro parado em lenta, e pode haver mancha de fluido sob o suporte."
+    },
+    {
+      "question": "Precisa trocar todos os coxins de uma vez?",
+      "answer": "Não necessariamente. Troca-se o coxim com defeito confirmado; os demais são inspecionados. Mas rodar muito tempo com um rompido sobrecarrega os outros, que podem acabar precisando de troca em seguida."
+    }
+  ],
+  "video": {
+    "id": "_psm6rgS4yQ",
+    "title": "Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus",
+    "caption": "Revisão preventiva em dia evita desgaste em cadeia — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "correia-de-acessorios-serpentina-quando-trocar-curitiba",
   "title": "Correia de acessórios (serpentina/poly-V): o que ela toca, sinais de desgaste e por que ela não é a correia dentada",
   "description": "Resposta direta: a correia de acessórios — também chamada de serpentina ou poly-V — é a correia externa que toca alternador, bomba da direção, compressor do ar-condicionado e, em alguns motores, a bomba d'água. Chiado ao ligar, rachaduras, direção pesada e bateria descarregando são sinais de desgaste. Veja a diferença para a correia dentada e quando trocar em Curitiba.",
