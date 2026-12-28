@@ -421,7 +421,7 @@ export const SERVICE_CATEGORIES: Category[] = [
   },
   {
     id: "ar-condicionado",
-    name: "Ar-Condicionado",
+    name: "Higienização do Ar-Condicionado e Filtro de Cabine",
     icon: "Snowflake",
     emoji: "❄️",
     services: [
@@ -429,19 +429,19 @@ export const SERVICE_CATEGORIES: Category[] = [
         id: "higienizacao-ac",
         name: "Higienização de Ar-Condicionado",
         slug: "higienizacao-de-ar-condicionado",
-        shortDescription: "Eliminação de fungos, bactérias e odores. Limpeza de dutos, evaporador e filtro cabine. Ar saudável para toda a família.",
-        fullDescription: "A higienização do ar-condicionado elimina fungos, bactérias, ácaros e odores desagradáveis acumulados no sistema de climatização. Na Carplus, realizamos a limpeza completa dos dutos, evaporador e filtro cabine, além da aplicação de agente antimicrobiano. O resultado é ar fresco, limpo e saudável dentro do veículo, essencial especialmente para famílias com crianças e pessoas com alergias respiratórias.",
-        highlights: ["Elimina fungos, bactérias e ácaros", "Limpeza de dutos e evaporador", "Filtro cabine substituído", "Agente antimicrobiano"],
+        shortDescription: "Higienização do sistema de ar-condicionado para ajudar a reduzir odores. Troca de filtro de cabine sob consulta. Sem recarga de gás ou conserto.",
+        fullDescription: "A Carplus, no Portão, realiza higienização do sistema de ar-condicionado e troca do filtro de cabine, serviços distintos que podem ser solicitados juntos. A limpeza ajuda a reduzir odores e impurezas. Consulte o procedimento adequado, o valor e o prazo para seu veículo. Não fazemos recarga de gás, diagnóstico de refrigeração ou conserto do ar-condicionado.",
+        highlights: ["Higienização do sistema", "Cuidados com odores e impurezas", "Troca de filtro de cabine sob consulta", "Orçamento conforme o veículo"],
         estimatedTime: "Consulte a agenda e o prazo após avaliação",
         icon: "Wind"
       },
       {
         id: "manutencao-ac",
-        name: "Manutenção de Ar-Condicionado",
+        name: "Troca de Filtro de Cabine",
         slug: "manutencao-de-ar-condicionado",
-        shortDescription: "Carga de gás R-134a/R-1234yf, reparo de compressor, limpeza do condensador e evaporador, verificação de mangueiras.",
-        fullDescription: "A manutenção completa do ar-condicionado na Carplus inclui verificação de pressão e carga de gás refrigerante (R-134a ou R-1234yf), diagnóstico e reparo do compressor, limpeza do condensador e evaporador, verificação de mangueiras e conexões. Um ar-condicionado bem mantido resfria com eficiência, consome menos combustível e dura muito mais.",
-        highlights: ["Carga de gás R-134a e R-1234yf", "Reparo de compressor", "Limpeza do condensador", "Maior eficiência e economia"],
+        shortDescription: "Substituição do filtro de cabine (antipólen) do veículo. Serviço de ar-condicionado limitado à higienização e troca do filtro.",
+        fullDescription: "O filtro de cabine ajuda a reter poeira e outras impurezas do ar que entra no veículo. Na Carplus do Portão, consultamos o filtro compatível com o modelo e realizamos a substituição conforme o estado da peça e orientação do fabricante. A troca pode ser combinada com a higienização do sistema. Não realizamos recarga de gás, diagnóstico da refrigeração ou reparos no ar-condicionado.",
+        highlights: ["Filtro de cabine compatível", "Troca conforme o veículo", "Higienização sob consulta", "Orçamento antes do serviço"],
         estimatedTime: "Consulte a agenda e o prazo após avaliação",
         icon: "Snowflake"
       }

@@ -10,7 +10,7 @@ const FAQS = [
   { q: "A Carplus parcela a compra de pneus?", a: "Sim! Parcelamos pneus em até 10x sem juros no cartão de crédito. Aceitamos também débito, PIX e dinheiro. Para frotas em quantidade, temos condições especiais — consulte pelo WhatsApp: (41) 3082-7282." },
   { q: "Preciso agendar ou posso ir direto?", a: "Pode vir sem agendamento! Para serviços mais complexos como revisão completa ou suspensão, recomendamos ligar antes: (41) 3082-7282. Horário: Seg–Sex 8h–18h | Sáb 8h–12h." },
   { q: "A Carplus faz alinhamento 3D em Curitiba?", a: "Sim! Realizamos alinhamento computadorizado 3D, o método mais preciso disponível. Evita desgaste irregular dos pneus, melhora a estabilidade em curvas e reduz o consumo de combustível." },
-  { q: "Quais serviços a oficina da Carplus realiza?", a: "Somos uma oficina full service: troca de óleo, revisão, suspensão, freios, correia dentada, ar-condicionado, diagnóstico eletrônico com scanner, retífica de discos e conserto de rodas." },
+  { q: "Quais serviços a oficina da Carplus realiza?", a: "Somos uma oficina full service: troca de óleo, revisão, suspensão, freios, correia dentada, higienização do ar-condicionado e troca do filtro de cabine (sem recarga de gás e conserto do ar), diagnóstico eletrônico com scanner, retífica de discos e conserto de rodas." },
   { q: "Como pedir orçamento de pneus online?", a: "Envie mensagem pelo WhatsApp (41) 3082-7282 com: a medida do pneu (está na lateral do pneu atual, ex: 195/60R15), a marca de preferência e o modelo do carro. Respondemos rapidamente com opções e preços." },
 ];
 

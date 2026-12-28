@@ -85,7 +85,7 @@ export const NEIGHBORHOOD_SEO_CONTENT: Record<string, NeighborhoodSeoContent> = 
       'Alinhamento 3D para veículos executivos',
       'Troca de óleo com lubrificantes sintéticos',
       'Revisão pré-viagem com checklist completo',
-      'Manutenção de ar-condicionado automotivo'
+      'Higienização do ar-condicionado e troca do filtro de cabine'
     ],
     searchPhrases: [
       'loja de pneus Água Verde',
@@ -170,7 +170,7 @@ export const NEIGHBORHOOD_SEO_CONTENT: Record<string, NeighborhoodSeoContent> = 
       'Alinhamento 3D para veículos do dia a dia',
       'Troca de óleo com filtros de qualidade',
       'Revisão de freios e suspensão',
-      'Serviço de ar-condicionado automotivo'
+      'Higienização do ar-condicionado e troca do filtro de cabine'
     ],
     searchPhrases: [
       'pneus Parolin Curitiba',
@@ -1386,7 +1386,7 @@ export const NEIGHBORHOOD_SEO_CONTENT: Record<string, NeighborhoodSeoContent> = 
       'Alinhamento 3D de precisão',
       'Balanceamento computadorizado',
       'Troca de óleo sintético',
-      'Ar-condicionado automotivo'
+      'Higienização do ar-condicionado e troca do filtro de cabine'
     ],
     searchPhrases: [
       'pneus Cabral Curitiba',

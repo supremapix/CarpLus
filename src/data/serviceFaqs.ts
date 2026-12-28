@@ -159,18 +159,14 @@ export const SERVICE_FAQS: Record<string, FaqItem[]> = {
   ],
 
   'ar-condicionado': [
-    { pergunta: 'Por que meu ar-condicionado não gela mais?', resposta: 'As causas mais comuns são: falta de gás refrigerante (vazamento), filtro de cabine entupido, condensador sujo ou compressor com defeito. Na Carplus Portão fazemos diagnóstico completo para identificar a causa antes de qualquer reparo.' },
-    { pergunta: 'Com que frequência devo fazer manutenção no ar?', resposta: 'Recomendamos: higienização a cada 6 meses ou no início de cada estação, troca de filtro de cabine anual, verificação de gás anual. Em Curitiba, com alta umidade, a higienização é especialmente importante.' },
-    { pergunta: 'O que causa mau cheiro no ar-condicionado?', resposta: 'O mau cheiro é causado por fungos e bactérias que se proliferam no evaporador úmido. A solução é a higienização completa do sistema com produto bactericida. Em casos graves, na Carplus fazemos limpeza manual do evaporador.' },
-    { pergunta: 'Quanto custa carregar o ar-condicionado em Curitiba?', resposta: 'O valor da carga de gás depende da quantidade necessária e do tipo de gás (R134a ou R1234yf). Na Carplus Portão fazemos diagnóstico primeiro para verificar se há vazamento, evitando gastos desnecessários.' },
-    { pergunta: 'O que é gás R1234yf?', resposta: 'É o novo gás refrigerante ecológico obrigatório em carros a partir de 2017. Tem menor impacto ambiental mas custa mais que o R134a. Na Carplus Curitiba trabalhamos com os dois tipos de gás.' },
-    { pergunta: 'Meu ar-condicionado faz barulho, o que pode ser?', resposta: 'Barulhos podem indicar: correia do compressor gasta, compressor com defeito, ventilador do condensador com problema ou peças soltas. Na Carplus Portão diagnosticamos a origem do ruído antes do reparo.' },
-    { pergunta: 'O filtro de cabine é o mesmo que filtro de ar?', resposta: 'Não. O filtro de cabine (antipólen) filtra o ar que entra no habitáculo pelo ar-condicionado. O filtro de ar é do motor. Na Carplus Curitiba trocamos os dois com peças de qualidade.' },
-    { pergunta: 'Quanto tempo leva a higienização do ar?', resposta: 'O prazo depende da avaliação do veículo e da agenda da oficina; confirme com a equipe antes de se deslocar. Inclui aplicação de produto bactericida no sistema e limpeza das saídas de ar. Na Carplus Portão o carro sai com ar fresco e saudável.' },
-    { pergunta: 'Ar-condicionado gasta muito combustível?', resposta: 'O compressor consome em média 5-10% a mais de combustível quando ligado. Para economizar, use o ar na função recirculação quando possível. Na Carplus Curitiba verificamos se o sistema está funcionando eficientemente.' },
-    { pergunta: 'Posso ligar o ar-condicionado no inverno?', resposta: 'O prazo depende do modelo do veículo, da avaliação e da agenda da oficina. Informe os sintomas e o serviço desejado à equipe da unidade do Portão, em Curitiba, para consultar a disponibilidade e a estimativa antes de contratar.' },
-    { pergunta: 'Vocês reparam compressor de ar-condicionado?', resposta: 'Avaliamos caso a caso. Se viável, fazemos reparo. Caso contrário, indicamos troca. Na Carplus Curitiba trabalhamos com compressores novos e remanufaturados de qualidade, com garantia.' },
-    { pergunta: 'Como detectar vazamento no ar-condicionado?', resposta: 'Usamos gás traçador com corante UV e lâmpada especial que revela vazamentos invisíveis a olho nu. Na Carplus Portão esse diagnóstico preciso evita gastos com cargas de gás repetidas.' }
+    { pergunta: "Quais serviços de ar-condicionado a Carplus realiza?", resposta: "A Carplus realiza exclusivamente higienização do sistema de ar-condicionado e troca do filtro de cabine. Não realiza recarga de gás, diagnóstico ou reparo do sistema de refrigeração." },
+    { pergunta: "A Carplus faz carga de gás ou conserta o ar-condicionado?", resposta: "Não. Para falhas de refrigeração, vazamentos ou compressor, procure uma oficina especializada. Na Carplus fazemos somente higienização e troca do filtro de cabine." },
+    { pergunta: "O ar não está gelando. Higienização resolve?", resposta: "Não necessariamente. A limpeza e a troca de filtro não corrigem falhas do circuito de refrigeração. Procure uma oficina especializada se o ar sai quente." },
+    { pergunta: "O que fazer se o ar apresenta mau cheiro?", resposta: "Odor pode estar relacionado à sujeira ou umidade do sistema e ao filtro de cabine. Consulte a higienização e a troca do filtro na Carplus." },
+    { pergunta: "Quando trocar o filtro de cabine?", resposta: "Siga o manual do veículo e o estado do filtro. Poeira, pouca vazão ou odor podem indicar necessidade de troca." },
+    { pergunta: "Quanto custa o serviço?", resposta: "Informe modelo, ano e versão do veículo. A Carplus consulta o valor, a disponibilidade e o prazo da higienização ou troca de filtro." },
+    { pergunta: "O filtro de cabine é o mesmo que o filtro do motor?", resposta: "Não. O filtro de cabine filtra o ar do habitáculo; o filtro do motor atende à admissão de ar do motor." },
+    { pergunta: "Posso realizar os dois serviços juntos?", resposta: "Sim, consulte orçamento de higienização e troca do filtro de cabine, com os itens discriminados." }
   ],
 
   'cambagem-e-caster': [
@@ -274,7 +270,7 @@ export const SERVICE_FAQS: Record<string, FaqItem[]> = {
     { pergunta: 'A revisão inclui troca de óleo?', resposta: 'A revisão é a verificação do veículo. Troca de óleo é um serviço adicional que recomendamos junto. Na Carplus Curitiba fazemos pacote com desconto: revisão + troca de óleo + filtros.' },
     { pergunta: 'Vocês avisam o que precisa trocar antes de fazer?', resposta: 'Sempre! Após a verificação, apresentamos relatório e orçamento detalhado. Você decide o que quer fazer e aprova cada item. Na Carplus Portão nada é feito sem sua autorização.' },
     { pergunta: 'Posso fazer revisão antes de viajar?', resposta: 'Recomendamos fortemente! A revisão pré-viagem verifica itens críticos de segurança. Identificamos problemas antes que te deixem na estrada. Na Carplus Curitiba fazemos check-up completo para viagem.' },
-    { pergunta: 'A revisão verifica ar-condicionado?', resposta: 'Verificamos se o ar está gelando e funcionando. Diagnóstico completo do sistema (vazamentos, carga de gás) é serviço separado. Na Carplus Portão incluímos ambos se você preferir.' },
+    { pergunta: 'A revisão verifica ar-condicionado?', resposta: 'Para ar-condicionado, a Carplus realiza somente higienização e troca de filtro de cabine, sob consulta. Não oferecemos diagnóstico de refrigeração, recarga de gás ou reparos.' },
     { pergunta: 'Vocês fazem revisão de carros a diesel?', resposta: 'Sim! Atendemos veículos a diesel como Hilux, S10, Amarok, Ranger. Verificamos sistema de injeção diesel, turbo, filtro de partículas. Na Carplus Curitiba temos experiência com motores diesel.' }
   ],
 
@@ -339,33 +335,25 @@ export const SERVICE_FAQS: Record<string, FaqItem[]> = {
   ],
 
   'higienizacao-de-ar-condicionado': [
-    { pergunta: 'Por que meu ar-condicionado está com cheiro ruim?', resposta: 'O mau cheiro é causado por fungos e bactérias que se proliferam no evaporador úmido e escuro. Em Curitiba, com alta umidade, isso é comum. A higienização elimina esses microrganismos na Carplus.' },
-    { pergunta: 'Com que frequência devo higienizar o ar do carro?', resposta: 'Recomendamos higienização a cada 6 meses ou no início de cada estação (verão/inverno). Se houver cheiro ou alergias, pode ser necessário antes. Na Carplus Portão mantemos seu ar saudável.' },
-    { pergunta: 'Quanto custa higienizar o ar-condicionado em Curitiba?', resposta: 'A higienização na Carplus tem preço acessível e inclui aplicação de produto bactericida no evaporador e dutos. Valor promocional se feito junto com outros serviços.' },
-    { pergunta: 'A higienização inclui troca de filtro?', resposta: 'São serviços diferentes. A higienização trata fungos e bactérias. A troca de filtro é adicional (recomendada junto). Na Carplus Curitiba fazemos pacote com desconto para os dois.' },
-    { pergunta: 'Quanto tempo leva a higienização do ar?', resposta: 'O prazo depende da avaliação do veículo e da agenda da oficina; confirme com a equipe antes de se deslocar. O produto precisa agir e secar. Na Carplus Portão você pode aguardar na recepção com café e Wi-Fi.' },
-    { pergunta: 'Higienização resolve falta de ar gelado?', resposta: 'Não. Se o ar não está gelando, o problema é outro: falta de gás, compressor, condensador. A higienização trata apenas odor e microrganismos. Na Carplus Curitiba diagnosticamos a causa correta.' },
-    { pergunta: 'O produto de higienização é seguro?', resposta: 'Sim! Usamos produtos bactericidas automotivos certificados, seguros para pessoas e animais após a aplicação e secagem. Na Carplus Portão prezamos pela saúde dos ocupantes.' },
-    { pergunta: 'Posso higienizar o ar em casa?', resposta: 'Produtos de aerossol caseiros são superficiais. A higienização profissional aplica produto direto no evaporador, onde os fungos estão. Na Carplus Curitiba o resultado é muito mais efetivo.' },
-    { pergunta: 'Higienização evita alergias?', resposta: 'Ajuda muito! Remove fungos, bactérias e alérgenos do sistema. Para quem tem rinite ou asma, a higienização regular é especialmente importante. Na Carplus Portão cuidamos da sua saúde.' },
-    { pergunta: 'Por que o cheiro volta depois da higienização?', resposta: 'Se voltar rápido, pode haver acúmulo de água no sistema (dreno entupido) ou filtro muito sujo. Na Carplus Curitiba verificamos tudo para resultado duradouro.' },
-    { pergunta: 'Vocês higienizam ar de carro importado?', resposta: 'Sim! O processo é igual para todas as marcas. Na Carplus Portão atendemos nacionais e importados com o mesmo padrão de qualidade.' },
-    { pergunta: 'Dá para higienizar sem ligar o ar-condicionado?', resposta: 'O ideal é com o ar funcionando para o produto circular pelo sistema todo. Se o ar não está funcionando, a higienização fica limitada. Na Carplus Curitiba orientamos cada caso.' }
+    { pergunta: "O que é higienização do ar-condicionado?", resposta: "Limpeza do sistema para ajudar a reduzir sujeira e odores. Não é reparo de refrigeração ou recarga de gás." },
+    { pergunta: "Por que o ar apresenta cheiro ruim?", resposta: "Sujeira, umidade e filtro saturado podem contribuir. Consulte higiene do sistema e estado do filtro." },
+    { pergunta: "O filtro está incluído na higienização?", resposta: "São serviços distintos. Consulte a inclusão do filtro compatível no orçamento." },
+    { pergunta: "Higienização faz o ar gelar mais?", resposta: "Não substitui conserto de falta de refrigeração. A Carplus não realiza recarga de gás, diagnóstico de refrigeração nem reparo do sistema." },
+    { pergunta: "Quando higienizar?", resposta: "Considere o manual, o uso do veículo e os odores percebidos. Consulte a equipe." },
+    { pergunta: "Quanto custa higienizar no Portão?", resposta: "O valor e prazo são informados conforme modelo, ano e versão do veículo." },
+    { pergunta: "O cheiro pode voltar?", resposta: "Sim. O retorno depende da causa. Se persistir, procure avaliação especializada." },
+    { pergunta: "Pode fazer junto com a troca do filtro?", resposta: "Sim, consulte a compatibilidade e o orçamento dos dois serviços." }
   ],
 
   'manutencao-de-ar-condicionado': [
-    { pergunta: 'Por que meu ar-condicionado parou de gelar?', resposta: 'Causas comuns: falta de gás (vazamento), compressor com defeito, condensador sujo/entupido, ventoinha não funciona, sensor de temperatura ruim. Na Carplus Portão diagnosticamos antes de qualquer reparo.' },
-    { pergunta: 'Quanto custa carregar o gás do ar-condicionado?', resposta: 'O valor depende do tipo de gás (R134a ou R1234yf) e da quantidade necessária. Antes de carregar, verificamos se há vazamento para não gastar à toa. Na Carplus Curitiba fazemos teste de vazamento.' },
-    { pergunta: 'Como saber se o ar está com pouco gás?', resposta: 'Sinais: ar gela pouco ou demora para gelar, compressor liga e desliga muito rápido, ruído no compressor. Na Carplus Portão medimos a pressão do sistema para diagnóstico preciso.' },
-    { pergunta: 'Compressor de ar-condicionado tem conserto?', resposta: 'Alguns problemas como válvula ou embreagem podem ser reparados. Compressor travado ou com ruído interno geralmente requer troca. Na Carplus Curitiba avaliamos a melhor solução custo-benefício.' },
-    { pergunta: 'Quanto tempo leva para arrumar o ar-condicionado?', resposta: 'Depende do problema: carga de gás leva 1 hora, troca de compressor pode levar meio dia ou mais. Na Carplus Portão informamos prazo após diagnóstico.' },
-    { pergunta: 'Por que o ar-condicionado faz barulho?', resposta: 'Barulhos podem indicar: correia do compressor gasta, compressor com desgaste, ventoinha com folga, objetos no ventilador interno. Na Carplus Curitiba identificamos a origem do ruído.' },
-    { pergunta: 'Ar-condicionado gasta muito combustível?', resposta: 'O ar ligado aumenta consumo em 5-15% pois o compressor exige potência do motor. Em baixas velocidades, abrir vidro pode consumir mais que o ar. Na Carplus Portão mantemos seu ar eficiente.' },
-    { pergunta: 'O que é gás R1234yf?', resposta: 'É o novo gás ecológico obrigatório em carros a partir de 2017. Tem menor impacto ambiental mas custa mais que o R134a antigo. Na Carplus Curitiba trabalhamos com ambos os tipos.' },
-    { pergunta: 'Dá para converter ar de R134a para R1234yf?', resposta: 'Não é recomendado. Os sistemas são diferentes e a conversão não é homologada. Use sempre o gás especificado para seu veículo. Na Carplus Portão seguimos as especificações de fábrica.' },
-    { pergunta: 'Filtro de cabine afeta o ar-condicionado?', resposta: 'Muito! Filtro entupido reduz a vazão de ar e força o sistema. Recomendamos trocar anualmente ou quando sujo. Na Carplus Curitiba verificamos e trocamos.' },
-    { pergunta: 'Manutenção de ar-condicionado tem garantia?', resposta: 'Sim! Garantimos os serviços e peças utilizados na Carplus Curitiba. Carga de gás é garantida se não houver vazamento. Trabalhamos com qualidade e compromisso.' },
-    { pergunta: 'Por que o ar gela mais de um lado?', resposta: 'Pode ser problema no sistema de distribuição de ar (flaps, atuadores) ou no sensor de temperatura de cabine. Em carros com ar dual zone, cada lado tem controle. Na Carplus Portão diagnosticamos.' }
+    { pergunta: "O que é o filtro de cabine?", resposta: "É o filtro do ar que chega ao interior do veículo, também conhecido como filtro antipólen." },
+    { pergunta: "Quando vale a pena trocar o filtro?", resposta: "Siga o manual do veículo. Poeira e sujeira intensa ou ventilação reduzida podem indicar necessidade de troca." },
+    { pergunta: "O filtro de cabine é o mesmo do motor?", resposta: "Não. São peças com funções e locais distintos." },
+    { pergunta: "Como saber qual filtro é compatível?", resposta: "Informe modelo, ano e versão do veículo para consultar o filtro correto e disponibilidade." },
+    { pergunta: "Quanto custa trocar o filtro de cabine?", resposta: "Consulte o orçamento da peça e do serviço para seu veículo na Carplus Portão." },
+    { pergunta: "A troca resolve ar que não gela?", resposta: "Não necessariamente. Falhas de refrigeração devem ser avaliadas por profissional especializado; a Carplus não faz esse diagnóstico, recarga de gás ou conserto." },
+    { pergunta: "Dá para trocar o filtro e higienizar o sistema juntos?", resposta: "Sim. Consulte os dois serviços separadamente no orçamento." },
+    { pergunta: "Quais serviços de ar-condicionado a Carplus realiza?", resposta: "A Carplus realiza exclusivamente higienização do sistema de ar-condicionado e troca do filtro de cabine. Não realiza recarga de gás, diagnóstico ou reparo do sistema de refrigeração." }
   ],
 
   'reparo-eletrico': [

@@ -277,7 +277,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "href": "/servico/reparo-eletrico"
     },
     {
-      "label": "Manutenção de ar-condicionado na Carplus",
+      "label": "Troca de filtro de cabine na Carplus",
       "href": "/servico/manutencao-de-ar-condicionado"
     },
     {
@@ -940,7 +940,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "heading": "Bateria, iluminação, limpadores e ar-condicionado",
       "paragraphs": [
         "Bateria: a maioria das panes em viagem começa numa bateria que já vinha dando sinais (partida pesada, luzes fracas ao dar partida). O teste de carga e do sistema de recarga leva minutos e evita a pane no posto ou na praia. Iluminação: faróis, lanternas, setas, luz de freio e de ré — lâmpada queimada em estrada é risco e multa. Limpadores: palhetas ressecadas não limpam sob chuva de verão; a troca é barata e rápida.",
-        "Ar-condicionado: em viagem de verão, ele trabalha horas seguidas. Se gela pouco, tem odor ou faz ruído, a revisão antes da viagem verifica gás, filtro de cabine e funcionamento do eletroventilador — o mesmo ventilador que ajuda o arrefecimento do motor em trânsito parado. Conforto aqui também é segurança: motorista descansado e cabine ventilada rendem atenção na estrada."
+        "Ar-condicionado: antes de viajar, confira se a ventilação funciona e se há odores. A Carplus faz somente higienização do sistema e troca de filtro de cabine; em caso de falta de refrigeração, recarga de gás ou reparo, procure uma oficina especializada."
       ]
     },
     {
@@ -1000,7 +1000,7 @@ export const BLOG_POSTS: BlogPost[] = [
     },
     {
       "question": "A revisão de férias inclui ar-condicionado?",
-      "answer": "Inclui a verificação do sistema: eficiência de refrigeração, filtro de cabine, ruídos e o eletroventilador — que também participa do arrefecimento do motor em trânsito parado. Se o ar gela pouco, o diagnóstico aponta a causa antes da viagem."
+      "answer": "Para o ar-condicionado, a Carplus realiza somente higienização e troca do filtro de cabine, sob consulta. Falhas de refrigeração devem ser tratadas em oficina especializada."
     }
   ],
   "video": {
@@ -1516,53 +1516,43 @@ export const BLOG_POSTS: BlogPost[] = [
 },
 {
   "slug": "ar-condicionado-automotivo-nao-gela-causas-curitiba",
-  "title": "Ar-condicionado automotivo não gela: causas, diagnóstico e higienização",
-  "description": "Resposta direta: se o ar sai morno, o problema costuma estar no circuito de refrigeração — falta de gás por vazamento, compressor ou condensador; se sai fraco ou com cheiro, é filtro de cabine e higienização. Veja como diferenciar em Curitiba.",
+  "title": "Higienização do ar-condicionado e filtro de cabine em Curitiba: quando fazer",
+  "description": "Ar do carro com mau cheiro ou ventilação fraca? Saiba quando consultar higienização e troca do filtro de cabine na Carplus Portão. Não fazemos recarga de gás nem conserto.",
   "category": "Conforto e climatização",
   "publishedAt": "2026-12-16",
   "image": "/images/blog/ar-condicionado-automotivo-carplus.jpg",
   "imageAlt": "Mecânico da Carplus verificando o compartimento do motor com o capô aberto, no Portão, em Curitiba",
-  "readMinutes": 6,
+  "readMinutes": 3,
   "sections": [
     {
-      "heading": "Resposta direta: primeiro separe temperatura de vazão",
+      "heading": "O que a Carplus faz no ar-condicionado automotivo",
       "paragraphs": [
-        "Ar-condicionado que não gela tem dois grandes grupos de causa, e separar os dois economiza tempo e dinheiro. Se o ar sai com boa vazão, mas morno ou pouco gelado, o problema está no circuito de refrigeração: falta de gás refrigerante, compressor, condensador, válvulas ou controles. Se o ar sai gelado, mas fraco mesmo com o ventilador no máximo — ou com cheiro de mofo —, o problema está no caminho do ar: filtro de cabine saturado, sujeira no evaporador e nos dutos.",
-        "Essa distinção importa porque os serviços são diferentes: diagnóstico de refrigeração de um lado; troca do filtro de cabine e higienização do outro. Trocar gás em carro com filtro entupido, ou higienizar sistema que está vazando gás, não resolve o sintoma."
+        "A Carplus realiza exclusivamente higienização do sistema de ar-condicionado e troca do filtro de cabine. Não realiza recarga de gás, diagnóstico ou reparo do sistema de refrigeração.",
+        "Se o ar sai morno ou não resfria como antes, procure uma oficina especializada em refrigeração automotiva. A higienização e a troca do filtro não corrigem perda de gás, vazamentos ou defeitos do circuito."
       ]
     },
     {
-      "heading": "Falta de gás quase sempre significa vazamento",
+      "heading": "Diferença entre ventilação fraca e falta de refrigeração",
       "paragraphs": [
-        "O circuito do ar-condicionado é fechado: o gás refrigerante não acaba com o tempo nem evapora no uso normal. Se o nível baixou a ponto de o ar gelar pouco — ou parar de gelar aos poucos, ao longo de semanas —, há um vazamento em algum ponto: mangueiras e conexões envelhecidas, anéis de vedação ressecados, condensador furado por pedra, evaporador ou o próprio compressor.",
-        "Completar o gás sem localizar o vazamento é solução temporária: o gás novo escapa pelo mesmo ponto e o problema volta. O diagnóstico correto localiza o vazamento — por detector eletrônico, corante com luz ultravioleta ou teste de pressão —, corrige a causa e só então recarrega o sistema com o tipo e a quantidade de gás especificados para o veículo (R-134a ou R-1234yf, conforme a aplicação), junto do óleo lubrificante correto."
+        "Um filtro de cabine com sujeira pode reduzir a passagem de ar e contribuir para odores. A falta de ar frio, por outro lado, exige avaliação do sistema de refrigeração em local especializado. Se houver odor e ar quente juntos, não presuma que um único serviço resolverá ambos."
       ]
     },
     {
-      "heading": "Compressor, condensador e ventilação",
+      "heading": "Quando solicitar higienização",
       "paragraphs": [
-        "O compressor é quem pressuriza e faz o gás circular; se ele não aciona, aciona e desarma, ou comprime mal, o ar não gela. As causas vão de falha elétrica e sensores a desgaste interno — por isso o diagnóstico mede pressões e verifica o acionamento antes de condenar a peça.",
-        "O condensador, que fica na frente do radiador, precisa liberar o calor do sistema para o ar externo. Sujeira, folhas, insetos e aletas amassadas prejudicam essa troca e fazem o ar gelar menos, principalmente no trânsito parado. O eletroventilador também entra na conta: se ele não arma quando deve, a pressão sobe e o sistema pode até desligar por proteção. Um sintoma clássico é o ar que gela andando na estrada e perde força no anda e para."
+        "Se sentir cheiro desagradável ao ligar a ventilação, observe quando ocorre e consulte a higienização do sistema. O procedimento deve ser combinado conforme o veículo e pode ajudar a reduzir a sujeira e os odores. Não há garantia de que todo odor seja causado pelo sistema."
       ]
     },
     {
-      "heading": "Filtro de cabine, cheiro ruim e higienização",
+      "heading": "Troca do filtro de cabine (antipólen)",
       "paragraphs": [
-        "O filtro de cabine (antipólen) limpa o ar que entra no habitáculo — é diferente do filtro de ar do motor. Saturado, ele reduz a vazão, piora o desembaçamento dos vidros e pode gerar cheiro desagradável. A troca segue o plano de manutenção do fabricante do veículo e o estado encontrado na inspeção.",
-        "O cheiro de mofo ou pano molhado ao ligar o ar costuma vir de fungos e bactérias no evaporador, que trabalha úmido e escuro dentro da caixa de ar. A higienização completa trata evaporador e dutos com produto antimicrobiano, em geral junto com a troca do filtro de cabine. Se o ar gela bem mas incomoda pelo cheiro ou provoca espirros, é esse o caminho — não é gás."
+        "O filtro de cabine ajuda a reter partículas do ar que entra no veículo; não é o mesmo filtro de ar do motor. Siga a orientação do manual e o estado da peça para decidir a troca. Informe modelo, ano e versão do carro para consultar compatibilidade."
       ]
     },
     {
-      "heading": "Cuidados que prolongam a vida do sistema",
+      "heading": "Higienização e filtro de cabine no Portão, em Curitiba",
       "paragraphs": [
-        "Usar o ar-condicionado regularmente, inclusive no inverno por alguns minutos, ajuda a circular o óleo que lubrifica vedações e compressor. Em dias muito quentes, ventilar a cabine antes de ligar o ar no máximo reduz o esforço inicial do sistema. E qualquer perda progressiva de refrigeração merece diagnóstico cedo: rodar com pouco gás força o compressor, que trabalha com lubrificação deficiente.",
-        "Evite recargas repetidas sem diagnóstico e produtos milagrosos de vedação: além de não corrigirem a causa, podem contaminar o circuito e encarecer o reparo definitivo."
-      ]
-    },
-    {
-      "heading": "Ar-condicionado automotivo no Portão, em Curitiba",
-      "paragraphs": [
-        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o ar parou de gelar, está fraco ou com cheiro, chame no WhatsApp (41) 3082-7282 informando modelo, ano e versão do carro e descrevendo o sintoma: sai morno, sai fraco, cheira mal ou gela só andando. Conteúdo informativo: não substitui o diagnóstico presencial do sistema."
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, Curitiba. Peça pelo WhatsApp (41) 3082-7282 o orçamento de higienização ou troca do filtro de cabine, informando modelo, ano e versão. Se o seu problema é falta de refrigeração, procure uma empresa especializada."
       ]
     }
   ],
@@ -1574,7 +1564,7 @@ export const BLOG_POSTS: BlogPost[] = [
   ],
   "relatedLinks": [
     {
-      "label": "Manutenção de ar-condicionado na Carplus",
+      "label": "Troca de filtro de cabine na Carplus",
       "href": "/servico/manutencao-de-ar-condicionado"
     },
     {
@@ -1592,27 +1582,30 @@ export const BLOG_POSTS: BlogPost[] = [
   ],
   "faqs": [
     {
-      "question": "Ar-condicionado que não gela é sempre falta de gás?",
-      "answer": "Não. Falta de gás é causa frequente quando o ar sai morno, mas compressor, condensador sujo, eletroventilador, válvulas e controles também causam o sintoma. E se o ar sai fraco ou com cheiro, o problema costuma ser filtro de cabine e sujeira no evaporador."
+      "question": "Quais serviços de ar-condicionado a Carplus realiza?",
+      "answer": "A Carplus realiza exclusivamente higienização do sistema de ar-condicionado e troca do filtro de cabine. Não realiza recarga de gás, diagnóstico ou reparo do sistema de refrigeração."
     },
     {
-      "question": "O gás do ar-condicionado acaba com o tempo?",
-      "answer": "Não: o circuito é fechado e o gás não evapora no uso normal. Se o nível baixou, há vazamento em mangueiras, vedações, condensador, evaporador ou compressor — completar sem corrigir o vazamento só adia o problema."
+      "question": "A Carplus faz carga de gás ou conserta o ar-condicionado?",
+      "answer": "Não. Para falhas de refrigeração, vazamentos ou compressor, procure uma oficina especializada. Na Carplus fazemos somente higienização e troca do filtro de cabine."
     },
     {
-      "question": "Cheiro de mofo ao ligar o ar é problema de gás?",
-      "answer": "Não. Cheiro de mofo indica fungos e bactérias no evaporador úmido e filtro de cabine saturado. A solução é higienização do sistema com produto antimicrobiano, em geral junto com a troca do filtro de cabine."
+      "question": "O ar não está gelando. Higienização resolve?",
+      "answer": "Não necessariamente. A limpeza e a troca de filtro não corrigem falhas do circuito de refrigeração. Procure uma oficina especializada se o ar sai quente."
     },
     {
-      "question": "Por que o ar gela na estrada e perde força no trânsito?",
-      "answer": "Esse padrão aponta para troca de calor deficiente no condensador: sujeira, aletas amassadas ou eletroventilador que não arma direito. Andando, o vento ajuda; parado, a pressão sobe e o sistema rende menos ou desliga por proteção."
+      "question": "O que fazer se o ar apresenta mau cheiro?",
+      "answer": "Odor pode estar relacionado à sujeira ou umidade do sistema e ao filtro de cabine. Consulte a higienização e a troca do filtro na Carplus."
+    },
+    {
+      "question": "Quando trocar o filtro de cabine?",
+      "answer": "Siga o manual do veículo e o estado do filtro. Poeira, pouca vazão ou odor podem indicar necessidade de troca."
+    },
+    {
+      "question": "Quanto custa o serviço?",
+      "answer": "Informe modelo, ano e versão do veículo. A Carplus consulta o valor, a disponibilidade e o prazo da higienização ou troca de filtro."
     }
-  ],
-  "video": {
-    "id": "3DCLHYZjBnw",
-    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
-    "caption": "Diagnóstico antes do reparo na Carplus — vídeo do canal oficial Carplus Automotiva no YouTube."
-  }
+  ]
 },
 {
   "slug": "amortecedores-quando-trocar-sinais-curitiba",

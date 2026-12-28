@@ -503,32 +503,32 @@ export const SERVICE_ADVICE: Record<string, ServiceAdviceData> = {
     ]
   },
   "higienizacao-de-ar-condicionado": {
-    "signs": "Odor ao ligar a ventilação ou sujeira no sistema pode motivar inspeção do filtro e dos componentes acessíveis.",
-    "tip": "Não tente mascarar o odor com perfume; informe se há umidade ou retorno frequente do problema.",
-    "process": "A consulta define os pontos a inspecionar e o procedimento de limpeza, sem prometer eliminação de todos os agentes ou benefícios médicos.",
+    "signs": "Odores ao ligar a ventilação e sujeira acumulada no sistema justificam consultar a higienização do ar-condicionado e o estado do filtro.",
+    "tip": "Informe se o odor aparece ao ligar a ventilação e se o filtro de cabine foi trocado recentemente; não tente mascarar o cheiro com perfume.",
+    "process": "Consulte o orçamento da higienização do sistema para seu modelo; a troca de filtro é um item separado e não inclui diagnóstico ou conserto de refrigeração.",
     "questions": [
       {
-        "question": "Higienização faz o ar gelar mais?",
-        "answer": "Não substitui diagnóstico de refrigeração quando o sistema não resfria adequadamente."
+        "question": "Higienizar o sistema é o mesmo que recarregar o gás?",
+        "answer": "Não. A higienização ajuda a diminuir odores e sujeira; não corrige falhas de refrigeração. A Carplus não faz recarga de gás."
       },
       {
-        "question": "O filtro está incluído?",
-        "answer": "Confirme no orçamento a necessidade e o fornecimento do filtro, além do escopo da limpeza."
+        "question": "O filtro de cabine está incluído na higienização?",
+        "answer": "A troca é um serviço distinto; consulte no orçamento a necessidade, a disponibilidade da peça e o valor de cada procedimento."
       }
     ]
   },
   "manutencao-de-ar-condicionado": {
-    "signs": "Resfriamento reduzido, funcionamento intermitente ou ruído ao acionar o sistema precisam de avaliação.",
-    "tip": "Informe quando o problema aparece e se já houve recarga; não manipule o circuito refrigerante em casa.",
-    "process": "O diagnóstico deve considerar vazamentos e funcionamento dos componentes antes de indicar fluido ou reparo.",
+    "signs": "Ventilação fraca, poeira e odor podem estar associados a um filtro de cabine saturado; confirme o intervalo de troca indicado no manual.",
+    "tip": "Informe o modelo, ano e versão para consultar a peça compatível com o veículo e o valor de substituição antes de se deslocar.",
+    "process": "A Carplus troca o filtro de cabine e, se solicitado, realiza higienização do sistema; não oferece recarga de gás, conserto ou diagnóstico do circuito refrigerante.",
     "questions": [
       {
-        "question": "Basta completar o gás?",
-        "answer": "Não se deve presumir isso. A causa da perda ou da falta de refrigeração precisa ser investigada."
+        "question": "O filtro de cabine é o mesmo que o filtro do motor?",
+        "answer": "Não. O filtro de cabine filtra o ar que entra no interior do veículo, enquanto o filtro de ar do motor atua na admissão."
       },
       {
-        "question": "Qual gás meu carro usa?",
-        "answer": "A identificação deve seguir a etiqueta e a especificação do veículo; produtos não são escolhidos apenas por preço."
+        "question": "A troca do filtro resolve o ar que não gela?",
+        "answer": "Não necessariamente. Para falhas de refrigeração, procure uma oficina especializada. A Carplus realiza somente higienização e troca do filtro de cabine."
       }
     ]
   },
@@ -638,17 +638,17 @@ export const SERVICE_ADVICE: Record<string, ServiceAdviceData> = {
     ]
   },
   "ar-condicionado": {
-    "signs": "Mau cheiro, pouca ventilação e falta de refrigeração são queixas distintas, mesmo quando aparecem juntas.",
-    "tip": "Ao pedir atendimento, diga se o ar sai fraco, sai quente ou apresenta odor, e se o problema é contínuo.",
-    "process": "A triagem diferencia necessidade de limpeza, avaliação do filtro e diagnóstico de refrigeração para evitar contratar um procedimento inadequado.",
+    "signs": "Odor ao ligar a ventilação ou fluxo de ar reduzido podem indicar necessidade de higienização ou troca do filtro de cabine; ar quente exige outro tipo de atendimento.",
+    "tip": "Informe o modelo, ano e versão do carro e se percebeu odor ou ventilação reduzida; a equipe pode consultar os dois serviços que oferece.",
+    "process": "A Carplus realiza somente higienização do sistema e troca do filtro de cabine; não oferece diagnóstico de refrigeração, recarga de gás ou conserto.",
     "questions": [
       {
-        "question": "Higienização e manutenção são o mesmo serviço?",
-        "answer": "Não. A limpeza tem finalidade diferente da investigação de uma falha no resfriamento. Confirme o escopo necessário."
+        "question": "Quais serviços de ar-condicionado a Carplus realiza?",
+        "answer": "Somente higienização do sistema de ar-condicionado e troca do filtro de cabine, com valores e disponibilidade sob consulta."
       },
       {
-        "question": "Preciso autorizar recarga antes da avaliação?",
-        "answer": "Não presuma que a recarga é a solução. Solicite primeiro uma avaliação da causa e a proposta correspondente."
+        "question": "Se o ar não estiver gelando, a Carplus conserta?",
+        "answer": "Não. Procure uma oficina especializada em refrigeração automotiva; higienização e troca do filtro não corrigem defeitos do circuito."
       }
     ]
   },

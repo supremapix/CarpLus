@@ -23994,7 +23994,7 @@ export const SERVICES = [
   { id: 3, slug: 'troca-de-oleo', title: 'Troca de Óleo', icon: 'Droplets', description: 'Filtros e lubrificantes de primeira linha para todos os modelos.' },
   { id: 4, slug: 'scanner-automotivo', title: 'Scanner Automotivo', icon: 'Cpu', description: 'Diagnóstico eletrônico completo e reset de falhas do sistema.' },
   { id: 5, slug: 'suspensao-e-freios', title: 'Suspensão e Freios', icon: 'ShieldAlert', description: 'Revisão completa de amortecedores, pastilhas e discos.' },
-  { id: 6, slug: 'ar-condicionado', title: 'Ar-Condicionado', icon: 'Snowflake', description: 'Higienização e carga de gás para o máximo conforto térmico.' },
+  { id: 6, slug: 'ar-condicionado', title: 'Higienização do Ar-Condicionado e Filtro de Cabine', icon: 'Snowflake', description: 'Somente higienização do sistema e troca do filtro de cabine. Não fazemos recarga de gás nem conserto do ar-condicionado.' },
   { id: 7, slug: 'manutencao-motor', title: 'Manutenção Motor', icon: 'Wrench', description: 'Reparos mecânicos preventivos e corretivos especializados.' },
   { id: 8, slug: 'conserto-de-rodas', title: 'Conserto de Rodas', icon: 'Hammer', description: 'Recuperação e retífica de rodas de liga leve em Curitiba.' },
   { id: 9, slug: 'correia-dentada', title: 'Correia Dentada', icon: 'Link', description: 'Troca preventiva de correia dentada com peças originais e garantia.' },

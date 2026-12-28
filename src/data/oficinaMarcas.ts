@@ -983,7 +983,7 @@ export const OFICINA_MARCA_PAGES: OficinaMarcaPage[] = [
       { titulo: 'Injeção eletrônica', descricao: 'Diagnóstico e limpeza de bicos, correção de falhas de injeção e marcha lenta irregular.' },
       { titulo: 'Câmbio automático e manual', descricao: 'Troca de óleo de câmbio, reparo de embreagem e calibração de câmbios automatizados.' },
       { titulo: 'Reparo elétrico e bateria', descricao: 'Diagnóstico de módulos, chicotes, alternador, motor de partida e troca de bateria.' },
-      { titulo: 'Ar-condicionado', descricao: 'Higienização, recarga de gás e reparo do sistema de ar-condicionado automotivo.' },
+      { titulo: 'Higienização do ar-condicionado e filtro de cabine', descricao: 'Somente higienização do sistema e troca do filtro de cabine; não realizamos recarga de gás nem conserto.' },
     ],
     problemasComuns: [
       {
@@ -1018,7 +1018,7 @@ export const OFICINA_MARCA_PAGES: OficinaMarcaPage[] = [
       {
         titulo: 'Um centro automotivo completo em Curitiba',
         conteudo:
-          'Em vez de levar o carro a vários lugares diferentes, na Carplus você resolve revisão, mecânica, injeção, câmbio, freios, suspensão, elétrica, ar-condicionado e diagnóstico eletrônico no mesmo atendimento. Essa estrutura completa economiza seu tempo e garante que todos os sistemas do veículo sejam avaliados por uma equipe que conhece carros nacionais e importados. Somos referência em atendimento honesto e transparente na região.',
+          'Em vez de levar o carro a vários lugares diferentes, na Carplus você resolve revisão, mecânica, injeção, câmbio, freios, suspensão, elétrica, higienização do ar-condicionado, troca de filtro de cabine e diagnóstico eletrônico no mesmo atendimento. Essa estrutura completa economiza seu tempo e garante que todos os sistemas do veículo sejam avaliados por uma equipe que conhece carros nacionais e importados. Somos referência em atendimento honesto e transparente na região.',
       },
       {
         titulo: 'Diagnóstico computadorizado antes do orçamento',
@@ -1039,7 +1039,7 @@ export const OFICINA_MARCA_PAGES: OficinaMarcaPage[] = [
     faq: [
       { pergunta: 'Qual a melhor oficina mecânica em Curitiba?', resposta: `A Carplus é uma oficina no Portão, em Curitiba, com nota ${GOOGLE_REVIEW_SUMMARY.ratingDisplay} no Google (conferido em ${GOOGLE_REVIEW_SUMMARY.checkedDateDisplay}; ${GOOGLE_REVIEW_SUMMARY.count} avaliações), diagnóstico computadorizado e garantia conforme avaliação.` },
       { pergunta: 'A oficina atende toda Curitiba?', resposta: 'Sim. Embora nossa estrutura fique no Portão, atendemos motoristas de toda Curitiba e da região metropolitana.' },
-      { pergunta: 'Quais serviços a oficina oferece?', resposta: 'Revisão, freios, suspensão, injeção eletrônica, câmbio automático e manual, reparo elétrico, bateria, ar-condicionado, escapamento, pneus e alinhamento 3D.' },
+      { pergunta: 'Quais serviços a oficina oferece?', resposta: 'Revisão, freios, suspensão, injeção eletrônica, câmbio automático e manual, reparo elétrico, bateria, higienização do ar-condicionado, troca do filtro de cabine, escapamento, pneus e alinhamento 3D.' },
       { pergunta: 'O orçamento é gratuito?', resposta: 'Sim, o orçamento é sem compromisso. Fazemos o diagnóstico e apresentamos os valores antes de qualquer serviço, com total transparência.' },
       { pergunta: 'Os serviços têm garantia?', resposta: 'Sim, todos os serviços têm garantia, com peças de qualidade e nota fiscal.' },
       { pergunta: 'Atendem carros importados?', resposta: 'Sim. Atendemos todas as marcas e modelos, nacionais e importados, com diagnóstico e equipamento adequados.' },
@@ -1127,7 +1127,7 @@ export const OFICINA_MARCA_PAGES: OficinaMarcaPage[] = [
     faq: [
       { pergunta: 'Onde fica a oficina mecânica no Portão?', resposta: 'A Carplus fica na Av. Presidente Arthur da Silva Bernardes, 1323, no bairro Portão, em Curitiba, com fácil acesso e estacionamento próximo.' },
       { pergunta: 'Quais bairros vocês atendem além do Portão?', resposta: 'Atendemos Água Verde, Novo Mundo, Fazendinha, Vila Izabel, Capão Raso, Santa Quitéria, Lindóia, Seminário e toda a região de Curitiba.' },
-      { pergunta: 'Quais serviços a oficina oferece?', resposta: 'Revisão, freios, suspensão, injeção, câmbio, alinhamento 3D, balanceamento, reparo elétrico, bateria, ar-condicionado e pneus.' },
+      { pergunta: 'Quais serviços a oficina oferece?', resposta: 'Revisão, freios, suspensão, injeção, câmbio, alinhamento 3D, balanceamento, reparo elétrico, bateria, higienização do ar-condicionado, troca do filtro de cabine e pneus.' },
       { pergunta: 'Preciso agendar para ser atendido?', resposta: 'Atendemos por ordem de chegada e com hora marcada. Para serviços mais longos, recomendamos agendar pelo WhatsApp (41) 3082-7282.' },
       { pergunta: 'Os serviços têm garantia?', resposta: 'Sim, todos os serviços têm garantia, com peças de qualidade e nota fiscal.' },
       { pergunta: 'Qual o horário de funcionamento?', resposta: 'Funcionamos de segunda a sexta das 8h às 18h e aos sábados das 8h às 12h.' },

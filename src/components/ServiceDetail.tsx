@@ -161,21 +161,18 @@ const SEO_CONTENT: Record<string, {
     keywords: ['suspensão e freios curitiba', 'amortecedor e freio portao', 'revisão combinada curitiba', 'oficina no portão curitiba']
   },
   'ar-condicionado': {
-    intro: 'O ar-condicionado automotivo é essencial para o conforto em Curitiba, tanto no verão quanto no inverno úmido. Na Carplus Centro Automotivo, realizamos todos os serviços de manutenção do sistema de climatização: carga de gás, higienização, reparo de compressor, troca de filtro de cabine e diagnóstico completo do sistema.',
+    intro: 'A Carplus no Portão atende somente higienização do sistema de ar-condicionado automotivo e troca do filtro de cabine. São serviços de cuidado com a ventilação e o conforto interno, não de reparo do circuito de refrigeração. Não fazemos recarga de gás, diagnóstico de refrigeração ou conserto do ar-condicionado.',
     detalhes: [
-      'Carga de gás R134a e R1234yf (novo gás ecológico) com medição precisa',
-      'Higienização do sistema com produto bactericida e fungicida',
-      'Troca de filtro de cabine (filtro antipólen) de todas as marcas',
-      'Reparo e troca de compressor, condensador e evaporador',
-      'Detecção de vazamentos com gás traçador e luz UV',
-      'Limpeza de evaporador para eliminar mau cheiro'
+      'Higienização do sistema de ar-condicionado para ajudar a reduzir odores',
+      'Troca do filtro de cabine (antipólen) compatível com o veículo',
+      'Orçamento e disponibilidade conforme modelo, ano e versão'
     ],
     perguntas: [
-      { pergunta: 'Por que meu ar-condicionado não gela mais?', resposta: 'As causas mais comuns são: falta de gás refrigerante (vazamento), filtro de cabine entupido, condensador sujo ou compressor com defeito. Fazemos diagnóstico completo para identificar a causa antes de qualquer reparo.' },
-      { pergunta: 'Com que frequência devo fazer manutenção no ar?', resposta: 'Recomendamos: higienização a cada 6 meses ou início do verão/inverno, troca de filtro de cabine anual, verificação de gás anual. Em Curitiba, com alta umidade, a higienização é especialmente importante para evitar fungos e bactérias.' },
-      { pergunta: 'O que causa mau cheiro no ar-condicionado?', resposta: 'O mau cheiro é causado por fungos e bactérias que se proliferam no evaporador úmido. A solução é a higienização completa do sistema com produto bactericida. Em casos graves, pode ser necessária a limpeza manual do evaporador.' }
+      { pergunta: 'Quais serviços de ar-condicionado vocês realizam?', resposta: 'Somente higienização do sistema e troca do filtro de cabine. Não fazemos recarga de gás nem consertos.' },
+      { pergunta: 'E se o ar não estiver gelando?', resposta: 'Procure uma oficina especializada em refrigeração automotiva. Higienização e troca do filtro não corrigem falhas de refrigeração.' },
+      { pergunta: 'Como solicitar higienização ou troca do filtro?', resposta: 'Informe o modelo, ano e versão do veículo para consultar o valor e a disponibilidade na Carplus, no Portão.' }
     ],
-    keywords: ['ar condicionado automotivo curitiba', 'carga de gás curitiba', 'higienização ar condicionado curitiba', 'ar carro curitiba', 'ar condicionado portão']
+    keywords: ['higienização ar condicionado curitiba', 'troca de filtro de cabine curitiba', 'filtro antipólen portão', 'limpeza ar condicionado automotivo portão']
   },
   'manutencao-motor': {
     intro: 'A manutenção do motor é fundamental para garantir desempenho, economia de combustível e durabilidade do seu veículo. Na Carplus Centro Automotivo em Curitiba, realizamos revisões preventivas e corretivas completas: troca de velas, cabos, filtros, correias, bomba d\'água, embreagem e muito mais. Atendemos carros nacionais e importados.',
@@ -353,7 +350,8 @@ const SERVICOS_COMPLEMENTARES: Record<string, { nome: string; slug: string }[]> 
     { nome: 'Diamante de Roda', slug: 'diamante-de-roda' },
   ],
   'ar-condicionado': [
-    { nome: 'Troca de Filtro de Cabine', slug: 'troca-de-filtros' },
+    { nome: 'Troca de Filtro de Cabine', slug: 'manutencao-de-ar-condicionado' },
+    { nome: 'Higienização do Ar-Condicionado', slug: 'higienizacao-de-ar-condicionado' },
     { nome: 'Revisao Geral', slug: 'revisao-geral' },
   ],
 };
@@ -363,6 +361,18 @@ const SERVICOS_COMPLEMENTARES: Record<string, { nome: string; slug: string }[]> 
 // (varias URLs disputando a mesma query) e snippets pouco atrativos no Google.
 // Title alvo: ate ~60 caracteres. Description: 120-158 caracteres.
 const SERVICE_SEO_OVERRIDES: Record<string, { title: string; description: string }> = {
+  'ar-condicionado': {
+    title: 'Higienização do Ar e Filtro de Cabine | Carplus Curitiba',
+    description: 'Carplus Portão, Curitiba: somente higienização do ar-condicionado e troca de filtro de cabine. Sem recarga de gás ou reparo do sistema.',
+  },
+  'higienizacao-de-ar-condicionado': {
+    title: 'Higienização de Ar-Condicionado em Curitiba | Carplus',
+    description: 'Higienização do sistema de ar-condicionado automotivo no Portão. Troca de filtro de cabine sob consulta. Não fazemos recarga ou reparo.',
+  },
+  'manutencao-de-ar-condicionado': {
+    title: 'Troca do Filtro de Cabine em Curitiba | Carplus Portão',
+    description: 'Troca de filtro de cabine automotivo no Portão, Curitiba. Consulte compatibilidade e valor. Não fazemos recarga de gás nem conserto do ar.',
+  },
   'montagem-de-pneu': {
     title: 'Montagem de Pneus em Curitiba | Consulte o Orçamento | Carplus',
     description: 'Montagem de pneus em Curitiba com balanceamento sob consulta com valores informados no orçamento. Equipamento computadorizado, prazo informado após avaliação. Portão – (41) 3082-7282.',
@@ -531,6 +541,8 @@ export default function ServiceDetail() {
     </div>
   );
 
+  const climateCare = ['ar-condicionado', 'higienizacao-de-ar-condicionado', 'manutencao-de-ar-condicionado'].includes(service.slug);
+  const climateLimit = 'Somente higienização do sistema de ar-condicionado e troca do filtro de cabine. Não realizamos recarga de gás, diagnóstico de refrigeração ou conserto do ar-condicionado.';
   const Icon = getIcon(service.icon);
   const primaryHeading =
     slug === 'scanner-automotivo'
@@ -574,7 +586,7 @@ export default function ServiceDetail() {
 
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-6 italic uppercase tracking-tight font-bold leading-tight max-w-4xl mx-auto">{primaryHeading}</h1>
               <p className="text-base sm:text-lg md:text-2xl text-white/70 font-light max-w-3xl mx-auto mb-8 leading-relaxed">
-                A Carplus Centro Automotivo é referência em <span className="text-white font-bold">{service.title}</span> no Portão, Curitiba, com avaliação e orçamento conforme o veículo e o serviço necessário.
+                {climateCare ? climateLimit : <>A Carplus Centro Automotivo é referência em <span className="text-white font-bold">{service.title}</span> no Portão, Curitiba, com avaliação e orçamento conforme o veículo e o serviço necessário.</>}
               </p>
 
               <div className="flex flex-col sm:flex-row justify-center items-center gap-3 max-w-md mx-auto">
@@ -584,7 +596,7 @@ export default function ServiceDetail() {
                   rel="noopener noreferrer"
                   className="w-full sm:w-auto flex-1 min-h-12 bg-[#25D366] hover:bg-[#20bd5a] text-white px-6 py-3 rounded-md font-bold flex items-center justify-center gap-2.5 text-xs sm:text-sm shadow-sm uppercase tracking-wider transition-colors border border-emerald-500/20 whitespace-nowrap"
                  >
-                    <MessageSquare size={18} /> Agendar avaliação
+                    <MessageSquare size={18} /> {climateCare ? "Consultar serviço" : "Agendar avaliação"}
                  </a>
                  <a
                   href="tel:+554130827282"
@@ -620,13 +632,13 @@ export default function ServiceDetail() {
                  
                  <h3 className="sr-only">Diferenciais técnicos e tecnologia utilizada</h3>
                  <div className="space-y-4">
-                    {[
+                    {(climateCare ? ['Higienização e filtro de cabine', 'Consulta de filtro compatível', 'Orçamento antes do serviço', 'Atendimento no Portão, Curitiba'] : [
                       'Diagnostico computadorizado de alta precisao',
                       'Tecnicos certificados com treinamento especializado',
                       'Pecas originais e de primeira linha com garantia',
                       'Orcamento detalhado e transparente antes do servico',
                       'Localizacao privilegiada no Portao, Curitiba'
-                    ].map(item => (
+                    ]).map(item => (
                        <div key={item} className="flex items-center gap-3 p-4 bg-gray-50 rounded-2xl border border-gray-100">
                           <CheckCircle className="text-primary" size={20} />
                           <span className="font-bold text-gray-800">{item}</span>
@@ -880,7 +892,7 @@ export default function ServiceDetail() {
         )}
 
         {/* Depoimentos Section - O que dizem nossos clientes */}
-        {service && (
+        {service && !climateCare && (
           <section className="py-20 bg-white">
             <div className="max-w-7xl mx-auto px-4">
               <motion.div
@@ -1694,8 +1706,8 @@ export default function ServiceDetail() {
         {/* CTA Section */}
         <section className="py-20 bg-primary text-black">
            <div className="max-w-7xl mx-auto px-4 text-center">
-              <h2 className="text-3xl lg:text-5xl mb-4 leading-tight italic uppercase font-bold">Resolva o Problema <br/> do seu Carro Hoje</h2>
-              <p className="text-base mb-8 max-w-2xl mx-auto opacity-70">Não deixe para depois. Pequenas manutenções evitam gastos altos no futuro.</p>
+              <h2 className="text-3xl lg:text-5xl mb-4 leading-tight italic uppercase font-bold">{climateCare ? "Cuide da ventilação do seu carro" : <>Resolva o Problema <br/> do seu Carro Hoje</>}</h2>
+              <p className="text-base mb-8 max-w-2xl mx-auto opacity-70">{climateCare ? climateLimit : "Não deixe para depois. Pequenas manutenções evitam gastos altos no futuro."}</p>
               <div className="flex flex-col sm:flex-row justify-center gap-3">
                  <motion.a
                    whileHover={{ scale: 1.03 }}
@@ -1811,9 +1823,9 @@ export default function ServiceDetail() {
         {/* CTA Final Padronizado */}
         <FinalCTA
           title={`Agende sua avaliação para ${service.title} no Portão`}
-          subtitle="Diagnóstico com scanner, orçamento transparente e garantia conforme o serviço executado pela equipe Carplus."
+          subtitle={climateCare ? climateLimit : "Diagnóstico com scanner, orçamento transparente e garantia conforme o serviço executado pela equipe Carplus."}
           whatsappMessage={`Olá! Gostaria de agendar uma avaliação para o serviço de *${service.title}* na Carplus Portão.`}
-          primaryActionText="Agendar avaliação"
+          primaryActionText={climateCare ? "Consultar serviço" : "Agendar avaliação"}
           badge="Atendimento na Oficina · Portão, Curitiba"
         />
       </main>

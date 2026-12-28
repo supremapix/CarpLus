@@ -7,6 +7,7 @@ export default function ServiceAdvice({ slug }: { slug: string }) {
   const legacy = SERVICES.find(item => item.slug === slug);
   const service = getServiceBySlug(slug) ?? (legacy ? { name: legacy.title } : undefined);
   if (!advice || !service) return null;
+  const climateCare = ['ar-condicionado', 'higienizacao-de-ar-condicionado', 'manutencao-de-ar-condicionado'].includes(slug);
   const message = `Olá! Quero consultar ${service.name} na Carplus do Portão. Meu veículo é [modelo, ano e versão]. O que percebi foi [sintoma ou necessidade]. Gostaria de orientação sobre avaliação, orçamento e agenda.`;
   return (
     <section aria-labelledby="service-advice-title" className="mx-auto max-w-7xl px-4 py-10 md:px-6 md:py-14">
@@ -26,7 +27,7 @@ export default function ServiceAdvice({ slug }: { slug: string }) {
           </details>
         ))}</div>
         <div className="mt-7 rounded-xl bg-gray-50 p-5">
-          <p className="leading-relaxed text-gray-700">Atendimento na unidade do Portão, em Curitiba. Para quem está no bairro ou nas regiões próximas, a conversa pode começar pelo WhatsApp: informe o veículo e o problema para consultar o próximo passo. Diagnóstico, viabilidade do reparo, valores e prazo dependem de avaliação e confirmação da equipe.</p>
+          <p className="leading-relaxed text-gray-700">{climateCare ? "Atendimento no Portão, Curitiba. Informe modelo, ano e versão para consultar higienização ou troca de filtro de cabine. Não realizamos recarga de gás, diagnóstico de refrigeração ou conserto." : "Atendimento na unidade do Portão, em Curitiba. Para quem está no bairro ou nas regiões próximas, a conversa pode começar pelo WhatsApp: informe o veículo e o problema para consultar o próximo passo. Diagnóstico, viabilidade do reparo, valores e prazo dependem de avaliação e confirmação da equipe."}</p>
           <a href={`https://wa.me/554130827282?text=${encodeURIComponent(message)}`} target="_blank" rel="noopener noreferrer" className="mt-4 inline-flex min-h-12 items-center justify-center rounded-xl bg-primary px-5 py-3 text-center font-bold text-dark" aria-label={`Consultar ${service.name} pelo WhatsApp (abre nova aba)`}>Consultar este serviço no WhatsApp</a>
         </div>
       </div>
