@@ -10,6 +10,207 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "quanto-custa-alinhamento-e-balanceamento-curitiba",
+  "title": "Quanto custa alinhamento e balanceamento em Curitiba: o que influencia o valor",
+  "description": "Resposta direta: não existe um valor único e fechado para alinhamento e balanceamento — o que muda o orçamento é o tipo de equipamento (alinhamento 3D ou convencional), o tamanho do aro, a necessidade de cambagem e caster, o estado da suspensão e se o rodízio entra junto. Veja cada fator, o que um orçamento sério precisa detalhar e como comparar propostas em Curitiba sem cair em cilada.",
+  "category": "Pneus e geometria",
+  "publishedAt": "2026-12-30",
+  "image": "/images/blog/quanto-custa-alinhamento-carplus.jpg",
+  "imageAlt": "Carro em alinhamento 3D na Carplus, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: o valor depende do carro, do equipamento e do que a inspeção encontra",
+      "paragraphs": [
+        "Quem pesquisa quanto custa alinhamento e balanceamento em Curitiba encontra anúncios com valores bem diferentes — e a diferença quase nunca é só margem da oficina. Alinhamento e balanceamento são serviços cujo trabalho real varia conforme o veículo e o estado dele: um carro popular com suspensão íntegra, alinhado em equipamento 3D, é um serviço; um utilitário com aro grande, cambagem fora do especificado e uma bieleta com folga é outro serviço, com mais tempo de bancada e peças envolvidas.",
+        "Por isso, orçamento sério de geometria não é um número solto no anúncio: é o resultado de medir o carro. Neste artigo, em vez de um preço fechado — que seria inventado sem ver o seu carro — você vê exatamente quais fatores compõem o valor, o que perguntar antes de autorizar e como comparar dois orçamentos sem comparar coisas diferentes."
+      ]
+    },
+    {
+      "heading": "Fator 1: tipo de equipamento — alinhamento 3D ou convencional",
+      "paragraphs": [
+        "O alinhamento 3D mede os ângulos das rodas com câmeras e alvos refletivos, comparando cada medida com a especificação de fábrica daquele modelo, e mostra na tela o antes e o depois de cada ângulo. É um equipamento mais caro de adquirir e manter calibrado, e o serviço tende a refletir isso — em troca, o ajuste é mais preciso e o relatório prova o que foi corrigido.",
+        "O alinhamento convencional, por fio ou por prumo, depende muito mais da experiência de quem executa e não gera o mesmo nível de conferência. Ao comparar orçamentos, pergunte qual equipamento será usado: dois preços diferentes podem significar dois serviços diferentes, e o mais barato nem sempre entrega a mesma medição."
+      ]
+    },
+    {
+      "heading": "Fator 2: tamanho do aro, tipo de veículo e trabalho de bancada",
+      "paragraphs": [
+        "Rodas maiores e pneus de perfil baixo pedem mais cuidado na fixação dos alvos e na conferência, e picapes, SUVs e utilitários têm geometria e acesso aos pontos de ajuste diferentes dos carros compactos. Carros com suspensão modificada, rebaixados ou com histórico de batida também podem exigir mais tempo de medição e tentativa de ajuste.",
+        "Outro ponto que muda o trabalho: em alguns modelos, o ajuste de convergência é simples; em outros, cambagem e caster só mudam com calços, parafusos excêntricos ou intervenção em componentes. Quando o orçamento prevê esse trabalho extra, ele precisa estar descrito — ajuste que não existe no projeto do carro não pode ser 'vendido' como se existisse."
+      ]
+    },
+    {
+      "heading": "Fator 3: cambagem, caster e o estado da suspensão",
+      "paragraphs": [
+        "Alinhar um carro com a suspensão íntegra é ajustar ângulos dentro da faixa prevista. Se a inspeção encontra folga em bieleta, bucha rasgada, amortecedor vazando ou terminal de direção gasto, a geometria não 'segura' o ajuste: o carro volta a puxar e a comer pneu em pouco tempo. Nesses casos, o orçamento correto separa o que é alinhamento do que é reparo prévio — e o valor final muda porque o serviço real mudou.",
+        "Desconfie de orçamento que promete corrigir cambagem fora do especificado sem tocar em nenhuma peça e sem explicar como: em muitos carros, cambagem muito fora é sintoma de componente empenado ou desgastado, não um simples ajuste. O diagnóstico antes do reparo é o que separa gasto necessário de gasto repetido."
+      ]
+    },
+    {
+      "heading": "Fator 4: balanceamento, rodízio e o que está (ou não) incluso",
+      "paragraphs": [
+        "No balanceamento, o valor varia com o tamanho da roda e com a quantidade de contrapesos necessária — e um pneu muito deformado ou uma roda empenada podem não balancear bem por mais peso que se coloque, o que também precisa ser dito na hora. Pergunte se o orçamento inclui desmontar e conferir as quatro rodas ou só as dianteiras, e se os contrapesos estão inclusos.",
+        "O rodízio de pneus, quando feito junto, aproveita o carro já no elevador e as rodas já fora, e costuma sair mais em conta do que como serviço isolado depois. O mesmo vale para a calibragem e a conferência do estepe. Um orçamento completo detalha item a item: alinhamento, balanceamento das rodas, rodízio, contrapesos e eventuais reparos — é essa lista que permite comparar propostas de oficinas diferentes com justiça."
+      ]
+    },
+    {
+      "heading": "Como comparar orçamentos e pedir o seu no Portão, em Curitiba",
+      "paragraphs": [
+        "Antes de autorizar, confirme cinco pontos: qual equipamento será usado; quais ângulos serão medidos e ajustados; se o balanceamento cobre as quatro rodas; se há folga ou peça gasta que precise entrar no orçamento; e se você recebe a medição de antes e depois. Com essas respostas, o menor preço deixa de ser o único critério — e passa a valer o serviço que resolve sem retorno.",
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para um orçamento do seu carro, chame no WhatsApp (41) 3082-7282 informando modelo, ano e medida do pneu: a avaliação da geometria e da suspensão define o valor exato, sem número inventado por telefone. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: alinhamento e balanceamento — quando fazer",
+      "url": "https://guiadoauto.com.br/alinhamento-e-balanceamento/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Alinhamento 3D na Carplus",
+      "href": "/servico/alinhamento-3d"
+    },
+    {
+      "label": "Alinhamento e balanceamento na Carplus",
+      "href": "/servico/alinhamento-e-balanceamento"
+    },
+    {
+      "label": "Pneus em Curitiba: hub completo da Carplus",
+      "href": "/pneus-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Por que os preços de alinhamento e balanceamento variam tanto em Curitiba?",
+      "answer": "Porque o serviço real varia: tipo de equipamento (3D ou convencional), tamanho do aro, tipo de veículo, necessidade de ajustar cambagem e caster, estado da suspensão e o que está incluso (rodízio, contrapesos, balanceamento das quatro rodas). Dois orçamentos com valores diferentes podem ser dois serviços diferentes."
+    },
+    {
+      "question": "Alinhamento 3D é sempre mais caro que o convencional?",
+      "answer": "Tende a custar mais, porque o equipamento 3D é mais caro e gera relatório com a medição de antes e depois de cada ângulo, comparada à especificação de fábrica. A precisão e a conferência do resultado fazem parte do que está sendo pago."
+    },
+    {
+      "question": "Cambagem fora do lugar entra no mesmo orçamento do alinhamento?",
+      "answer": "Nem sempre. Em muitos carros a cambagem não tem ajuste de fábrica: se ela está muito fora, costuma haver componente desgastado ou empenado, e o reparo dessa peça é um serviço à parte, que precisa estar detalhado no orçamento antes da autorização."
+    },
+    {
+      "question": "Vale a pena fazer rodízio junto com alinhamento e balanceamento?",
+      "answer": "Em geral, sim: o carro já está no elevador e as rodas já foram retiradas para o balanceamento, então o rodízio aproveita a mesma mão de obra e mantém o desgaste dos pneus uniforme, protegendo o resultado da geometria."
+    }
+  ],
+  "video": {
+    "id": "FRSVvo-NW84",
+    "title": "Carplus Pneus e Oficina Mecânica em Curitiba",
+    "caption": "Conheça a estrutura da Carplus no Portão — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "bieletas-barra-estabilizadora-sinais-quando-trocar-curitiba",
+  "title": "Bieletas e barra estabilizadora: batida seca em lombada, estalos e quando trocar",
+  "description": "Resposta direta: batida seca e oca ao passar em lombada, buraco ou valeta em baixa velocidade, e estalos ao manobrar ou em curvas leves, são os sintomas clássicos de bieleta com folga ou bucha da barra estabilizadora gasta. Veja a função de cada peça, como diferenciar de amortecedor e bandeja, o risco de adiar e como é o diagnóstico e a troca em Curitiba.",
+  "category": "Suspensão e rodas",
+  "publishedAt": "2026-12-30",
+  "image": "/images/blog/bieletas-barra-estabilizadora-carplus.jpg",
+  "imageAlt": "Carros no elevador para inspeção de suspensão e bieletas na Carplus, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: batida seca em lombada em baixa velocidade aponta para a bieleta",
+      "paragraphs": [
+        "O sintoma clássico da bieleta com folga é uma batida seca, oca, de 'toc-toc', que aparece ao passar em lombada, buraco, valeta ou quebra-molas em baixa velocidade — justamente quando a suspensão trabalha devagar e outros ruídos não mascaram o som. Em velocidade de avenida ou estrada, com o conjunto sob carga constante, o barulho muitas vezes some, o que faz muita gente achar que 'não é nada'.",
+        "Estalos ao manobrar, ao sair de uma vaga ou em curvas leves acompanham o quadro quando a folga aumenta. Se o seu carro bate seco na frente ao passar em lombada, a bieleta e as buchas da barra estabilizadora são as primeiras peças a inspecionar — são itens de desgaste, de troca relativamente simples quando diagnosticados cedo, e que protegem o restante da suspensão."
+      ]
+    },
+    {
+      "heading": "O que a barra estabilizadora e as bieletas fazem",
+      "paragraphs": [
+        "A barra estabilizadora é uma barra de aço que liga os dois lados da suspensão do mesmo eixo. Em curva, quando a carroceria inclina, a barra torce e transfere parte da força para o outro lado, reduzindo a rolagem da carroceria e mantendo os pneus melhor apoiados no chão. Ela é fixada à carroceria por buchas de borracha e às suspensões pelas bieletas.",
+        "A bieleta é a haste curta que faz essa ligação, com articulações nas extremidades — rótulas pequenas protegidas por coifas de borracha. É essa articulação que desgasta: a coifa rasga, entra sujeira, a graxa sai e surge a folga que produz a batida seca. As buchas da barra, por sua vez, ressecam e folgam, gerando rangido ou batida mais difusa ao torcer a barra."
+      ]
+    },
+    {
+      "heading": "Bieleta, amortecedor ou bandeja? Como diferenciar a batida",
+      "paragraphs": [
+        "Amortecedor desgastado costuma dar batida mais 'pesada' acompanhada de carroceria que continua balançando depois do obstáculo, além de vazamento visível no corpo do amortecedor. Bucha de bandeja rasgada tende a ranger ou bater ao arrancar e frear, com sensação de folga na direção. Coxim de amortecedor gasto bate em buraco junto com estalo ao esterçar parado.",
+        "A bieleta tem assinatura própria: batida seca e repetida em piso irregular em baixa velocidade, dos dois lados do obstáculo, sem o carro balançar a mais. No elevador, a conferência é direta — força-se a bieleta com a mão e sente-se a folga na articulação, e inspecionam-se as coifas e as buchas da barra. Diagnosticar antes de trocar evita substituir amortecedor bom por causa de uma bieleta folgada."
+      ]
+    },
+    {
+      "heading": "O risco de adiar a troca",
+      "paragraphs": [
+        "Com a bieleta folgada, a barra estabilizadora trabalha com atraso e folga: em curva, a carroceria inclina mais, a resposta da direção fica menos precisa e os pneus apoiam pior — justamente nas situações em que estabilidade importa. A batida constante também é esforço repetido sobre os pontos de fixação e sobre as demais peças da suspensão, que passam a receber impactos que a barra deveria absorver de forma progressiva.",
+        "No limite, uma bieleta muito desgastada pode se soltar da articulação, deixando a barra desconectada de um lado: o carro perde parte do controle de rolagem e o barulho vira batida forte a cada irregularidade. É o tipo de peça que custa pouco em relação ao conjunto da suspensão — adiar não economiza, só transfere o desgaste para itens mais caros."
+      ]
+    },
+    {
+      "heading": "Diagnóstico e troca: folga na articulação, par do eixo e geometria",
+      "paragraphs": [
+        "O diagnóstico combina o teste de rodagem em piso irregular em baixa velocidade com a inspeção no elevador: folga nas articulações das bieletas dos dois lados, estado das coifas, buchas da barra estabilizadora ressecadas ou folgadas e uma conferência geral da suspensão — buchas de bandeja, terminais e amortecedores — porque batidas na frente raramente vêm de uma peça só quando o carro já tem uso.",
+        "Troca-se a bieleta com folga confirmada; quando a do outro lado do mesmo eixo apresenta desgaste próximo, a troca do par mantém o comportamento equilibrado. Se algum componente de suspensão for desmontado no processo, confere-se a geometria ao final. Depois da troca, o teste é o mesmo piso de antes: lombada e buraco em baixa velocidade, sem a batida seca."
+      ]
+    },
+    {
+      "heading": "Bieletas e barra estabilizadora no Portão, em Curitiba",
+      "paragraphs": [
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro bate seco em lombada, estala ao manobrar ou range em curva, chame no WhatsApp (41) 3082-7282 informando modelo, ano do carro e em que situação o barulho aparece. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: bieleta — sinais e troca",
+      "url": "https://guiadoauto.com.br/bieleta/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão de suspensão na Carplus",
+      "href": "/servico/revisao-de-suspensao"
+    },
+    {
+      "label": "Suspensão e direção na Carplus",
+      "href": "/servico/suspensao-direcao"
+    },
+    {
+      "label": "Alinhamento 3D na Carplus",
+      "href": "/servico/alinhamento-3d"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Batida seca ao passar em lombada é sempre bieleta?",
+      "answer": "É a causa mais clássica: a folga na articulação da bieleta bate justamente em baixa velocidade, em lombada, buraco e valeta. Mas bucha da barra estabilizadora, coxim de amortecedor e bucha de bandeja também batem — a inspeção no elevador, forçando cada peça, identifica a origem antes da troca."
+    },
+    {
+      "question": "Bieleta gasta afeta a estabilidade do carro?",
+      "answer": "Afeta. Com folga, a barra estabilizadora responde com atraso, a carroceria inclina mais em curva e os pneus apoiam pior. Em desgaste extremo, a bieleta pode se soltar e desconectar a barra de um lado."
+    },
+    {
+      "question": "Precisa trocar as bieletas dos dois lados juntas?",
+      "answer": "Troca-se a que tem folga confirmada. Se a do outro lado do mesmo eixo estiver com desgaste próximo, trocar o par mantém o comportamento equilibrado da barra estabilizadora e evita um retorno breve à oficina."
+    },
+    {
+      "question": "Depois de trocar a bieleta precisa alinhar?",
+      "answer": "A troca simples da bieleta, sem desmontar outros componentes, em geral não altera a geometria. Se bandeja, terminal ou outro item da suspensão for mexido no mesmo serviço, a conferência do alinhamento ao final é recomendada."
+    }
+  ],
+  "video": {
+    "id": "a0C8kpc_eKs",
+    "title": "Buchas da suspensão: quando verificar e por que elas são importantes | Carplus",
+    "caption": "Peças de borracha e articulações da suspensão trabalham juntas — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "rolamento-de-roda-zumbido-quando-trocar-curitiba",
   "title": "Rolamento de roda: zumbido ou ronco que muda em curva, folga na roda e a relação com pneu e alinhamento",
   "description": "Resposta direta: zumbido ou ronco contínuo que cresce com a velocidade e muda de intensidade ao fazer curva — some ou alivia virando para um lado e aumenta para o outro — é o sintoma clássico do rolamento de roda desgastado. Veja como diferenciar de pneu e de alinhamento, o risco de rodar com folga e quando trocar em Curitiba.",
