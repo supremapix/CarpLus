@@ -4,9 +4,17 @@ export interface BlogPost {
   sections: { heading: string; paragraphs: string[]; bullets?: string[] }[];
   sources: { label: string; url: string }[];
   relatedLinks: { label: string; href: string }[];
-  video?: { id: string; title: string; caption: string };
+  video?: { id: string; title: string; caption: string; uploadDate?: string };
   faqs?: { question: string; answer: string }[];
 }
+
+// Datas REAIS de publicação no YouTube (canal @Carplus-automotiva), por ID do vídeo.
+// O Google Search Console exige o campo uploadDate no VideoObject (alerta crítico de 29/12/2026).
+// Preencher SOMENTE com a data confirmada na página do vídeo no YouTube ou no YouTube Studio
+// (formato AAAA-MM-DD) — nunca estimar. Enquanto um ID não estiver neste mapa (nem no campo
+// uploadDate do próprio post), o VideoObject daquele artigo sai sem uploadDate.
+export const VIDEO_UPLOAD_DATES: Record<string, string> = {
+};
 
 export const BLOG_POSTS: BlogPost[] = [
 {

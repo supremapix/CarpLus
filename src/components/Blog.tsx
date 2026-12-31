@@ -4,7 +4,7 @@ import Navbar from './Navbar';
 import Footer from './Footer';
 import NotFound from './NotFound';
 import LiteYouTube from './LiteYouTube';
-import { BLOG_POSTS, type BlogPost } from '../data/blogPosts';
+import { BLOG_POSTS, VIDEO_UPLOAD_DATES, type BlogPost } from '../data/blogPosts';
 import { useSEO } from '../hooks/useSEO';
 
 const BASE = 'https://www.carpluspneuseoficina.com.br';
@@ -14,6 +14,9 @@ const breadcrumb = (post?: BlogPost) => ({ '@context': 'https://schema.org', '@t
   { '@type': 'ListItem', position: 2, name: 'Blog', item: `${BASE}/blog` },
   ...(post ? [{ '@type': 'ListItem', position: 3, name: post.title, item: `${BASE}/blog/${post.slug}` }] : [])
 ] });
+
+const videoUploadDate = (post: BlogPost) => post.video ? (post.video.uploadDate ?? VIDEO_UPLOAD_DATES[post.video.id]) : undefined;
+const videoObject = (post: BlogPost) => post.video ? { '@type': 'VideoObject', name: post.video.title, description: post.video.caption, thumbnailUrl: `https://img.youtube.com/vi/${post.video.id}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${post.video.id}`, contentUrl: `https://www.youtube.com/watch?v=${post.video.id}`, ...(videoUploadDate(post) ? { uploadDate: videoUploadDate(post) } : {}) } : null;
 
 function PostCard({ post }: { post: BlogPost }) {
   return <article className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm flex flex-col">
@@ -45,10 +48,10 @@ function Article({ post }: { post: BlogPost }) {
     mainEntityOfPage: { '@type': 'WebPage', '@id': url }, url, image: `${BASE}${post.image}`, inLanguage: 'pt-BR',
     author: { '@type': 'Organization', name: 'Carplus Pneus e Oficina', url: `${BASE}/quem-somos` }, publisher: { '@type': 'Organization', name: 'Carplus Pneus e Oficina', url: `${BASE}/` },
     citation: post.sources.map(s => s.url),
-    ...(post.video ? { video: { '@type': 'VideoObject', name: post.video.title, description: post.video.caption, thumbnailUrl: `https://img.youtube.com/vi/${post.video.id}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${post.video.id}`, contentUrl: `https://www.youtube.com/watch?v=${post.video.id}` } } : {})
+    ...(post.video ? { video: videoObject(post) } : {})
   },
   ...(post.faqs?.length ? [{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: post.faqs.map(f => ({ '@type': 'Question', name: f.question, acceptedAnswer: { '@type': 'Answer', text: f.answer } })) }] : []),
-  ...(post.video ? [{ '@context': 'https://schema.org', '@type': 'VideoObject', name: post.video.title, description: post.video.caption, thumbnailUrl: `https://img.youtube.com/vi/${post.video.id}/hqdefault.jpg`, embedUrl: `https://www.youtube-nocookie.com/embed/${post.video.id}`, contentUrl: `https://www.youtube.com/watch?v=${post.video.id}` }] : [])
+  ...(post.video ? [{ '@context': 'https://schema.org', ...videoObject(post) }] : [])
   ] });
   return <div className="bg-white min-h-screen text-dark"><Navbar /><main className="pt-32 md:pt-40 pb-20">
     <article className="max-w-3xl mx-auto px-4">
