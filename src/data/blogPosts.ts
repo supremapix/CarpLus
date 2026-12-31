@@ -14,6 +14,12 @@ export interface BlogPost {
 // (formato AAAA-MM-DD) — nunca estimar. Enquanto um ID não estiver neste mapa (nem no campo
 // uploadDate do próprio post), o VideoObject daquele artigo sai sem uploadDate.
 export const VIDEO_UPLOAD_DATES: Record<string, string> = {
+  "FRSVvo-NW84": "2026-09-24",
+  "3DCLHYZjBnw": "2026-09-24",
+  "a0C8kpc_eKs": "2026-10-27",
+  "_psm6rgS4yQ": "2026-12-11",
+  "bk9FPJlmgik": "2026-12-09",
+  "YWQAkM1LjQw": "2026-11-25",
 };
 
 export const BLOG_POSTS: BlogPost[] = [
