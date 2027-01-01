@@ -24,6 +24,212 @@ export const VIDEO_UPLOAD_DATES: Record<string, string> = {
 
 export const BLOG_POSTS: BlogPost[] = [
 {
+  "slug": "quanto-custa-revisao-completa-curitiba",
+  "title": "Quanto custa uma revisão completa em Curitiba: itens avaliados e fatores de preço",
+  "description": "Resposta direta: não existe um valor único e fechado para uma revisão completa — o orçamento muda conforme modelo, ano e quilometragem do carro, os itens avaliados (óleo e filtros, freios, suspensão, correia, velas, fluidos, bateria, pneus e geometria) e as peças que a inspeção pode revelar. Veja cada fator, o que um orçamento sério detalha e como comparar propostas em Curitiba.",
+  "category": "Manutenção preventiva",
+  "publishedAt": "2027-01-01",
+  "image": "/images/blog/quanto-custa-revisao-completa-carplus.jpg",
+  "imageAlt": "Equipe revisando carro em revisão completa na Carplus, no Portão, em Curitiba",
+  "readMinutes": 7,
+  "sections": [
+    {
+      "heading": "Resposta direta: revisão completa não tem preço único porque cada carro chega em um estado",
+      "paragraphs": [
+        "Quem pesquisa quanto custa uma revisão completa em Curitiba encontra valores muito diferentes entre oficinas — e a explicação é simples: revisão completa não é um produto de prateleira, é um conjunto de inspeções e trocas que depende do carro que entra na oficina. Um hatch com 40 mil km e manutenção em dia pede basicamente os itens programados do plano de manutenção; um SUV com 120 mil km, sem histórico, pode revelar na inspeção freios no fim da vida, correia para trocar e amortecedores vazando.",
+        "Por isso, nenhum orçamento sério de revisão é um número fechado anunciado sem ver o carro. Neste artigo você vê quais itens uma revisão completa avalia, quais fatores realmente compõem o valor, o que um orçamento transparente precisa detalhar item a item e como comparar duas propostas sem comparar serviços diferentes."
+      ]
+    },
+    {
+      "heading": "O que uma revisão completa avalia, item a item",
+      "paragraphs": [
+        "A base da revisão é o plano de manutenção do fabricante para aquela quilometragem: troca de óleo do motor e filtro de óleo, filtro de ar, filtro de combustível (quando aplicável) e filtro de cabine. Sobre essa base, a inspeção cobre o sistema de freios (pastilhas, discos, fluido e flexíveis), a suspensão e a direção (amortecedores, buchas, bieletas, terminais e coxins), a correia dentada e as correias de acessórios com seus tensionadores, e as velas e cabos de ignição.",
+        "Completam a avaliação os fluidos (arrefecimento, freio, direção e câmbio, conforme o modelo), a bateria e o sistema de carga, o arrefecimento (mangueiras, válvula termostática, tampa e bomba d'água), o escapamento, as luzes e palhetas, e os pneus com a geometria: calibragem, desgaste, rodízio, alinhamento e balanceamento. É essa lista — e não um pacote genérico — que define o escopo da revisão do seu carro."
+      ]
+    },
+    {
+      "heading": "Fator 1: modelo, ano e quilometragem definem o plano de manutenção",
+      "paragraphs": [
+        "Cada fabricante define intervalos próprios: há carros com troca de óleo a cada 10 mil km e outros a cada 5 mil em uso severo; correias dentadas com troca prevista entre 40 mil e 100 mil km conforme o motor; velas comuns e velas de irídio com vidas úteis bem diferentes. A revisão dos 60 mil km de um modelo não é igual à dos 60 mil km de outro, e o valor acompanha essa diferença.",
+        "A quilometragem também muda a probabilidade de itens de desgaste aparecerem: pastilhas, discos, amortecedores e buchas têm vida útil ligada ao uso. Dois carros do mesmo modelo, um com revisões sempre em dia e outro sem histórico, raramente recebem o mesmo orçamento — o segundo precisa primeiro recuperar o que ficou para trás."
+      ]
+    },
+    {
+      "heading": "Fator 2: o que a inspeção revela além do programado",
+      "paragraphs": [
+        "Revisão completa de verdade é inspeção, não só troca programada. É nela que aparecem o vazamento inicial de um amortecedor, a bucha de bandeja trincada, o disco de freio abaixo da espessura mínima, a bateria no fim da vida útil e a mangueira ressecada. Cada item desses entra no orçamento como reparo adicional — separado do programado, explicado e com a peça antiga disponível para conferência.",
+        "Desconfie de revisão anunciada por um valor fechado muito abaixo das demais sem lista de itens: ou o escopo é menor do que o nome sugere, ou os itens 'descobertos' depois viram acréscimos sem transparência. O orçamento sério separa o que é manutenção programada do que é reparo revelado pela inspeção, e nada é executado sem a sua autorização."
+      ]
+    },
+    {
+      "heading": "Fator 3: peças, especificações e mão de obra",
+      "paragraphs": [
+        "O mesmo serviço muda de valor conforme a especificação das peças e fluidos: óleo sintético ou semissintético na viscosidade exata do manual, fluido de freio no DOT correto, velas na especificação original e peças de marcas reconhecidas custam diferente de equivalentes genéricos — e entregam durabilidade diferente. Perguntar a marca e a especificação do que será instalado faz parte de comparar orçamentos.",
+        "A mão de obra reflete o tempo real de bancada e a complexidade do modelo: trocar a correia dentada de um motor transversal compacto não leva o mesmo tempo que a de um V6, e há modelos em que acessar um componente exige desmontar vários outros. Oficina que detalha horas e itens no orçamento permite comparar com justiça; número solto, sem lista, não permite comparar nada."
+      ]
+    },
+    {
+      "heading": "Como comparar orçamentos e pedir o seu no Portão, em Curitiba",
+      "paragraphs": [
+        "Antes de autorizar, confirme cinco pontos: quais itens do plano de manutenção daquela quilometragem estão incluídos; quais fluidos e filtros serão trocados e com qual especificação; o que a inspeção encontrou além do programado, item a item; a marca das peças orçadas; e se pneus, rodízio e geometria entram na avaliação. Com essas respostas, o menor preço deixa de ser o único critério — passa a valer a revisão que resolve sem retorno. Para itens isolados, veja também os serviços de revisão geral, troca de óleo e manutenção de freios, e o hub de pneus em Curitiba para o conjunto roda/pneu.",
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Para um orçamento do seu carro, chame no WhatsApp (41) 3082-7282 informando modelo, ano e quilometragem: a inspeção define o valor exato, sem número inventado por telefone. Conteúdo informativo: não substitui a inspeção presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: revisão completa — itens e intervalos",
+      "url": "https://guiadoauto.com.br/revisao-completa/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Revisão geral na Carplus",
+      "href": "/servico/revisao-geral"
+    },
+    {
+      "label": "Troca de óleo na Carplus",
+      "href": "/servico/troca-de-oleo"
+    },
+    {
+      "label": "Manutenção de freios na Carplus",
+      "href": "/servico/manutencao-de-freios"
+    },
+    {
+      "label": "Pneus em Curitiba: hub completo da Carplus",
+      "href": "/pneus-curitiba"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Por que nenhuma oficina séria passa o preço fechado da revisão completa por telefone?",
+      "answer": "Porque o valor depende do modelo, do ano e da quilometragem (que definem o plano de manutenção) e do que a inspeção encontra além do programado — freios, correia, suspensão e bateria variam de carro para carro. Um número fechado sem ver o carro seria inventado."
+    },
+    {
+      "question": "O que uma revisão completa precisa incluir, no mínimo?",
+      "answer": "Os itens do plano de manutenção daquela quilometragem (óleo e filtros, conforme o fabricante) e a inspeção de freios, suspensão, direção, correias, velas, fluidos, bateria, arrefecimento, escapamento, luzes e pneus com geometria — com relatório do que está bom e do que precisa de atenção."
+    },
+    {
+      "question": "Revisão completa é a mesma coisa que revisão programada da concessionária?",
+      "answer": "O escopo técnico é o mesmo: seguir o plano de manutenção do fabricante para a quilometragem. A diferença está em quem executa e no custo de mão de obra e peças. O que importa é o orçamento detalhar item a item, com especificações equivalentes às do manual."
+    },
+    {
+      "question": "Se a inspeção encontrar peças gastas, sou obrigado a trocar na hora?",
+      "answer": "Não. O orçamento sério separa o programado do que a inspeção revelou, explica a urgência de cada item (segurança, desgaste avançado ou acompanhamento) e só executa com a sua autorização. Itens de segurança, como freios, merecem prioridade; outros podem ser programados."
+    }
+  ],
+  "video": {
+    "id": "_psm6rgS4yQ",
+    "title": "Agende a revisão do seu carro antes que a agenda feche! | Carplus Pneus",
+    "caption": "Revisão programada evita surpresa na estrada — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
+  "slug": "sonda-lambda-sensor-oxigenio-sinais-quando-trocar-curitiba",
+  "title": "Sonda lambda (sensor de oxigênio): consumo alto, marcha lenta irregular e quando trocar",
+  "description": "Resposta direta: a sonda lambda mede o oxigênio dos gases de escape para a central ajustar a mistura ar-combustível; quando ela envelhece ou contamina, os sinais clássicos são consumo alto, marcha lenta irregular, perda de desempenho e luz de injeção acesa. Veja a função da sonda pré e pós-catalisador, as causas de falha, como é o diagnóstico com scanner e osciloscópio e quando a troca é realmente necessária.",
+  "category": "Motor e injeção eletrônica",
+  "publishedAt": "2027-01-01",
+  "image": "/images/blog/sonda-lambda-carplus.jpg",
+  "imageAlt": "Mecânico trabalhando no compartimento do motor para diagnóstico da sonda lambda na Carplus, no Portão, em Curitiba",
+  "readMinutes": 6,
+  "sections": [
+    {
+      "heading": "Resposta direta: sonda lambda cansada aparece primeiro no consumo e na marcha lenta",
+      "paragraphs": [
+        "A sonda lambda — também chamada de sensor de oxigênio — é o sensor que informa à central de injeção se a mistura ar-combustível está rica ou pobre. Quando ela envelhece, contamina ou tem o circuito de aquecimento queimado, a resposta fica lenta ou travada, a central passa a trabalhar com informação errada e os sintomas aparecem: consumo de combustível sobe, a marcha lenta oscila, o carro perde disposição e, em muitos casos, a luz de injeção acende no painel.",
+        "Nem todo consumo alto é sonda lambda: velas gastas, filtro de ar saturado, bicos sujos e pressão de combustível fora do padrão dão sintomas parecidos. Por isso o diagnóstico correto — leitura do sinal da sonda com scanner e osciloscópio — vem antes da troca. Neste artigo você entende a função do sensor, os sintomas, as causas de falha e como se confirma a necessidade de troca."
+      ]
+    },
+    {
+      "heading": "O que a sonda lambda faz: mistura certa e catalisador protegido",
+      "paragraphs": [
+        "Instalada no escapamento, a sonda mede a quantidade de oxigênio que sobra nos gases queimados e envia um sinal de tensão à central várias vezes por segundo. Com essa leitura, a central corrige o tempo de injeção em tempo real para manter a mistura na proporção ideal de funcionamento — o chamado lambda 1. É esse ajuste fino contínuo que mantém consumo, desempenho e emissões sob controle.",
+        "A maioria dos carros atuais tem duas sondas: a pré-catalisador, que comanda o ajuste da mistura, e a pós-catalisador, que monitora a eficiência do catalisador comparando o que entra e o que sai dele. Falha na sonda pré afeta diretamente consumo e funcionamento; falha na pós costuma acender a luz de injeção e reprovar o carro em inspeção de emissões, mesmo sem sintoma perceptível ao dirigir."
+      ]
+    },
+    {
+      "heading": "Sintomas de sonda lambda com problema",
+      "paragraphs": [
+        "O sinal mais comum é o consumo que sobe sem mudança no seu trajeto ou no combustível: com a leitura lenta ou travada, a central tende a enriquecer a mistura por segurança. A marcha lenta fica irregular, oscilando ou quase apagando, e o carro pode engasgar em retomadas e perder desempenho em subidas. Cheiro forte de combustível no escapamento e fumaça escura em aceleração acompanham o quadro de mistura rica.",
+        "A luz de injeção acesa com códigos de falha relacionados à sonda ou à mistura (resposta lenta, sinal fora da faixa, circuito do aquecedor) é o sintoma que o scanner revela. Em inspeção veicular de emissões, sonda defeituosa é causa frequente de reprovação: sem o ajuste fino da mistura, os gases saem fora do padrão mesmo com o restante do motor em ordem."
+      ]
+    },
+    {
+      "heading": "Causas: contaminação, chicote e aquecedor interno",
+      "paragraphs": [
+        "A sonda trabalha mergulhada em gases quentes e sofre com o tempo: o envelhecimento natural do elemento sensor torna a resposta cada vez mais lenta. A contaminação acelera esse fim — óleo queimado por motor que consome óleo, silicone de vedantes aplicados em excesso, aditivos inadequados e combustível de má qualidade depositam resíduos no elemento sensor e encurtam sua vida.",
+        "Nem toda falha é o sensor em si: chicote derretido pelo calor do escapamento, conector oxidado e o circuito do aquecedor interno interrompido produzem os mesmos códigos de falha. A sonda tem um aquecedor elétrico que a coloca em temperatura de trabalho logo após a partida; se ele queima, o sensor demora a responder e a central registra falha. Trocar a sonda sem conferir chicote e alimentação é o caminho clássico para o defeito 'voltar' com a peça nova."
+      ]
+    },
+    {
+      "heading": "Diagnóstico: scanner, osciloscópio e o que uma sonda boa mostra",
+      "paragraphs": [
+        "O diagnóstico começa pelo scanner: códigos de falha, leitura ao vivo do sinal da sonda e dos ajustes de mistura de curto e longo prazo. Uma sonda saudável, com o motor quente e em rotação estável, oscila o sinal de forma rápida e regular entre mistura pobre e rica; sonda cansada oscila devagar, com amplitude menor ou travada em um valor. O osciloscópio (ou o multímetro, de forma mais limitada) confirma a forma e a velocidade dessa onda.",
+        "Também se confere a alimentação e o funcionamento do aquecedor, o estado do chicote e do conector e se não há outra causa para a mistura errada — vazamento de vácuo, pressão de combustível e velas entram na mesma avaliação. Só com o sinal condenado e as causas externas descartadas é que a troca é indicada: sensor de oxigênio não se troca 'por garantia' sem evidência, porque o sintoma pode estar em outro ponto da injeção eletrônica."
+      ]
+    },
+    {
+      "heading": "Troca da sonda lambda e cuidados, no Portão, em Curitiba",
+      "paragraphs": [
+        "A troca é feita com o escapamento em temperatura segura de trabalho, usando a sonda na especificação do modelo — rosca, conector e comprimento de chicote corretos — e torque adequado, sem forçar o sensor novo. Depois da instalação, apagam-se os códigos, confere-se o sinal da sonda nova ao vivo e faz-se o teste de rodagem observando consumo e marcha lenta. Se havia causa de contaminação, como consumo de óleo, ela precisa ser tratada para a sonda nova não ter a vida encurtada pelo mesmo motivo.",
+        "A Carplus Pneus e Oficina fica na Av. Presidente Arthur da Silva Bernardes, 1323, no Portão, em Curitiba, e atende de segunda a sexta, das 8h às 18h, e aos sábados, das 8h às 12h. Se o carro passou a gastar mais, a marcha lenta oscila ou a luz de injeção acendeu, chame no WhatsApp (41) 3082-7282 informando modelo, ano e o sintoma: o diagnóstico com scanner define se a sonda é a causa, sem troca por achismo. Conteúdo informativo: não substitui o diagnóstico presencial do veículo."
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "label": "Guia do Auto: sonda lambda — função, sintomas e troca",
+      "url": "https://guiadoauto.com.br/sonda-lambda/"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "label": "Injeção eletrônica na Carplus",
+      "href": "/servico/injecao-eletronica"
+    },
+    {
+      "label": "Scanner automotivo na Carplus",
+      "href": "/servico/scanner-automotivo"
+    },
+    {
+      "label": "Sistema de escapamento na Carplus",
+      "href": "/servico/sistema-de-escapamento"
+    },
+    {
+      "label": "Falar com a Carplus",
+      "href": "/contato"
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Sonda lambda ruim aumenta mesmo o consumo de combustível?",
+      "answer": "Aumenta. Com o sinal lento ou travado, a central perde a referência fina da mistura e tende a injetar mais combustível por segurança. Consumo alto com marcha lenta irregular e luz de injeção acesa é o quadro clássico — mas velas, filtro de ar e bicos precisam ser descartados no diagnóstico."
+    },
+    {
+      "question": "Qual a diferença entre a sonda pré e a pós-catalisador?",
+      "answer": "A pré-catalisador comanda o ajuste da mistura ar-combustível em tempo real; a pós-catalisador monitora a eficiência do catalisador. Falha na pré afeta consumo e funcionamento; falha na pós costuma só acender a luz de injeção e reprovar em inspeção de emissões."
+    },
+    {
+      "question": "Posso rodar com a sonda lambda defeituosa?",
+      "answer": "O carro geralmente continua andando, mas com consumo maior, emissões fora do padrão e risco de dano ao catalisador pelo excesso de combustível não queimado — um reparo bem mais caro que o sensor. O diagnóstico não deve ser adiado."
+    },
+    {
+      "question": "Trocou a sonda e a luz de injeção voltou: o que pode ser?",
+      "answer": "Chicote danificado pelo calor, conector oxidado, aquecedor sem alimentação ou a causa real em outro ponto (vazamento de vácuo, pressão de combustível, velas). Por isso o diagnóstico confere sinal, alimentação e chicote antes de condenar o sensor."
+    }
+  ],
+  "video": {
+    "id": "3DCLHYZjBnw",
+    "title": "Diagnóstico honesto e transparência para o seu carro | Carplus Curitiba",
+    "caption": "Diagnóstico com evidência antes de trocar qualquer peça — vídeo do canal oficial Carplus Automotiva no YouTube."
+  }
+},
+{
   "slug": "quanto-custa-alinhamento-e-balanceamento-curitiba",
   "title": "Quanto custa alinhamento e balanceamento em Curitiba: o que influencia o valor",
   "description": "Resposta direta: não existe um valor único e fechado para alinhamento e balanceamento — o que muda o orçamento é o tipo de equipamento (alinhamento 3D ou convencional), o tamanho do aro, a necessidade de cambagem e caster, o estado da suspensão e se o rodízio entra junto. Veja cada fator, o que um orçamento sério precisa detalhar e como comparar propostas em Curitiba sem cair em cilada.",
